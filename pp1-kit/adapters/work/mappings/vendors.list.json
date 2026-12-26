@@ -1,0 +1,33 @@
+{
+  "status": "TEMPLATE: column names to be confirmed on the work computer",
+  "_feeds": "vendors",
+  "_selection": [
+    "A vendor list a person can run (for example MKVZ, or the vendor list report in accounting), or the fields read in XK03 / BP and typed into a sheet. A vendor may appear once per company code or bank account: the rows are merged."
+  ],
+  "_columns_needed": [
+    "vendor",
+    "name",
+    "VAT number",
+    "company code",
+    "IBAN or bank account"
+  ],
+  "_assumptions": [
+    {"assume": "Name and VAT number are the same on every row of a vendor.", "check": "Differences stop the load and name the row."},
+    {"assume": "STCEG is the VAT number as printed on invoices. Vendors outside the EU, and Spanish NIFs without the ES prefix, may sit in STCD1 or STCD2 instead.", "check": "Ten invoices from different countries: does the printed VAT equal STCEG?"},
+    {"assume": "Carriers cannot be recognised from the vendor master alone; is_carrier stays empty.", "check": "Ask AP whether carriers have their own account group (KTOKK) or industry (BRSCH); then map it with a lookup."}
+  ],
+  "table": "vendors",
+  "row_key": ["vendor_id"],
+  "merge_rows_by": ["vendor_id"],
+  "number_format": "auto",
+  "date_format": "auto",
+  "fields": {
+    "vendor_id": {"from": ["LIFNR", "Vendor", "Supplier", "Account", "Proveedor", "Acreedor", "Cuenta", "Lieferant", "Kreditor", "Konto"], "transform": "strip_zeros"},
+    "name": {"from": ["NAME1", "Name 1", "Name", "Vendor Name", "Supplier Name", "Nombre 1", "Nombre", "Nombre del proveedor"]},
+    "other_names": {"concat": [["NAME1", "Name 1", "Name", "Vendor Name", "Supplier Name", "Nombre 1", "Nombre", "Nombre del proveedor"], ["NAME2", "Name 2", "Nombre 2"]], "optional": true},
+    "vat": {"from": ["STCEG", "VAT Registration No.", "VAT Reg. No.", "N.I.F. comunitario", "NIF comunitario", "Nº ident.fis.IVA", "USt-IdNr.", "Umsatzsteuer-Id.Nr"]},
+    "bank_accounts": {"collect": [["IBAN"], ["BANKN", "Bank Account", "Bank Account Number", "Cuenta bancaria", "Bankkonto", "Kontonummer"]], "optional": true},
+    "company_codes": {"collect": [["BUKRS", "Company Code", "CoCd", "Co. Code", "Sociedad", "Soc.", "Buchungskreis", "BuKr."]], "optional": true},
+    "is_carrier": {"constant": null}
+  }
+}

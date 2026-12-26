@@ -1,0 +1,264 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "is_document",
+  "documents"
+ ],
+ "properties": {
+  "is_document": {
+   "type": "boolean"
+  },
+  "documents": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "doc_type",
+     "doc_type_confidence",
+     "vendor_name",
+     "vendor_vat",
+     "vendor_iban",
+     "buyer_name",
+     "buyer_vat",
+     "invoice_number",
+     "invoice_date",
+     "currency",
+     "net_amount",
+     "tax_amount",
+     "gross_amount",
+     "po_numbers",
+     "freight",
+     "freight_evidence",
+     "lines",
+     "unsure_fields",
+     "notes"
+    ],
+    "properties": {
+     "doc_type": {
+      "type": "string",
+      "enum": [
+       "invoice",
+       "credit_note",
+       "reminder",
+       "statement",
+       "payment_question",
+       "bank_change",
+       "advertising",
+       "suspicious",
+       "other",
+       "unreadable"
+      ]
+     },
+     "doc_type_confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+     },
+     "vendor_name": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "vendor_vat": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "vendor_iban": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "buyer_name": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "buyer_vat": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "invoice_number": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "invoice_date": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+     },
+     "currency": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^[A-Z]{3}$"
+     },
+     "net_amount": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^-?\\d+(\\.\\d+)?$"
+     },
+     "tax_amount": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^-?\\d+(\\.\\d+)?$"
+     },
+     "gross_amount": {
+      "type": [
+       "string",
+       "null"
+      ],
+      "pattern": "^-?\\d+(\\.\\d+)?$"
+     },
+     "po_numbers": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "freight": {
+      "type": "string",
+      "enum": [
+       "none",
+       "carrier_invoice",
+       "freight_lines"
+      ]
+     },
+     "freight_evidence": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "lines": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "text",
+        "quantity",
+        "unit",
+        "unit_price",
+        "amount",
+        "po_number",
+        "po_item",
+        "po_item_label",
+        "kind"
+       ],
+       "properties": {
+        "text": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "quantity": {
+         "type": [
+          "string",
+          "null"
+         ],
+         "pattern": "^-?\\d+(\\.\\d+)?$"
+        },
+        "unit": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "unit_price": {
+         "type": [
+          "string",
+          "null"
+         ],
+         "pattern": "^-?\\d+(\\.\\d+)?$"
+        },
+        "amount": {
+         "type": [
+          "string",
+          "null"
+         ],
+         "pattern": "^-?\\d+(\\.\\d+)?$"
+        },
+        "po_number": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "po_item": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "po_item_label": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "kind": {
+         "type": "string",
+         "enum": [
+          "goods",
+          "service",
+          "freight",
+          "surcharge",
+          "other"
+         ]
+        }
+       }
+      }
+     },
+     "unsure_fields": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "enum": [
+        "doc_type",
+        "vendor_name",
+        "vendor_vat",
+        "vendor_iban",
+        "buyer_name",
+        "buyer_vat",
+        "invoice_number",
+        "invoice_date",
+        "currency",
+        "net_amount",
+        "tax_amount",
+        "gross_amount",
+        "po_numbers",
+        "freight",
+        "lines"
+       ]
+      }
+     },
+     "notes": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

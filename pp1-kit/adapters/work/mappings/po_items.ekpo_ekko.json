@@ -1,0 +1,58 @@
+{
+  "status": "TEMPLATE: column names to be confirmed on the work computer",
+  "_feeds": "po_items",
+  "_selection": [
+    "SE16N, display only: EKPO for the PO numbers of the run (main file); EKKO for the same numbers (--join ekko=FILE); EKET for the same numbers (--join eket=FILE, optional, for the delivery date).",
+    "Set the maximum number of hits empty or high: SE16N cuts at 500 without an error in the file.",
+    "Export with technical names as column headers if the setting is offered."
+  ],
+  "_columns_needed": [
+    "EKPO: EBELN EBELP BUKRS TXZ01 PSTYP MENGE MEINS NETPR PEINH BPUMZ BPUMN NETWR WEBRE WEPOS LOEKZ ELIKZ EREKZ AFNAM WERKS",
+    "EKKO: EBELN LIFNR LIFRE WAERS EKGRP BEDAT",
+    "EKET: EBELN EBELP EINDT"
+  ],
+  "_assumptions": [
+    {"assume": "The vendor name is not in EKKO; vendor_name stays empty and the core can take it from vendors.", "check": "Nothing to check."},
+    {"assume": "EKKO-LIFRE is the party that sends the invoice when it is not the vendor. Partner roles (EKPA, role RS) can also say so.", "check": "One PO known to be invoiced by another party."},
+    {"assume": "A deleted or unreleased PO header is not looked at; only the item flag LOEKZ is.", "check": "Ask purchasing whether POs waiting for release (EKKO-FRGKE, PROCSTAT) should count as existing."},
+    {"assume": "gr_required is true when WEBRE (invoice is matched to the receipt) or WEPOS (a receipt is expected) is set. WEBRE is the strict reading; WEPOS alone usually lets the invoice post but blocks it for payment.", "check": "Ask AP whether an invoice for an item with WEPOS set, WEBRE empty and nothing received is held back. If not, drop the WEPOS rule. For services also look at LEBRE."},
+    {"assume": "PSTYP: 0 standard, 1 or B limit, 2/K consignment, 3/L subcontracting, 5/S third party, 7/U stock transfer, 9/D service, A enhanced limit (S/4HANA). Service bought with a material-type item (S/4HANA lean services) shows as standard, which still works.", "check": "List the distinct values in the export and open one PO of each in ME23N. An unknown value stops the load and names the row."},
+    {"assume": "LOEKZ: L deleted, S blocked, empty active. X is read as deleted.", "check": "Open one PO item with each value in ME23N."},
+    {"assume": "Net price is per price unit PEINH, so price per piece is NETPR / PEINH; NETWR is the item value after discounts, without tax. If price unit and order unit differ, the price is multiplied by BPUMZ / BPUMN.", "check": "The loader warns when quantity x price is not the item value; there must be no warning, or each one explained."},
+    {"assume": "For limit items NETWR is taken as the value limit. It may hold the expected value instead, with the limit in ESUH-SUMLIMIT or a column called Overall Limit.", "check": "Compare one limit PO with its Limits tab in ME23N."},
+    {"assume": "Service items: quantity is often 1 while receipts come in part values. Then quantities say 'received' too early or too late.", "check": "Take a service PO received in parts and compare the quantities of EKPO and EKBE with the PO history tab. If they do not add up, leave quantity empty for service items so that only values are compared."}
+  ],
+  "table": "po_items",
+  "row_key": ["po_number", "po_item"],
+  "number_format": "auto",
+  "date_format": "auto",
+  "joins": {
+    "ekko": {"on": [{"main": ["EBELN", "Purchasing Document", "Purch.Doc.", "Purchase Order", "PO Number", "Documento de compras", "Doc.compr.", "Pedido", "Einkaufsbeleg", "Bestellung"], "join": ["EBELN", "Purchasing Document", "Purch.Doc.", "Purchase Order", "PO Number", "Documento de compras", "Doc.compr.", "Pedido", "Einkaufsbeleg", "Bestellung"]}]},
+    "eket": {"on": [{"main": ["EBELN", "Purchasing Document", "Purch.Doc.", "Purchase Order", "PO Number", "Documento de compras", "Doc.compr.", "Pedido", "Einkaufsbeleg", "Bestellung"], "join": ["EBELN", "Purchasing Document", "Purch.Doc.", "Purchase Order", "PO Number", "Documento de compras", "Doc.compr.", "Pedido", "Einkaufsbeleg", "Bestellung"]}, {"main": ["EBELP", "Item", "PO Item", "Posición", "Pos.", "Position"], "join": ["EBELP", "Item", "PO Item", "Posición", "Pos.", "Position"]}], "optional": true, "unmatched": "null"}
+  },
+  "fields": {
+    "po_number": {"from": ["EBELN", "Purchasing Document", "Purch.Doc.", "Purchase Order", "PO Number", "Documento de compras", "Doc.compr.", "Pedido", "Einkaufsbeleg", "Bestellung"], "transform": "strip_zeros"},
+    "po_item": {"from": ["EBELP", "Item", "PO Item", "Posición", "Pos.", "Position"], "transform": "strip_zeros"},
+    "company_code": {"from": ["BUKRS", "Company Code", "CoCd", "Co. Code", "Sociedad", "Soc.", "Buchungskreis", "BuKr."]},
+    "vendor_id": {"from": ["ekko:LIFNR", "ekko:Vendor", "ekko:Supplier", "ekko:Account", "ekko:Proveedor", "ekko:Acreedor", "ekko:Cuenta", "ekko:Lieferant", "ekko:Kreditor", "ekko:Konto"], "transform": "strip_zeros"},
+    "vendor_name": {"constant": null},
+    "invoicing_party_id": {"from": ["ekko:LIFRE", "ekko:Different Invoicing Party", "ekko:Invoicing Party", "ekko:Emisor factura", "ekko:Rechnungssteller"], "transform": "strip_zeros", "null_when_same_as": ["ekko:LIFNR", "ekko:Vendor", "ekko:Supplier", "ekko:Account", "ekko:Proveedor", "ekko:Acreedor", "ekko:Cuenta", "ekko:Lieferant", "ekko:Kreditor", "ekko:Konto"], "optional": true},
+    "currency": {"from": ["ekko:WAERS", "ekko:Currency", "ekko:Crcy", "ekko:Document Currency", "ekko:Moneda", "ekko:Mon.", "ekko:Währung", "ekko:Währg"]},
+    "item_text": {"from": ["TXZ01", "Short Text", "Texto breve", "Kurztext"], "optional": true},
+    "item_category": {"from": ["PSTYP", "Item Category", "Item Cat.", "Tipo de posición", "Positionstyp"], "lookup": {"": "standard", "0": "standard", "2": "standard", "K": "standard", "3": "standard", "L": "standard", "5": "standard", "S": "standard", "7": "standard", "U": "standard", "9": "service", "D": "service", "1": "limit", "B": "limit", "A": "limit"}},
+    "quantity": {"from": ["MENGE", "Quantity", "Order Quantity", "PO Quantity", "Cantidad", "Cantidad de pedido", "Menge", "Bestellmenge"], "null_when": {"from": ["PSTYP", "Item Category", "Item Cat.", "Tipo de posición", "Positionstyp"], "in": ["1", "B", "A"]}},
+    "unit": {"from": ["MEINS", "Order Unit", "OUn", "Unidad de medida pedido", "UMP", "Bestellmengeneinheit", "BME"], "optional": true},
+    "net_price": {"from": ["NETPR", "Net Price", "Net Order Price", "Precio neto", "Nettopreis"], "null_when": {"from": ["PSTYP", "Item Category", "Item Cat.", "Tipo de posición", "Positionstyp"], "in": ["1", "B", "A"]}, "multiply_by": [{"from": ["BPUMZ"], "optional": true}], "divide_by": [{"from": ["PEINH", "Price Unit", "Per", "Cantidad base", "Preiseinheit"]}, {"from": ["BPUMN"], "optional": true}]},
+    "net_value": {"from": ["NETWR", "Net Order Value", "Net Value", "Valor neto de pedido", "Valor neto", "Nettobestellwert", "Nettowert"]},
+    "gr_required": {"rules": [{"when": {"from": ["WEBRE", "GR-Based Inv. Verif.", "GR-Based IV", "Verif.fact.base EM", "WE-bezogene Rechnungsprüfung"], "in": ["X"]}, "then": true}, {"when": {"from": ["WEPOS", "Goods Receipt", "GR Indicator", "Entrada de mercancías", "Wareneingang"], "in": ["X"]}, "then": true}], "else": false},
+    "deleted": {"from": ["LOEKZ", "Deletion Indicator", "Deletion Ind.", "Indicador de borrado", "Löschkennzeichen"], "lookup": {"": false, "L": true, "X": true, "S": false}},
+    "blocked": {"from": ["LOEKZ", "Deletion Indicator", "Deletion Ind.", "Indicador de borrado", "Löschkennzeichen"], "lookup": {"": false, "L": false, "X": false, "S": true}},
+    "delivery_completed": {"from": ["ELIKZ", "Delivery Completed", "Deliv. Compl.", "Entrega final", "Endlieferung", "Endlieferungskennzeichen"], "optional": true},
+    "final_invoice": {"from": ["EREKZ", "Final Invoice", "Final Inv.", "Factura final", "Endrechnung"], "optional": true},
+    "requisitioner": {"from": ["AFNAM", "Requisitioner", "Name of Requisitioner", "Solicitante", "Anforderer"], "optional": true},
+    "purchasing_group": {"from": ["ekko:EKGRP", "ekko:Purchasing Group", "ekko:PGr", "ekko:Purch. Group", "ekko:Grupo de compras", "ekko:GCp", "ekko:Einkäufergruppe", "ekko:EkGrp"], "optional": true},
+    "plant": {"from": ["WERKS", "Plant", "Plnt", "Centro", "Ce.", "Werk"], "optional": true},
+    "delivery_date": {"from": ["eket:EINDT", "eket:Delivery Date", "eket:Deliv. Date", "eket:Fecha de entrega", "eket:Lieferdatum"], "pick": "min", "optional": true},
+    "created_on": {"from": ["ekko:BEDAT", "ekko:Document Date", "ekko:Purchase Order Date", "ekko:PO Date", "ekko:Fecha de documento", "ekko:Fecha doc.", "ekko:Belegdatum", "ekko:Bestelldatum"], "optional": true}
+  }
+}

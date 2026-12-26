@@ -1,0 +1,58 @@
+{
+  "status": "TEMPLATE: column names to be confirmed on the work computer",
+  "_feeds": "sap_invoices (fallback; also the only source for 'paid' and for invoices entered without a PO)",
+  "_selection": [
+    "FBL1N for the vendors of the run, all items (open and cleared), last 12 to 24 months, normal and parked items."
+  ],
+  "_columns_needed": [
+    "vendor account",
+    "reference",
+    "document number",
+    "fiscal year",
+    "company code",
+    "document type",
+    "document date",
+    "posting date",
+    "amount in document currency",
+    "document currency",
+    "debit/credit indicator",
+    "clearing document",
+    "clearing date",
+    "reversed with",
+    "payment block"
+  ],
+  "_assumptions": [
+    {"assume": "Vendor invoices and credit notes have document type RE, KR, KN, KG or RN. Every other type (payments KZ, ZP and so on) is left out and counted by type.", "check": "Read the list of types left out in the dry run with AP; add the company's own invoice types."},
+    {"assume": "A cleared item is 'paid' and its clearing date is the payment date. Clearing against a credit note looks the same.", "check": "Three cleared items: does the clearing document start a payment?"},
+    {"assume": "'Reversed with' (STBLG) is filled for cancelled documents. For invoices cancelled with MR8M it may be empty here, and the original then looks paid.", "check": "One invoice cancelled with MR8M. If STBLG is empty, take the status from RBKP."},
+    {"assume": "SHKZG on the vendor line: H is an invoice, S a credit note.", "check": "One known credit note must come out with is_credit_note true."},
+    {"assume": "The document number is the accounting one, not the MIRO one. If loaded with RBKP the same invoice appears twice, once from each side; for the duplicate check that does no harm.", "check": "Nothing to check."},
+    {"assume": "BSTAT V, W or Z is a parked document.", "check": "One known parked invoice."}
+  ],
+  "table": "sap_invoices",
+  "row_key": ["doc_number"],
+  "number_format": "auto",
+  "date_format": "auto",
+  "keep_rows": [
+    {"why": "document type is not a vendor invoice", "when": {"from": ["BLART", "Document Type", "Doc. Type", "Clase de documento", "Cl.doc.", "Belegart"], "in": ["RE", "KR", "KN", "KG", "RN"]}}
+  ],
+  "skip_rows": [
+    {"why": "no vendor reference, cannot be compared", "when": {"from": ["XBLNR", "Reference", "Reference Document", "Referencia", "Referenz"], "empty": true}}
+  ],
+  "fields": {
+    "vendor_id": {"from": ["LIFNR", "Vendor", "Supplier", "Account", "Proveedor", "Acreedor", "Cuenta", "Lieferant", "Kreditor", "Konto", "Invoicing Party", "Emisor factura", "Rechnungssteller"], "transform": "strip_zeros"},
+    "reference": {"from": ["XBLNR", "Reference", "Reference Document", "Referencia", "Referenz"]},
+    "doc_number": {"from": ["BELNR", "Document Number", "DocumentNo", "Invoice Document No.", "Nº documento", "Número de documento", "Belegnummer", "Belegnr"], "transform": "strip_zeros"},
+    "fiscal_year": {"from": ["GJAHR", "Fiscal Year", "Year", "Ejercicio", "Año", "Geschäftsjahr", "Jahr"]},
+    "company_code": {"from": ["BUKRS", "Company Code", "CoCd", "Co. Code", "Sociedad", "Soc.", "Buchungskreis", "BuKr."]},
+    "invoice_date": {"from": ["BLDAT", "Document Date", "Doc. Date", "Invoice Date", "Fecha de documento", "Fecha doc.", "Belegdatum"]},
+    "posting_date": {"from": ["BUDAT", "Posting Date", "Pstng Date", "Fecha de contabilización", "Fe.contab.", "Buchungsdatum"]},
+    "gross_amount": {"from": ["WRBTR", "Amount in Document Currency", "Amount in Doc. Curr.", "Amount in DC", "Importe en moneda del documento", "Importe en moneda doc.", "Betrag in Belegwährung"], "transform": "abs"},
+    "currency": {"from": ["WAERS", "Currency", "Crcy", "Document Currency", "Moneda", "Mon.", "Währung", "Währg"]},
+    "status": {"rules": [{"when": {"from": ["STBLG", "Reversed with", "Reversal Document", "Reversed by", "Anulado con", "Doc.anulación", "Storniert mit", "Stornobeleg"], "empty": false}, "then": "reversed"}, {"when": {"from": ["BSTAT", "Document Status", "Status del documento", "Belegstatus"], "in": ["V", "W", "Z"], "optional": true}, "then": "parked"}, {"when": {"from": ["AUGBL", "Clearing Document", "Clrng Doc.", "Doc. compensación", "Documento de compensación", "Ausgleichsbeleg"], "empty": false}, "then": "paid"}, {"when": {"from": ["ZLSPR", "Payment Block", "Pmnt Block", "Bloqueo de pago", "Zahlungssperre"], "empty": false}, "then": "blocked"}], "else": "posted"},
+    "payment_date": {"from": ["AUGDT", "Clearing Date", "Clearing", "Fecha de compensación", "Compensación", "Ausgleichsdatum"]},
+    "po_number": {"from": ["EBELN", "Purchasing Document", "Purch.Doc.", "Purchase Order", "PO Number", "Documento de compras", "Doc.compr.", "Pedido", "Einkaufsbeleg", "Bestellung"], "transform": "strip_zeros", "optional": true},
+    "net_amount": {"constant": null},
+    "is_credit_note": {"from": ["SHKZG", "Debit/Credit Ind.", "Debit/Credit", "D/C", "Indicador Debe/Haber", "D/H", "Soll/Haben-Kennz.", "S/H"], "lookup": {"S": true, "H": false}}
+  }
+}

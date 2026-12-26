@@ -1,0 +1,36 @@
+{
+  "status": "TEMPLATE: column names to be confirmed on the work computer",
+  "_feeds": "vendors",
+  "_selection": [
+    "SE16N, display only: LFA1 (main file); LFB1 (--join lfb1=FILE, optional); LFBK or any list with vendor and IBAN (--join lfbk=FILE, optional).",
+    "All vendors, not only those of the run: the supplier is found by comparing with this table.",
+    "Bank data is sensitive: it stays on this computer."
+  ],
+  "_columns_needed": [
+    "LFA1: LIFNR NAME1 NAME2 STCEG",
+    "LFB1: LIFNR BUKRS",
+    "LFBK: LIFNR BANKN, IBAN if offered"
+  ],
+  "_assumptions": [
+    {"assume": "LFBK holds the local account number, not the IBAN. IBANs sit in table TIBAN; without them, matching by printed IBAN finds nothing.", "check": "Look whether the export has an IBAN column. If not, export a list with vendor and IBAN and give that file as the lfbk join."},
+    {"assume": "STCEG is the VAT number as printed on invoices. Vendors outside the EU, and Spanish NIFs without the ES prefix, may sit in STCD1 or STCD2 instead.", "check": "Ten invoices from different countries: does the printed VAT equal STCEG?"},
+    {"assume": "Carriers cannot be recognised from the vendor master alone; is_carrier stays empty.", "check": "Ask AP whether carriers have their own account group (KTOKK) or industry (BRSCH); then map it with a lookup."}
+  ],
+  "table": "vendors",
+  "row_key": ["vendor_id"],
+  "number_format": "auto",
+  "date_format": "auto",
+  "joins": {
+    "lfb1": {"on": [{"main": ["LIFNR", "Vendor", "Supplier", "Account", "Proveedor", "Acreedor", "Cuenta", "Lieferant", "Kreditor", "Konto"], "join": ["LIFNR", "Vendor", "Supplier", "Account", "Proveedor", "Acreedor", "Cuenta", "Lieferant", "Kreditor", "Konto"]}], "optional": true, "unmatched": "null"},
+    "lfbk": {"on": [{"main": ["LIFNR", "Vendor", "Supplier", "Account", "Proveedor", "Acreedor", "Cuenta", "Lieferant", "Kreditor", "Konto"], "join": ["LIFNR", "Vendor", "Supplier", "Account", "Proveedor", "Acreedor", "Cuenta", "Lieferant", "Kreditor", "Konto"]}], "optional": true, "unmatched": "null"}
+  },
+  "fields": {
+    "vendor_id": {"from": ["LIFNR", "Vendor", "Supplier", "Account", "Proveedor", "Acreedor", "Cuenta", "Lieferant", "Kreditor", "Konto"], "transform": "strip_zeros"},
+    "name": {"from": ["NAME1", "Name 1", "Name", "Vendor Name", "Supplier Name", "Nombre 1", "Nombre", "Nombre del proveedor"]},
+    "other_names": {"concat": [["NAME1", "Name 1", "Name", "Vendor Name", "Supplier Name", "Nombre 1", "Nombre", "Nombre del proveedor"], ["NAME2", "Name 2", "Nombre 2"]], "optional": true},
+    "vat": {"from": ["STCEG", "VAT Registration No.", "VAT Reg. No.", "N.I.F. comunitario", "NIF comunitario", "Nº ident.fis.IVA", "USt-IdNr.", "Umsatzsteuer-Id.Nr"]},
+    "bank_accounts": {"collect": [["lfbk:IBAN"], ["lfbk:BANKN", "lfbk:Bank Account", "lfbk:Bank Account Number", "lfbk:Cuenta bancaria", "lfbk:Bankkonto", "lfbk:Kontonummer"]], "optional": true},
+    "company_codes": {"collect": [["lfb1:BUKRS", "lfb1:Company Code", "lfb1:CoCd", "lfb1:Co. Code", "lfb1:Sociedad", "lfb1:Soc.", "lfb1:Buchungskreis", "lfb1:BuKr."]], "optional": true},
+    "is_carrier": {"constant": null}
+  }
+}

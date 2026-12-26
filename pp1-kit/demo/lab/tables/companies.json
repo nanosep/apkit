@@ -1,0 +1,72 @@
+[
+ {
+  "company_code": "BE01",
+  "name": "Northwind Food Ingredients Belgium NV",
+  "other_names": [
+   "Torvale Ingredients Belgium NV",
+   "Aurelune Flavours BVBA"
+  ],
+  "vat": "BE0805132188",
+  "currency": "EUR"
+ },
+ {
+  "company_code": "UK01",
+  "name": "Northwind Food Ingredients UK Limited",
+  "other_names": [
+   "Torvale Ingredients (UK) Limited",
+   "Aurelune Flavours Ltd"
+  ],
+  "vat": "GB452850519",
+  "currency": "GBP"
+ },
+ {
+  "company_code": "NL01",
+  "name": "Northwind Food Ingredients Nederland B.V.",
+  "other_names": [
+   "Torvale Ingredients Nederland B.V.",
+   "Aurelune Smaakstoffen B.V."
+  ],
+  "vat": "NL626907886B01",
+  "currency": "EUR"
+ },
+ {
+  "company_code": "ZA01",
+  "name": "Northwind Food Ingredients Nederland B.V. (South African Branch)",
+  "other_names": [
+   "Torvale Ingredients Nederland B.V. (South African Branch)",
+   "Aurelune Flavours South Africa"
+  ],
+  "vat": "4094427093",
+  "currency": "ZAR"
+ },
+ {
+  "company_code": "DE01",
+  "name": "Northwind Food Ingredients Deutschland GmbH",
+  "other_names": [
+   "Torvale Ingredients Deutschland GmbH",
+   "Aurelune Aromen GmbH"
+  ],
+  "vat": "DE204993639",
+  "currency": "EUR"
+ },
+ {
+  "company_code": "DK01",
+  "name": "Northwind Food Ingredients Danmark ApS",
+  "other_names": [
+   "Torvale Ingredients Danmark ApS",
+   "Aurelune Smag ApS"
+  ],
+  "vat": "DK93201073",
+  "currency": "DKK"
+ },
+ {
+  "company_code": "CH01",
+  "name": "Northwind Food Ingredients Schweiz AG",
+  "other_names": [
+   "Torvale Ingredients Schweiz AG",
+   "Aurelune Arômes SA"
+  ],
+  "vat": "CHE474972035MWST",
+  "currency": "CHF"
+ }
+]

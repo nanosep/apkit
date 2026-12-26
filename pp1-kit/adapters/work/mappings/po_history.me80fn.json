@@ -1,0 +1,43 @@
+{
+  "status": "TEMPLATE: column names to be confirmed on the work computer",
+  "_feeds": "po_history",
+  "_selection": [
+    "ME80FN for the PO numbers of the run, then the view 'PO history'; or ME2N with a scope of list that shows the history. ALV list, one row per history event."
+  ],
+  "_columns_needed": [
+    "PO",
+    "item",
+    "history category",
+    "document",
+    "posting date",
+    "quantity",
+    "amount in document currency",
+    "debit/credit indicator",
+    "reference"
+  ],
+  "_assumptions": [
+    {"assume": "The history category is the code BEWTP: E goods receipt, Q invoice, N later debit or credit (counts as invoiced value, no quantity), D service entry sheet, T parked invoice. The list may show a short text in the logon language instead (for example WE, InvR): then add it to the lookup.", "check": "Count the rows per value and compare with the history tab in ME23N."},
+    {"assume": "Accepting a service entry sheet also writes a goods receipt row (VGABE 1, BEWTP E). The sheet's own row (VGABE 9, BEWTP D) is left out, or services would count twice. So accepted services arrive as GR, which the core treats like SES.", "check": "Open the history of a service PO with one accepted sheet and one entered but not accepted. The accepted one must count once and the other not at all."},
+    {"assume": "SHKZG signs a history row: S (debit) adds, H (credit) takes away, for receipts and for invoices. The amounts themselves are written without a sign.", "check": "Find a PO with a cancelled receipt (movement 102 or 122) and one with a credit note; both must come out negative. An H amount written with a minus stays negative; an S amount with a minus stops the load."},
+    {"assume": "The layout can show the debit/credit indicator. If not, signed_by may be removed only after a cancelled receipt has been seen with a minus in this very list.", "check": "Find a cancelled receipt in the export."},
+    {"assume": "WRBTR is in the document currency, which is taken to be the PO currency. The invoice may be in another currency; the history row then carries that one.", "check": "List history rows whose WAERS differs from the PO's currency. If there are any, they need a decision before the table is used."}
+  ],
+  "table": "po_history",
+  "row_key": ["po_number", "po_item"],
+  "number_format": "auto",
+  "date_format": "auto",
+  "skip_rows": [
+    {"why": "service entry sheet row; its acceptance is counted as GR", "when": {"from": ["BEWTP", "PO History Category", "PO history cat.", "Tipo de historial de pedido", "Bestellentwicklungstyp"], "in": ["D"]}},
+    {"why": "parked invoice or down payment row", "when": {"from": ["BEWTP", "PO History Category", "PO history cat.", "Tipo de historial de pedido", "Bestellentwicklungstyp"], "in": ["T", "A", "C"]}}
+  ],
+  "fields": {
+    "po_number": {"from": ["EBELN", "Purchasing Document", "Purch.Doc.", "Purchase Order", "PO Number", "Documento de compras", "Doc.compr.", "Pedido", "Einkaufsbeleg", "Bestellung"], "transform": "strip_zeros"},
+    "po_item": {"from": ["EBELP", "Item", "PO Item", "Posición", "Pos.", "Position"], "transform": "strip_zeros"},
+    "event": {"from": ["BEWTP", "PO History Category", "PO history cat.", "Tipo de historial de pedido", "Bestellentwicklungstyp"], "lookup": {"E": "GR", "Q": "IR", "N": "IR"}},
+    "doc_number": {"from": ["BELNR", "Document Number", "DocumentNo", "Invoice Document No.", "Nº documento", "Número de documento", "Belegnummer", "Belegnr", "Material Document", "Documento material", "Materialbeleg"], "transform": "strip_zeros"},
+    "posting_date": {"from": ["BUDAT", "Posting Date", "Pstng Date", "Fecha de contabilización", "Fe.contab.", "Buchungsdatum"]},
+    "quantity": {"from": ["MENGE", "Quantity", "Order Quantity", "PO Quantity", "Cantidad", "Cantidad de pedido", "Menge", "Bestellmenge", "Quantity in Order Unit"], "signed_by": {"from": ["SHKZG", "Debit/Credit Ind.", "Debit/Credit", "D/C", "Indicador Debe/Haber", "D/H", "Soll/Haben-Kennz.", "S/H"], "positive": ["S"], "negative": ["H"]}, "null_when": {"from": ["BEWTP", "PO History Category", "PO history cat.", "Tipo de historial de pedido", "Bestellentwicklungstyp"], "in": ["N"]}},
+    "value": {"from": ["WRBTR", "Amount in Document Currency", "Amount in Doc. Curr.", "Amount in DC", "Importe en moneda del documento", "Importe en moneda doc.", "Betrag in Belegwährung"], "signed_by": {"from": ["SHKZG", "Debit/Credit Ind.", "Debit/Credit", "D/C", "Indicador Debe/Haber", "D/H", "Soll/Haben-Kennz.", "S/H"], "positive": ["S"], "negative": ["H"]}},
+    "reference": {"from": ["XBLNR", "Reference", "Reference Document", "Referencia", "Referenz"]}
+  }
+}

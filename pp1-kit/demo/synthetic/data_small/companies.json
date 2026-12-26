@@ -1,0 +1,57 @@
+[
+ {
+  "company_code": "1000",
+  "name": "Halvorn Alimentaria S.L.",
+  "other_names": [
+   "Brisamar Ingredientes S.L."
+  ],
+  "vat": "ESB00417733",
+  "currency": "EUR"
+ },
+ {
+  "company_code": "2000",
+  "name": "Halvorn Zutaten GmbH",
+  "other_names": [
+   "Tannfeld Aromen GmbH"
+  ],
+  "vat": "DE001948277",
+  "currency": "EUR"
+ },
+ {
+  "company_code": "3000",
+  "name": "Halvorn Ingredienten B.V.",
+  "other_names": [],
+  "vat": "NL001733905B01",
+  "currency": "EUR"
+ },
+ {
+  "company_code": "4000",
+  "name": "Halvorn Flavour Works Ltd",
+  "other_names": [
+   "Old Quay Flavours Ltd"
+  ],
+  "vat": "GB001552846",
+  "currency": "GBP"
+ },
+ {
+  "company_code": "5000",
+  "name": "Halvorn Smag ApS",
+  "other_names": [],
+  "vat": "DK00338127",
+  "currency": "DKK"
+ },
+ {
+  "company_code": "6000",
+  "name": "Halvorn Smaki Sp. z o.o.",
+  "other_names": [],
+  "vat": "PL0018840265",
+  "currency": "PLN"
+ },
+ {
+  "company_code": "7000",
+  "name": "Halvorn Arômes SA",
+  "other_names": [],
+  "vat": "CHE001664902",
+  "currency": "CHF"
+ }
+]

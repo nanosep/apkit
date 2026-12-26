@@ -1,0 +1,2422 @@
+[
+ {
+  "po_number": "4510001673",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100004147",
+  "posting_date": "2026-09-18",
+  "quantity": "153",
+  "value": "3826.53",
+  "reference": null
+ },
+ {
+  "po_number": "4510001673",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100004170",
+  "posting_date": "2026-10-31",
+  "quantity": "153",
+  "value": "3826.53",
+  "reference": "2026/4522"
+ },
+ {
+  "po_number": "4510002078",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001402",
+  "posting_date": "2026-09-10",
+  "quantity": "128",
+  "value": "4756.48",
+  "reference": null
+ },
+ {
+  "po_number": "4510002078",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001404",
+  "posting_date": "2026-09-14",
+  "quantity": "82",
+  "value": "3047.12",
+  "reference": null
+ },
+ {
+  "po_number": "4510002078",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001431",
+  "posting_date": "2026-09-16",
+  "quantity": "19",
+  "value": "706.04",
+  "reference": null
+ },
+ {
+  "po_number": "4510002078",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100001437",
+  "posting_date": "2026-11-15",
+  "quantity": "229",
+  "value": "8509.63",
+  "reference": "INV-06936"
+ },
+ {
+  "po_number": "4510002091",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003460",
+  "posting_date": "2026-04-16",
+  "quantity": "292",
+  "value": "18743.48",
+  "reference": null
+ },
+ {
+  "po_number": "4510002091",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003468",
+  "posting_date": "2026-11-03",
+  "quantity": "292",
+  "value": "18743.48",
+  "reference": "INV06175"
+ },
+ {
+  "po_number": "4510003364",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100002021",
+  "posting_date": "2026-05-23",
+  "quantity": null,
+  "value": "23500.00",
+  "reference": null
+ },
+ {
+  "po_number": "4510003364",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002056",
+  "posting_date": "2026-09-25",
+  "quantity": null,
+  "value": "23500.00",
+  "reference": "2026-09-6273"
+ },
+ {
+  "po_number": "4510003614",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100000262",
+  "posting_date": "2026-05-19",
+  "quantity": "32",
+  "value": "1436.16",
+  "reference": null
+ },
+ {
+  "po_number": "4510003614",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100000258",
+  "posting_date": "2026-09-08",
+  "quantity": "26",
+  "value": "1166.88",
+  "reference": null
+ },
+ {
+  "po_number": "4510004359",
+  "po_item": "30",
+  "event": "GR",
+  "doc_number": "5100000818",
+  "posting_date": "2026-05-07",
+  "quantity": "62",
+  "value": "2258.04",
+  "reference": null
+ },
+ {
+  "po_number": "4510004359",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100000810",
+  "posting_date": "2026-06-02",
+  "quantity": "575",
+  "value": "764.75",
+  "reference": null
+ },
+ {
+  "po_number": "4510004359",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000752",
+  "posting_date": "2026-06-18",
+  "quantity": "120",
+  "value": "2462.40",
+  "reference": null
+ },
+ {
+  "po_number": "4510004359",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100000771",
+  "posting_date": "2026-07-22",
+  "quantity": "83",
+  "value": "110.39",
+  "reference": null
+ },
+ {
+  "po_number": "4510004359",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100000840",
+  "posting_date": "2026-09-24",
+  "quantity": "120",
+  "value": "2462.40",
+  "reference": "SI002974"
+ },
+ {
+  "po_number": "4510004359",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100000840",
+  "posting_date": "2026-09-24",
+  "quantity": "658",
+  "value": "875.14",
+  "reference": "SI002974"
+ },
+ {
+  "po_number": "4510004359",
+  "po_item": "30",
+  "event": "IR",
+  "doc_number": "5100000840",
+  "posting_date": "2026-09-24",
+  "quantity": "62",
+  "value": "2258.04",
+  "reference": "SI002974"
+ },
+ {
+  "po_number": "4510009436",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000321",
+  "posting_date": "2026-11-03",
+  "quantity": "44",
+  "value": "8131.20",
+  "reference": null
+ },
+ {
+  "po_number": "4510012639",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001579",
+  "posting_date": "2026-10-07",
+  "quantity": "8",
+  "value": "227.68",
+  "reference": null
+ },
+ {
+  "po_number": "4510012639",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001562",
+  "posting_date": "2026-10-21",
+  "quantity": "5",
+  "value": "142.30",
+  "reference": null
+ },
+ {
+  "po_number": "4510012639",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100001594",
+  "posting_date": "2026-11-10",
+  "quantity": "13",
+  "value": "369.98",
+  "reference": "SI002998"
+ },
+ {
+  "po_number": "4510013392",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000023",
+  "posting_date": "2026-10-03",
+  "quantity": "11880",
+  "value": "4989.60",
+  "reference": null
+ },
+ {
+  "po_number": "4510013674",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003032",
+  "posting_date": "2026-06-28",
+  "quantity": "8036",
+  "value": "7393.12",
+  "reference": null
+ },
+ {
+  "po_number": "4510013674",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100003071",
+  "posting_date": "2026-07-21",
+  "quantity": "183",
+  "value": "22027.71",
+  "reference": null
+ },
+ {
+  "po_number": "4510013674",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003096",
+  "posting_date": "2026-08-09",
+  "quantity": "8036",
+  "value": "7393.12",
+  "reference": "SI003049"
+ },
+ {
+  "po_number": "4510013674",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100003096",
+  "posting_date": "2026-08-09",
+  "quantity": "183",
+  "value": "22027.71",
+  "reference": "SI003049"
+ },
+ {
+  "po_number": "4510015297",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001388",
+  "posting_date": "2026-10-19",
+  "quantity": "1496",
+  "value": "927.52",
+  "reference": null
+ },
+ {
+  "po_number": "4510015297",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001379",
+  "posting_date": "2026-10-31",
+  "quantity": "1421",
+  "value": "881.02",
+  "reference": null
+ },
+ {
+  "po_number": "4510015837",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100002248",
+  "posting_date": "2026-11-04",
+  "quantity": "114",
+  "value": "2762.22",
+  "reference": null
+ },
+ {
+  "po_number": "4510016936",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100002088",
+  "posting_date": "2026-10-25",
+  "quantity": null,
+  "value": "66000.00",
+  "reference": null
+ },
+ {
+  "po_number": "4510016936",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002138",
+  "posting_date": "2026-11-16",
+  "quantity": null,
+  "value": "17835.45",
+  "reference": "TX_001175"
+ },
+ {
+  "po_number": "4510016936",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002112",
+  "posting_date": "2026-11-26",
+  "quantity": null,
+  "value": "751.53",
+  "reference": "TX_001161"
+ },
+ {
+  "po_number": "4510016936",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002121",
+  "posting_date": "2026-11-26",
+  "quantity": null,
+  "value": "15840.37",
+  "reference": "TX_001171"
+ },
+ {
+  "po_number": "4510016936",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002115",
+  "posting_date": "2026-12-07",
+  "quantity": null,
+  "value": "11732.26",
+  "reference": "TX_001169"
+ },
+ {
+  "po_number": "4510016936",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002167",
+  "posting_date": "2026-12-07",
+  "quantity": null,
+  "value": "19840.39",
+  "reference": "TX_001177"
+ },
+ {
+  "po_number": "4510017192",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001731",
+  "posting_date": "2026-04-09",
+  "quantity": "358",
+  "value": "10328.30",
+  "reference": null
+ },
+ {
+  "po_number": "4510017192",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001763",
+  "posting_date": "2026-04-15",
+  "quantity": "32",
+  "value": "923.20",
+  "reference": null
+ },
+ {
+  "po_number": "4510017192",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100001821",
+  "posting_date": "2026-08-21",
+  "quantity": "353",
+  "value": "10184.05",
+  "reference": "2026-08-2790"
+ },
+ {
+  "po_number": "4510017192",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100001795",
+  "posting_date": "2026-09-23",
+  "quantity": "22",
+  "value": "634.70",
+  "reference": "2026-09-2781"
+ },
+ {
+  "po_number": "4510017192",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100001839",
+  "posting_date": "2026-11-23",
+  "quantity": "15",
+  "value": "432.75",
+  "reference": "2026-11-2797"
+ },
+ {
+  "po_number": "4510017683",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001068",
+  "posting_date": "2026-04-19",
+  "quantity": "457",
+  "value": "17196.91",
+  "reference": null
+ },
+ {
+  "po_number": "4510018174",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003619",
+  "posting_date": "2026-06-28",
+  "quantity": "4653",
+  "value": "5025.24",
+  "reference": null
+ },
+ {
+  "po_number": "4510018174",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003585",
+  "posting_date": "2026-08-01",
+  "quantity": "309",
+  "value": "333.72",
+  "reference": null
+ },
+ {
+  "po_number": "4510018174",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003606",
+  "posting_date": "2026-08-20",
+  "quantity": "5081",
+  "value": "5487.48",
+  "reference": null
+ },
+ {
+  "po_number": "4510018174",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003632",
+  "posting_date": "2026-11-23",
+  "quantity": "10043",
+  "value": "10846.44",
+  "reference": "CO00INV06785"
+ },
+ {
+  "po_number": "4510018499",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000210",
+  "posting_date": "2026-10-24",
+  "quantity": "62",
+  "value": "1294.56",
+  "reference": null
+ },
+ {
+  "po_number": "4510018499",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100000236",
+  "posting_date": "2026-11-03",
+  "quantity": "16",
+  "value": "1275.84",
+  "reference": null
+ },
+ {
+  "po_number": "4510019543",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000930",
+  "posting_date": "2026-10-24",
+  "quantity": "242",
+  "value": "18055.62",
+  "reference": null
+ },
+ {
+  "po_number": "4510019543",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000940",
+  "posting_date": "2026-11-01",
+  "quantity": "-242",
+  "value": "-18055.62",
+  "reference": null
+ },
+ {
+  "po_number": "4510019806",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001024",
+  "posting_date": "2026-04-23",
+  "quantity": "170",
+  "value": "3323.50",
+  "reference": null
+ },
+ {
+  "po_number": "4510019806",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100001051",
+  "posting_date": "2026-06-26",
+  "quantity": "89",
+  "value": "1739.95",
+  "reference": "2026-06-3586"
+ },
+ {
+  "po_number": "4510020287",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001086",
+  "posting_date": "2026-04-06",
+  "quantity": "20639",
+  "value": "2063.90",
+  "reference": null
+ },
+ {
+  "po_number": "4510020287",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100001087",
+  "posting_date": "2026-06-25",
+  "quantity": "30",
+  "value": "2036.40",
+  "reference": null
+ },
+ {
+  "po_number": "4510020381",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003908",
+  "posting_date": "2026-11-13",
+  "quantity": "380",
+  "value": "368.60",
+  "reference": null
+ },
+ {
+  "po_number": "4510020997",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100002760",
+  "posting_date": "2026-08-14",
+  "quantity": "4",
+  "value": "76.28",
+  "reference": null
+ },
+ {
+  "po_number": "4510020997",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100002814",
+  "posting_date": "2026-08-26",
+  "quantity": "8",
+  "value": "634.96",
+  "reference": null
+ },
+ {
+  "po_number": "4510020997",
+  "po_item": "30",
+  "event": "GR",
+  "doc_number": "5100002843",
+  "posting_date": "2026-09-06",
+  "quantity": "56",
+  "value": "40.32",
+  "reference": null
+ },
+ {
+  "po_number": "4510020997",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100002777",
+  "posting_date": "2026-09-09",
+  "quantity": "14",
+  "value": "266.98",
+  "reference": null
+ },
+ {
+  "po_number": "4510020997",
+  "po_item": "30",
+  "event": "GR",
+  "doc_number": "5100002841",
+  "posting_date": "2026-09-11",
+  "quantity": "125",
+  "value": "90.00",
+  "reference": null
+ },
+ {
+  "po_number": "4510020997",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002904",
+  "posting_date": "2026-09-27",
+  "quantity": "2",
+  "value": "38.14",
+  "reference": "SI003034"
+ },
+ {
+  "po_number": "4510020997",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100002904",
+  "posting_date": "2026-09-27",
+  "quantity": "3",
+  "value": "238.11",
+  "reference": "SI003034"
+ },
+ {
+  "po_number": "4510020997",
+  "po_item": "30",
+  "event": "IR",
+  "doc_number": "5100002904",
+  "posting_date": "2026-09-27",
+  "quantity": "111",
+  "value": "79.92",
+  "reference": "SI003034"
+ },
+ {
+  "po_number": "4510020997",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002864",
+  "posting_date": "2026-10-10",
+  "quantity": "10",
+  "value": "190.70",
+  "reference": "SI003032"
+ },
+ {
+  "po_number": "4510020997",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100002864",
+  "posting_date": "2026-10-10",
+  "quantity": "1",
+  "value": "79.37",
+  "reference": "SI003032"
+ },
+ {
+  "po_number": "4510020997",
+  "po_item": "30",
+  "event": "IR",
+  "doc_number": "5100002864",
+  "posting_date": "2026-10-10",
+  "quantity": "14",
+  "value": "10.08",
+  "reference": "SI003032"
+ },
+ {
+  "po_number": "4510020997",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002927",
+  "posting_date": "2026-10-20",
+  "quantity": "6",
+  "value": "114.42",
+  "reference": "SI003042"
+ },
+ {
+  "po_number": "4510020997",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100002927",
+  "posting_date": "2026-10-20",
+  "quantity": "4",
+  "value": "317.48",
+  "reference": "SI003042"
+ },
+ {
+  "po_number": "4510020997",
+  "po_item": "30",
+  "event": "IR",
+  "doc_number": "5100002927",
+  "posting_date": "2026-10-20",
+  "quantity": "56",
+  "value": "40.32",
+  "reference": "SI003042"
+ },
+ {
+  "po_number": "4510022865",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001614",
+  "posting_date": "2026-06-06",
+  "quantity": "305",
+  "value": "286.70",
+  "reference": null
+ },
+ {
+  "po_number": "4510022865",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001652",
+  "posting_date": "2026-06-11",
+  "quantity": "466",
+  "value": "438.04",
+  "reference": null
+ },
+ {
+  "po_number": "4510022865",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001674",
+  "posting_date": "2026-07-16",
+  "quantity": "721",
+  "value": "677.74",
+  "reference": null
+ },
+ {
+  "po_number": "4510022865",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100001696",
+  "posting_date": "2026-09-26",
+  "quantity": "162",
+  "value": "152.28",
+  "reference": "F26/01794"
+ },
+ {
+  "po_number": "4510022865",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100001698",
+  "posting_date": "2026-09-28",
+  "quantity": "1330",
+  "value": "1250.20",
+  "reference": "F26/01800"
+ },
+ {
+  "po_number": "4510027376",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003452",
+  "posting_date": "2026-09-03",
+  "quantity": "12013",
+  "value": "12373.39",
+  "reference": null
+ },
+ {
+  "po_number": "4510027376",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003454",
+  "posting_date": "2026-10-07",
+  "quantity": "12013",
+  "value": "12373.39",
+  "reference": "00004978"
+ },
+ {
+  "po_number": "4510028096",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100002702",
+  "posting_date": "2026-07-26",
+  "quantity": "86",
+  "value": "180.60",
+  "reference": null
+ },
+ {
+  "po_number": "4510028096",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100002739",
+  "posting_date": "2026-08-27",
+  "quantity": "42",
+  "value": "518.70",
+  "reference": null
+ },
+ {
+  "po_number": "4510028096",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002746",
+  "posting_date": "2026-10-23",
+  "quantity": "86",
+  "value": "180.60",
+  "reference": "INV-06162"
+ },
+ {
+  "po_number": "4510028096",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100002746",
+  "posting_date": "2026-10-23",
+  "quantity": "42",
+  "value": "518.70",
+  "reference": "INV-06162"
+ },
+ {
+  "po_number": "4510028412",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001315",
+  "posting_date": "2026-09-05",
+  "quantity": "10",
+  "value": "175.30",
+  "reference": null
+ },
+ {
+  "po_number": "4510028412",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100001344",
+  "posting_date": "2026-09-13",
+  "quantity": "4",
+  "value": "1511.80",
+  "reference": null
+ },
+ {
+  "po_number": "4510028782",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000507",
+  "posting_date": "2026-03-15",
+  "quantity": "493",
+  "value": "300.73",
+  "reference": null
+ },
+ {
+  "po_number": "4510028782",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100000514",
+  "posting_date": "2026-08-24",
+  "quantity": "493",
+  "value": "300.73",
+  "reference": "FV/2362/08/2026"
+ },
+ {
+  "po_number": "4510030308",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100002489",
+  "posting_date": "2026-05-18",
+  "quantity": "23",
+  "value": "1119.18",
+  "reference": null
+ },
+ {
+  "po_number": "4510030308",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100002443",
+  "posting_date": "2026-06-16",
+  "quantity": "14",
+  "value": "407.26",
+  "reference": null
+ },
+ {
+  "po_number": "4510030308",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100002460",
+  "posting_date": "2026-07-07",
+  "quantity": "3",
+  "value": "87.27",
+  "reference": null
+ },
+ {
+  "po_number": "4510030308",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100002512",
+  "posting_date": "2026-07-15",
+  "quantity": "7",
+  "value": "340.62",
+  "reference": null
+ },
+ {
+  "po_number": "4510030308",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002568",
+  "posting_date": "2026-09-22",
+  "quantity": "6",
+  "value": "174.54",
+  "reference": "SI003030"
+ },
+ {
+  "po_number": "4510030308",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100002568",
+  "posting_date": "2026-09-22",
+  "quantity": "14",
+  "value": "681.24",
+  "reference": "SI003030"
+ },
+ {
+  "po_number": "4510030308",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002537",
+  "posting_date": "2026-09-27",
+  "quantity": "10",
+  "value": "290.90",
+  "reference": "SI003024"
+ },
+ {
+  "po_number": "4510030308",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100002537",
+  "posting_date": "2026-09-27",
+  "quantity": "10",
+  "value": "486.60",
+  "reference": "SI003024"
+ },
+ {
+  "po_number": "4510030308",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002532",
+  "posting_date": "2026-10-04",
+  "quantity": "1",
+  "value": "29.09",
+  "reference": "SI003022"
+ },
+ {
+  "po_number": "4510030308",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100002532",
+  "posting_date": "2026-10-04",
+  "quantity": "6",
+  "value": "291.96",
+  "reference": "SI003022"
+ },
+ {
+  "po_number": "4510032478",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100002192",
+  "posting_date": "2026-04-15",
+  "quantity": null,
+  "value": "1343.74",
+  "reference": null
+ },
+ {
+  "po_number": "4510032478",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100002177",
+  "posting_date": "2026-05-27",
+  "quantity": null,
+  "value": "9156.26",
+  "reference": null
+ },
+ {
+  "po_number": "4510032478",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002197",
+  "posting_date": "2026-08-07",
+  "quantity": null,
+  "value": "8747.35",
+  "reference": "INV-03092"
+ },
+ {
+  "po_number": "4510032478",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002227",
+  "posting_date": "2026-08-25",
+  "quantity": null,
+  "value": "1353.51",
+  "reference": "INV-03095"
+ },
+ {
+  "po_number": "4510034884",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100002627",
+  "posting_date": "2026-04-15",
+  "quantity": "314",
+  "value": "2653.30",
+  "reference": null
+ },
+ {
+  "po_number": "4510034884",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100002608",
+  "posting_date": "2026-06-06",
+  "quantity": "642",
+  "value": "7980.06",
+  "reference": null
+ },
+ {
+  "po_number": "4510034884",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002677",
+  "posting_date": "2026-09-07",
+  "quantity": "205",
+  "value": "2548.15",
+  "reference": "2026-09-3597"
+ },
+ {
+  "po_number": "4510034884",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100002677",
+  "posting_date": "2026-09-07",
+  "quantity": "38",
+  "value": "321.10",
+  "reference": "2026-09-3597"
+ },
+ {
+  "po_number": "4510034884",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002697",
+  "posting_date": "2026-09-15",
+  "quantity": "385",
+  "value": "4785.55",
+  "reference": "2026-09-3603"
+ },
+ {
+  "po_number": "4510034884",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100002697",
+  "posting_date": "2026-09-15",
+  "quantity": "191",
+  "value": "1613.95",
+  "reference": "2026-09-3603"
+ },
+ {
+  "po_number": "4510034884",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002667",
+  "posting_date": "2026-09-29",
+  "quantity": "52",
+  "value": "646.36",
+  "reference": "2026-09-3596"
+ },
+ {
+  "po_number": "4510034884",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100002667",
+  "posting_date": "2026-09-29",
+  "quantity": "85",
+  "value": "718.25",
+  "reference": "2026-09-3596"
+ },
+ {
+  "po_number": "4510037343",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100000866",
+  "posting_date": "2026-05-15",
+  "quantity": "196",
+  "value": "3823.96",
+  "reference": null
+ },
+ {
+  "po_number": "4510037343",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100000894",
+  "posting_date": "2026-07-24",
+  "quantity": "196",
+  "value": "3823.96",
+  "reference": "RG2026-04152"
+ },
+ {
+  "po_number": "4510038070",
+  "po_item": "40",
+  "event": "GR",
+  "doc_number": "5100000464",
+  "posting_date": "2026-05-25",
+  "quantity": "1",
+  "value": "58.77",
+  "reference": null
+ },
+ {
+  "po_number": "4510038070",
+  "po_item": "30",
+  "event": "GR",
+  "doc_number": "5100000424",
+  "posting_date": "2026-06-22",
+  "quantity": "56",
+  "value": "644.56",
+  "reference": null
+ },
+ {
+  "po_number": "4510038070",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000324",
+  "posting_date": "2026-07-24",
+  "quantity": "770",
+  "value": "893.20",
+  "reference": null
+ },
+ {
+  "po_number": "4510038070",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100000382",
+  "posting_date": "2026-10-04",
+  "quantity": "28",
+  "value": "340.48",
+  "reference": null
+ },
+ {
+  "po_number": "4510038070",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000343",
+  "posting_date": "2026-10-21",
+  "quantity": "354",
+  "value": "410.64",
+  "reference": null
+ },
+ {
+  "po_number": "4510038070",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100000399",
+  "posting_date": "2026-11-15",
+  "quantity": "25",
+  "value": "304.00",
+  "reference": null
+ },
+ {
+  "po_number": "4510039419",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003933",
+  "posting_date": "2026-10-08",
+  "quantity": "4",
+  "value": "487.96",
+  "reference": null
+ },
+ {
+  "po_number": "4510040219",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000477",
+  "posting_date": "2026-09-23",
+  "quantity": "567",
+  "value": "742.77",
+  "reference": null
+ },
+ {
+  "po_number": "4510047269",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100000652",
+  "posting_date": "2026-09-13",
+  "quantity": "1",
+  "value": "15.76",
+  "reference": null
+ },
+ {
+  "po_number": "4510047269",
+  "po_item": "30",
+  "event": "GR",
+  "doc_number": "5100000656",
+  "posting_date": "2026-09-25",
+  "quantity": "168",
+  "value": "40.32",
+  "reference": null
+ },
+ {
+  "po_number": "4510047269",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000638",
+  "posting_date": "2026-10-01",
+  "quantity": "1",
+  "value": "66.80",
+  "reference": null
+ },
+ {
+  "po_number": "4510047269",
+  "po_item": "40",
+  "event": "GR",
+  "doc_number": "5100000692",
+  "posting_date": "2026-10-01",
+  "quantity": "1",
+  "value": "6.20",
+  "reference": null
+ },
+ {
+  "po_number": "4510047269",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000640",
+  "posting_date": "2026-10-03",
+  "quantity": "1",
+  "value": "66.80",
+  "reference": null
+ },
+ {
+  "po_number": "4510047269",
+  "po_item": "40",
+  "event": "GR",
+  "doc_number": "5100000693",
+  "posting_date": "2026-10-09",
+  "quantity": "4",
+  "value": "24.80",
+  "reference": null
+ },
+ {
+  "po_number": "4510047269",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100000703",
+  "posting_date": "2026-11-07",
+  "quantity": "1",
+  "value": "66.80",
+  "reference": "FV/2392/11/2026"
+ },
+ {
+  "po_number": "4510047269",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100000703",
+  "posting_date": "2026-11-07",
+  "quantity": "1",
+  "value": "15.76",
+  "reference": "FV/2392/11/2026"
+ },
+ {
+  "po_number": "4510047269",
+  "po_item": "30",
+  "event": "IR",
+  "doc_number": "5100000703",
+  "posting_date": "2026-11-07",
+  "quantity": "6",
+  "value": "1.44",
+  "reference": "FV/2392/11/2026"
+ },
+ {
+  "po_number": "4510047269",
+  "po_item": "40",
+  "event": "IR",
+  "doc_number": "5100000703",
+  "posting_date": "2026-11-07",
+  "quantity": "3",
+  "value": "18.60",
+  "reference": "FV/2392/11/2026"
+ },
+ {
+  "po_number": "4510047269",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100000713",
+  "posting_date": "2026-11-17",
+  "quantity": "1",
+  "value": "66.80",
+  "reference": "FV/2401/11/2026"
+ },
+ {
+  "po_number": "4510047269",
+  "po_item": "30",
+  "event": "IR",
+  "doc_number": "5100000713",
+  "posting_date": "2026-11-17",
+  "quantity": "162",
+  "value": "38.88",
+  "reference": "FV/2401/11/2026"
+ },
+ {
+  "po_number": "4510047269",
+  "po_item": "40",
+  "event": "IR",
+  "doc_number": "5100000713",
+  "posting_date": "2026-11-17",
+  "quantity": "2",
+  "value": "12.40",
+  "reference": "FV/2401/11/2026"
+ },
+ {
+  "po_number": "4510048905",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100003173",
+  "posting_date": "2026-09-14",
+  "quantity": null,
+  "value": "746.34",
+  "reference": null
+ },
+ {
+  "po_number": "4510048905",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003189",
+  "posting_date": "2026-10-05",
+  "quantity": null,
+  "value": "746.34",
+  "reference": "RG2026-04167"
+ },
+ {
+  "po_number": "4510049591",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003823",
+  "posting_date": "2026-06-25",
+  "quantity": "215",
+  "value": "344.00",
+  "reference": null
+ },
+ {
+  "po_number": "4510049591",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003843",
+  "posting_date": "2026-08-17",
+  "quantity": "370",
+  "value": "592.00",
+  "reference": null
+ },
+ {
+  "po_number": "4510049591",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003852",
+  "posting_date": "2026-08-23",
+  "quantity": "3879",
+  "value": "6206.40",
+  "reference": null
+ },
+ {
+  "po_number": "4510049591",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003876",
+  "posting_date": "2026-11-05",
+  "quantity": "2198",
+  "value": "3516.80",
+  "reference": "2026-11-2814"
+ },
+ {
+  "po_number": "4510054977",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003527",
+  "posting_date": "2026-06-28",
+  "quantity": "82",
+  "value": "11485.74",
+  "reference": null
+ },
+ {
+  "po_number": "4510054977",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003549",
+  "posting_date": "2026-07-16",
+  "quantity": "135",
+  "value": "18909.45",
+  "reference": null
+ },
+ {
+  "po_number": "4510054977",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003500",
+  "posting_date": "2026-07-27",
+  "quantity": "102",
+  "value": "14287.14",
+  "reference": null
+ },
+ {
+  "po_number": "4510054977",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003558",
+  "posting_date": "2026-09-09",
+  "quantity": "204",
+  "value": "28574.28",
+  "reference": "2026-09-2804"
+ },
+ {
+  "po_number": "4510055526",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100004259",
+  "posting_date": "2026-09-14",
+  "quantity": "726",
+  "value": "733.26",
+  "reference": null
+ },
+ {
+  "po_number": "4510055526",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100004285",
+  "posting_date": "2026-11-02",
+  "quantity": "381",
+  "value": "384.81",
+  "reference": null
+ },
+ {
+  "po_number": "4510056697",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100000597",
+  "posting_date": "2026-09-08",
+  "quantity": "11",
+  "value": "767.47",
+  "reference": null
+ },
+ {
+  "po_number": "4510056697",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100000575",
+  "posting_date": "2026-10-01",
+  "quantity": "11",
+  "value": "767.47",
+  "reference": null
+ },
+ {
+  "po_number": "4510056697",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000538",
+  "posting_date": "2026-10-04",
+  "quantity": "92",
+  "value": "2339.56",
+  "reference": null
+ },
+ {
+  "po_number": "4510056697",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100000623",
+  "posting_date": "2026-11-08",
+  "quantity": "92",
+  "value": "2339.56",
+  "reference": "INV-06139"
+ },
+ {
+  "po_number": "4510056697",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100000623",
+  "posting_date": "2026-11-08",
+  "quantity": "22",
+  "value": "1534.94",
+  "reference": "INV-06139"
+ },
+ {
+  "po_number": "4510056922",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100004178",
+  "posting_date": "2026-11-09",
+  "quantity": "11",
+  "value": "523.93",
+  "reference": null
+ },
+ {
+  "po_number": "4510056922",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100004195",
+  "posting_date": "2026-11-23",
+  "quantity": "11",
+  "value": "523.93",
+  "reference": "SI003136"
+ },
+ {
+  "po_number": "4510058416",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001467",
+  "posting_date": "2026-04-23",
+  "quantity": "47",
+  "value": "1609.75",
+  "reference": null
+ },
+ {
+  "po_number": "4510058416",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001490",
+  "posting_date": "2026-07-03",
+  "quantity": "199",
+  "value": "6815.75",
+  "reference": null
+ },
+ {
+  "po_number": "4510058416",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100001526",
+  "posting_date": "2026-09-17",
+  "quantity": "246",
+  "value": "8425.49",
+  "reference": "SI002988"
+ },
+ {
+  "po_number": "4510060261",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100004146",
+  "posting_date": "2026-10-17",
+  "quantity": "13",
+  "value": "93.47",
+  "reference": null
+ },
+ {
+  "po_number": "4510060261",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100004143",
+  "posting_date": "2026-11-17",
+  "quantity": "19",
+  "value": "136.61",
+  "reference": null
+ },
+ {
+  "po_number": "4510060527",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001105",
+  "posting_date": "2026-08-29",
+  "quantity": "31",
+  "value": "411.68",
+  "reference": null
+ },
+ {
+  "po_number": "4510060527",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001137",
+  "posting_date": "2026-08-29",
+  "quantity": "312",
+  "value": "4143.36",
+  "reference": null
+ },
+ {
+  "po_number": "4510060527",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001096",
+  "posting_date": "2026-09-08",
+  "quantity": "59",
+  "value": "783.52",
+  "reference": null
+ },
+ {
+  "po_number": "4510064226",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100004301",
+  "posting_date": "2026-10-27",
+  "quantity": "200",
+  "value": "1178.00",
+  "reference": null
+ },
+ {
+  "po_number": "4510066683",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100000290",
+  "posting_date": "2026-07-11",
+  "quantity": "12",
+  "value": "735.36",
+  "reference": null
+ },
+ {
+  "po_number": "4510067537",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001928",
+  "posting_date": "2026-07-23",
+  "quantity": "119",
+  "value": "1476.79",
+  "reference": null
+ },
+ {
+  "po_number": "4510067537",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100001988",
+  "posting_date": "2026-09-09",
+  "quantity": "91",
+  "value": "1129.31",
+  "reference": "A.2026.1977"
+ },
+ {
+  "po_number": "4510067537",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100001966",
+  "posting_date": "2026-10-29",
+  "quantity": "28",
+  "value": "347.48",
+  "reference": "A.2026.1973"
+ },
+ {
+  "po_number": "4510069219",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003333",
+  "posting_date": "2026-08-28",
+  "quantity": "55",
+  "value": "2899.05",
+  "reference": null
+ },
+ {
+  "po_number": "4510069219",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003302",
+  "posting_date": "2026-09-20",
+  "quantity": "5",
+  "value": "263.55",
+  "reference": null
+ },
+ {
+  "po_number": "4510069219",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003357",
+  "posting_date": "2026-10-12",
+  "quantity": "30",
+  "value": "1581.30",
+  "reference": "SI003075"
+ },
+ {
+  "po_number": "4510071207",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100000274",
+  "posting_date": "2026-05-29",
+  "quantity": null,
+  "value": "958.43",
+  "reference": null
+ },
+ {
+  "po_number": "4510071207",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100000287",
+  "posting_date": "2026-09-03",
+  "quantity": null,
+  "value": "414.53",
+  "reference": null
+ },
+ {
+  "po_number": "4510071207",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100000285",
+  "posting_date": "2026-11-29",
+  "quantity": null,
+  "value": "975.14",
+  "reference": null
+ },
+ {
+  "po_number": "4510072488",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003218",
+  "posting_date": "2026-10-08",
+  "quantity": "947",
+  "value": "1789.83",
+  "reference": null
+ },
+ {
+  "po_number": "4510072488",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003226",
+  "posting_date": "2026-10-08",
+  "quantity": "989",
+  "value": "1869.21",
+  "reference": null
+ },
+ {
+  "po_number": "4510072488",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003268",
+  "posting_date": "2026-11-08",
+  "quantity": "34",
+  "value": "64.26",
+  "reference": "SI003061"
+ },
+ {
+  "po_number": "4510072488",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003261",
+  "posting_date": "2026-11-17",
+  "quantity": "1902",
+  "value": "3594.78",
+  "reference": "SI003055"
+ },
+ {
+  "po_number": "4510073896",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100002958",
+  "posting_date": "2026-05-19",
+  "quantity": "67",
+  "value": "2887.70",
+  "reference": null
+ },
+ {
+  "po_number": "4510073896",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100002983",
+  "posting_date": "2026-07-05",
+  "quantity": "48",
+  "value": "17417.28",
+  "reference": null
+ },
+ {
+  "po_number": "4510073896",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003014",
+  "posting_date": "2026-10-24",
+  "quantity": "67",
+  "value": "2887.70",
+  "reference": "INV-06775"
+ },
+ {
+  "po_number": "4510073896",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100003014",
+  "posting_date": "2026-10-24",
+  "quantity": "48",
+  "value": "17417.28",
+  "reference": "INV-06775"
+ },
+ {
+  "po_number": "4510076122",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000043",
+  "posting_date": "2026-08-21",
+  "quantity": "17121",
+  "value": "4451.46",
+  "reference": null
+ },
+ {
+  "po_number": "4510076122",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000031",
+  "posting_date": "2026-08-29",
+  "quantity": "12988",
+  "value": "3376.88",
+  "reference": null
+ },
+ {
+  "po_number": "4510076756",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100004020",
+  "posting_date": "2026-06-09",
+  "quantity": "1642",
+  "value": "3727.34",
+  "reference": null
+ },
+ {
+  "po_number": "4510076756",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003960",
+  "posting_date": "2026-06-24",
+  "quantity": "72",
+  "value": "163.44",
+  "reference": null
+ },
+ {
+  "po_number": "4510076756",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003997",
+  "posting_date": "2026-07-05",
+  "quantity": "3400",
+  "value": "7718.00",
+  "reference": null
+ },
+ {
+  "po_number": "4510076756",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100004021",
+  "posting_date": "2026-09-18",
+  "quantity": "2974",
+  "value": "6750.98",
+  "reference": "SI003124"
+ },
+ {
+  "po_number": "4510079054",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003191",
+  "posting_date": "2026-10-20",
+  "quantity": "4",
+  "value": "1505.56",
+  "reference": "00003853"
+ },
+ {
+  "po_number": "4510079383",
+  "po_item": "30",
+  "event": "GR",
+  "doc_number": "5100001222",
+  "posting_date": "2026-07-27",
+  "quantity": "7",
+  "value": "156.45",
+  "reference": null
+ },
+ {
+  "po_number": "4510079383",
+  "po_item": "40",
+  "event": "GR",
+  "doc_number": "5100001261",
+  "posting_date": "2026-07-29",
+  "quantity": "57",
+  "value": "1317.84",
+  "reference": null
+ },
+ {
+  "po_number": "4510079383",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001153",
+  "posting_date": "2026-08-19",
+  "quantity": "109",
+  "value": "1226.25",
+  "reference": null
+ },
+ {
+  "po_number": "4510079383",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100001183",
+  "posting_date": "2026-09-01",
+  "quantity": "8",
+  "value": "1025.52",
+  "reference": null
+ },
+ {
+  "po_number": "4510079383",
+  "po_item": "30",
+  "event": "GR",
+  "doc_number": "5100001226",
+  "posting_date": "2026-09-06",
+  "quantity": "47",
+  "value": "1050.45",
+  "reference": null
+ },
+ {
+  "po_number": "4510079383",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100001298",
+  "posting_date": "2026-11-27",
+  "quantity": "66",
+  "value": "742.50",
+  "reference": "RG2026-04674"
+ },
+ {
+  "po_number": "4510079383",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100001298",
+  "posting_date": "2026-11-27",
+  "quantity": "4",
+  "value": "512.76",
+  "reference": "RG2026-04674"
+ },
+ {
+  "po_number": "4510079383",
+  "po_item": "30",
+  "event": "IR",
+  "doc_number": "5100001298",
+  "posting_date": "2026-11-27",
+  "quantity": "33",
+  "value": "737.55",
+  "reference": "RG2026-04674"
+ },
+ {
+  "po_number": "4510079383",
+  "po_item": "40",
+  "event": "IR",
+  "doc_number": "5100001298",
+  "posting_date": "2026-11-27",
+  "quantity": "36",
+  "value": "832.32",
+  "reference": "RG2026-04674"
+ },
+ {
+  "po_number": "4510079838",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001901",
+  "posting_date": "2026-06-08",
+  "quantity": "2",
+  "value": "477.12",
+  "reference": null
+ },
+ {
+  "po_number": "4510079838",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100001877",
+  "posting_date": "2026-06-15",
+  "quantity": "2",
+  "value": "477.12",
+  "reference": null
+ },
+ {
+  "po_number": "4510079838",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100001911",
+  "posting_date": "2026-09-10",
+  "quantity": "4",
+  "value": "954.24",
+  "reference": "SI003005"
+ },
+ {
+  "po_number": "4510084653",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100004216",
+  "posting_date": "2026-07-10",
+  "quantity": "3",
+  "value": "2715.24",
+  "reference": null
+ },
+ {
+  "po_number": "4510084653",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100004220",
+  "posting_date": "2026-10-24",
+  "quantity": "2",
+  "value": "1810.16",
+  "reference": "FA 2026 5743"
+ },
+ {
+  "po_number": "4510085156",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100003151",
+  "posting_date": "2026-10-06",
+  "quantity": "112",
+  "value": "792.96",
+  "reference": null
+ },
+ {
+  "po_number": "4510085156",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100003117",
+  "posting_date": "2026-10-07",
+  "quantity": "112",
+  "value": "792.96",
+  "reference": null
+ },
+ {
+  "po_number": "4510085156",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003164",
+  "posting_date": "2026-10-20",
+  "quantity": "224",
+  "value": "1585.92",
+  "reference": "2026-10-6298"
+ },
+ {
+  "po_number": "4510086711",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003655",
+  "posting_date": "2026-09-16",
+  "quantity": "408",
+  "value": "3949.44",
+  "reference": null
+ },
+ {
+  "po_number": "4510089352",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100003718",
+  "posting_date": "2026-11-06",
+  "quantity": "303",
+  "value": "3451.17",
+  "reference": null
+ },
+ {
+  "po_number": "4510089352",
+  "po_item": "30",
+  "event": "GR",
+  "doc_number": "5100003740",
+  "posting_date": "2026-11-06",
+  "quantity": "19",
+  "value": "2230.41",
+  "reference": null
+ },
+ {
+  "po_number": "4510089352",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003682",
+  "posting_date": "2026-11-13",
+  "quantity": "47",
+  "value": "5593.00",
+  "reference": null
+ },
+ {
+  "po_number": "4510089352",
+  "po_item": "30",
+  "event": "GR",
+  "doc_number": "5100003804",
+  "posting_date": "2026-11-15",
+  "quantity": "7",
+  "value": "821.73",
+  "reference": null
+ },
+ {
+  "po_number": "4510089352",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100003697",
+  "posting_date": "2026-11-21",
+  "quantity": "29",
+  "value": "330.31",
+  "reference": null
+ },
+ {
+  "po_number": "4510089352",
+  "po_item": "30",
+  "event": "GR",
+  "doc_number": "5100003779",
+  "posting_date": "2026-11-23",
+  "quantity": "5",
+  "value": "586.95",
+  "reference": null
+ },
+ {
+  "po_number": "4510089352",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003815",
+  "posting_date": "2026-11-24",
+  "quantity": "19",
+  "value": "2261.00",
+  "reference": "FV/2425/11/2026"
+ },
+ {
+  "po_number": "4510089352",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100003815",
+  "posting_date": "2026-11-24",
+  "quantity": "178",
+  "value": "2027.42",
+  "reference": "FV/2425/11/2026"
+ },
+ {
+  "po_number": "4510089352",
+  "po_item": "30",
+  "event": "IR",
+  "doc_number": "5100003815",
+  "posting_date": "2026-11-24",
+  "quantity": "17",
+  "value": "1995.63",
+  "reference": "FV/2425/11/2026"
+ },
+ {
+  "po_number": "4510090234",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100000990",
+  "posting_date": "2026-09-30",
+  "quantity": "162",
+  "value": "1007.64",
+  "reference": null
+ },
+ {
+  "po_number": "4510090234",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000964",
+  "posting_date": "2026-10-10",
+  "quantity": "739",
+  "value": "1012.43",
+  "reference": null
+ },
+ {
+  "po_number": "4510091319",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003380",
+  "posting_date": "2026-05-27",
+  "quantity": "8204",
+  "value": "3199.56",
+  "reference": null
+ },
+ {
+  "po_number": "4510091319",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003411",
+  "posting_date": "2026-08-28",
+  "quantity": "8204",
+  "value": "3199.56",
+  "reference": "SI003084"
+ },
+ {
+  "po_number": "4510094492",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100003417",
+  "posting_date": "2026-09-03",
+  "quantity": "69",
+  "value": "4671.30",
+  "reference": null
+ },
+ {
+  "po_number": "4510094492",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100003440",
+  "posting_date": "2026-11-02",
+  "quantity": "69",
+  "value": "4671.30",
+  "reference": "SI003093"
+ },
+ {
+  "po_number": "4510094605",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100000132",
+  "posting_date": "2026-08-12",
+  "quantity": "446",
+  "value": "4616.10",
+  "reference": null
+ },
+ {
+  "po_number": "4510094605",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100000103",
+  "posting_date": "2026-08-16",
+  "quantity": "40",
+  "value": "414.00",
+  "reference": null
+ },
+ {
+  "po_number": "4510094605",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100000064",
+  "posting_date": "2026-09-04",
+  "quantity": "33122",
+  "value": "5299.52",
+  "reference": null
+ },
+ {
+  "po_number": "4510094605",
+  "po_item": "30",
+  "event": "GR",
+  "doc_number": "5100000170",
+  "posting_date": "2026-09-22",
+  "quantity": "212",
+  "value": "6620.76",
+  "reference": null
+ },
+ {
+  "po_number": "4510094605",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100000080",
+  "posting_date": "2026-09-28",
+  "quantity": "18",
+  "value": "186.30",
+  "reference": null
+ },
+ {
+  "po_number": "4510094605",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100000194",
+  "posting_date": "2026-10-07",
+  "quantity": "12115",
+  "value": "1938.40",
+  "reference": "SI002912"
+ },
+ {
+  "po_number": "4510094605",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100000194",
+  "posting_date": "2026-10-07",
+  "quantity": "6",
+  "value": "62.10",
+  "reference": "SI002912"
+ },
+ {
+  "po_number": "4510094605",
+  "po_item": "30",
+  "event": "IR",
+  "doc_number": "5100000194",
+  "posting_date": "2026-10-07",
+  "quantity": "111",
+  "value": "3466.53",
+  "reference": "SI002912"
+ },
+ {
+  "po_number": "4510094605",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100000175",
+  "posting_date": "2026-10-29",
+  "quantity": "1861",
+  "value": "297.76",
+  "reference": "SI002903"
+ },
+ {
+  "po_number": "4510094605",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100000175",
+  "posting_date": "2026-10-29",
+  "quantity": "203",
+  "value": "2101.05",
+  "reference": "SI002903"
+ },
+ {
+  "po_number": "4510094605",
+  "po_item": "30",
+  "event": "IR",
+  "doc_number": "5100000175",
+  "posting_date": "2026-10-29",
+  "quantity": "3",
+  "value": "93.69",
+  "reference": "SI002903"
+ },
+ {
+  "po_number": "4510095727",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100002294",
+  "posting_date": "2026-10-01",
+  "quantity": "6",
+  "value": "144.06",
+  "reference": null
+ },
+ {
+  "po_number": "4510095727",
+  "po_item": "30",
+  "event": "GR",
+  "doc_number": "5100002366",
+  "posting_date": "2026-10-01",
+  "quantity": "18",
+  "value": "265.32",
+  "reference": null
+ },
+ {
+  "po_number": "4510095727",
+  "po_item": "10",
+  "event": "GR",
+  "doc_number": "5100002259",
+  "posting_date": "2026-10-02",
+  "quantity": "1032",
+  "value": "1702.80",
+  "reference": null
+ },
+ {
+  "po_number": "4510095727",
+  "po_item": "30",
+  "event": "GR",
+  "doc_number": "5100002349",
+  "posting_date": "2026-10-14",
+  "quantity": "210",
+  "value": "3095.40",
+  "reference": null
+ },
+ {
+  "po_number": "4510095727",
+  "po_item": "20",
+  "event": "GR",
+  "doc_number": "5100002318",
+  "posting_date": "2026-10-17",
+  "quantity": "17",
+  "value": "408.17",
+  "reference": null
+ },
+ {
+  "po_number": "4510095727",
+  "po_item": "40",
+  "event": "GR",
+  "doc_number": "5100002375",
+  "posting_date": "2026-10-21",
+  "quantity": "6",
+  "value": "501.06",
+  "reference": null
+ },
+ {
+  "po_number": "4510095727",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002408",
+  "posting_date": "2026-11-12",
+  "quantity": "540",
+  "value": "891.00",
+  "reference": "2026/4506"
+ },
+ {
+  "po_number": "4510095727",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100002408",
+  "posting_date": "2026-11-12",
+  "quantity": "12",
+  "value": "288.12",
+  "reference": "2026/4506"
+ },
+ {
+  "po_number": "4510095727",
+  "po_item": "30",
+  "event": "IR",
+  "doc_number": "5100002408",
+  "posting_date": "2026-11-12",
+  "quantity": "84",
+  "value": "1238.16",
+  "reference": "2026/4506"
+ },
+ {
+  "po_number": "4510095727",
+  "po_item": "40",
+  "event": "IR",
+  "doc_number": "5100002408",
+  "posting_date": "2026-11-12",
+  "quantity": "3",
+  "value": "250.53",
+  "reference": "2026/4506"
+ },
+ {
+  "po_number": "4510095727",
+  "po_item": "10",
+  "event": "IR",
+  "doc_number": "5100002423",
+  "posting_date": "2026-12-04",
+  "quantity": "492",
+  "value": "811.80",
+  "reference": "2026/4507"
+ },
+ {
+  "po_number": "4510095727",
+  "po_item": "20",
+  "event": "IR",
+  "doc_number": "5100002423",
+  "posting_date": "2026-12-04",
+  "quantity": "11",
+  "value": "264.11",
+  "reference": "2026/4507"
+ },
+ {
+  "po_number": "4510095727",
+  "po_item": "30",
+  "event": "IR",
+  "doc_number": "5100002423",
+  "posting_date": "2026-12-04",
+  "quantity": "144",
+  "value": "2122.56",
+  "reference": "2026/4507"
+ },
+ {
+  "po_number": "4510095727",
+  "po_item": "40",
+  "event": "IR",
+  "doc_number": "5100002423",
+  "posting_date": "2026-12-04",
+  "quantity": "3",
+  "value": "250.53",
+  "reference": "2026/4507"
+ },
+ {
+  "po_number": "4510099069",
+  "po_item": "10",
+  "event": "SES",
+  "doc_number": "5100004329",
+  "posting_date": "2026-10-29",
+  "quantity": "1",
+  "value": "190.24",
+  "reference": null
+ }
+]

@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PP1 · Cómo se construye con Claude Code</title>
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --ink:#1b1f24; --muted:#5b6672; --line:#d3d9e0;
+  --ag:#5b3a9b; --ag-bg:#efe9fa; --ai:#ad1457; --ai-bg:#fce4ec; --code:#37474f; --code-bg:#e4e9ec;
+  --home:#0b5cad; --home-bg:#e6f0fb; --ok:#1d6b3a; --ok-bg:#e5f4ea; --warn:#b3261e; --warn-bg:#fbe9e7;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#14171a; --card:#1d2126; --ink:#e7eaee; --muted:#9aa5b1; --line:#353c45;
+    --ag:#c0a6f2; --ag-bg:#2a2140; --ai:#f48fb1; --ai-bg:#3b1626; --code:#b0bec5; --code-bg:#263238;
+    --home:#7db7f5; --home-bg:#142a42; --ok:#7fd09b; --ok-bg:#15301f; --warn:#ff8a80; --warn-bg:#3b1a17; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,Arial,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:28px 16px 60px}
+h1{font-size:1.9rem;margin:0 0 6px}
+h2{font-size:1.25rem;margin:42px 0 6px}
+h3{font-size:1rem;margin:0 0 4px}
+p{margin:6px 0 12px}
+.lead{color:var(--muted);max-width:72ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.top{border-top:5px solid var(--line)}
+.t-ag{border-top-color:var(--ag)} .t-code{border-top-color:var(--code)} .t-ai{border-top-color:var(--ai)}
+.scroll{overflow-x:auto}
+svg{display:block;width:100%;height:auto;min-width:780px}
+svg text{font-family:"Segoe UI",system-ui,Arial,sans-serif;fill:var(--ink)}
+.chip{display:inline-block;border-radius:999px;padding:1px 10px;font-size:.8rem;font-weight:600;white-space:nowrap}
+.c-ag{background:var(--ag-bg);color:var(--ag)} .c-ai{background:var(--ai-bg);color:var(--ai)} .c-code{background:var(--code-bg);color:var(--code)}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+ul.tight{margin:6px 0 0;padding-left:18px} ul.tight li{margin:3px 0}
+pre{margin:0;font:13px/1.55 Consolas,"Cascadia Mono",monospace;white-space:pre;overflow-x:auto}
+.phases{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.ph{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;font-size:.9rem;position:relative}
+.ph b{display:block;font-size:.98rem;margin-bottom:2px}
+.ph .gate{display:block;margin-top:6px;font-size:.82rem;color:var(--ok);font-weight:600}
+.never{border-left:5px solid var(--warn);background:var(--warn-bg);border-radius:8px;padding:10px 14px}
+code{font:13px Consolas,"Cascadia Mono",monospace}
+@media (max-width:820px){ .g3,.g2,.phases{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<main>
+<h1>PP1 · Cómo se construye con Claude Code</h1>
+<p style="border-left:5px solid #b8700f;background:rgba(184,112,15,.12);border-radius:6px;padding:8px 12px;max-width:78ch">Esta página es el planteamiento inicial. El prototipo ya está construido y algunas reglas cambiaron al probarlo: el estado final está en <a href="resultado.html">resultado.html</a> y en <code>pp1-kit\SPEC.md</code>.</p>
+<p class="lead">Tu intuición va bien encaminada en dos de tres cosas. La afino en la tercera: el agente construye y vigila, pero las estaciones no deben ser agentes.</p>
+
+<h2>1 · La respuesta corta</h2>
+<div class="g3">
+  <div class="card top t-ag"><h3><span class="chip c-ag">agente</span> Para construirlo: sí</h3>Claude Code en el ordenador del trabajo recibe un encargo, explora lo que hay allí, escribe lo que falta, lo prueba y te enseña el resultado. Eso es justo lo que hace bien un agente, y es la parte que yo no puedo hacer desde aquí.</div>
+  <div class="card top t-ai"><h3><span class="chip c-ai">IA</span> Para leer la factura: sí</h3>Una llamada al modelo por documento, sin herramientas, que devuelve una ficha fija: qué es, proveedor, número, importes, pedido. En el test esto funcionó: de 1.938 campos comparados, entre 0 y 4 erróneos según el lector, todos marcados como dudosos.</div>
+  <div class="card top t-code"><h3><span class="chip c-code">código</span> Para decidir la hoja: no usar IA</h3>Las estaciones 2 a 7 comparan números de la factura con números de SAP. Eso es código: mismo dato, misma respuesta, gratis y explicable. Un agente decidiendo «¿está recibido?» puede equivocarse de forma distinta cada día, y AP dejaría de fiarse de las hojas.</div>
+</div>
+
+<h2>2 · El dibujo: qué se hace en casa y qué se hace allí</h2>
+<p><span class="chip c-ag">agente</span> construye y opera · <span class="chip c-ai">IA</span> lee · <span class="chip c-code">código</span> decide y escribe el Excel</p>
+<div class="card scroll">
+<svg viewBox="0 0 1000 600" role="img" aria-label="Arquitectura: núcleo y kit en casa; adaptadores, lectura y operación en el trabajo">
+  <defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="var(--muted)"/></marker></defs>
+  <!-- home lane -->
+  <rect x="10" y="10" width="980" height="170" rx="12" fill="none" stroke="var(--home)" stroke-dasharray="6 5"/>
+  <text x="26" y="34" font-size="14" font-weight="700" style="fill:var(--home)">EN CASA · lo que no depende del ordenador del trabajo</text>
+  <rect x="30" y="52" width="295" height="108" rx="10" fill="var(--code-bg)" stroke="var(--code)"/>
+  <text x="177" y="78" text-anchor="middle" font-size="15" font-weight="700">Núcleo</text>
+  <text x="177" y="100" text-anchor="middle" font-size="13">estaciones 2 a 7 + generador del Excel</text>
+  <text x="177" y="120" text-anchor="middle" font-size="13">probado con el SAP inventado</text>
+  <text x="177" y="140" text-anchor="middle" font-size="13">y los 179 correos del test</text>
+  <rect x="352" y="52" width="295" height="108" rx="10" fill="var(--ai-bg)" stroke="var(--ai)"/>
+  <text x="499" y="78" text-anchor="middle" font-size="15" font-weight="700">Lector</text>
+  <text x="499" y="100" text-anchor="middle" font-size="13">instrucciones + ficha de salida</text>
+  <text x="499" y="120" text-anchor="middle" font-size="13">lo que la IA debe devolver</text>
+  <text x="499" y="140" text-anchor="middle" font-size="13">por cada documento</text>
+  <rect x="674" y="52" width="295" height="108" rx="10" fill="var(--ag-bg)" stroke="var(--ag)"/>
+  <text x="821" y="78" text-anchor="middle" font-size="15" font-weight="700">Encargo</text>
+  <text x="821" y="100" text-anchor="middle" font-size="13">objetivo, límites, contrato de datos,</text>
+  <text x="821" y="120" text-anchor="middle" font-size="13">pruebas que debe pasar</text>
+  <text x="821" y="140" text-anchor="middle" font-size="13">y lista de dudas a resolver allí</text>
+  <!-- courier -->
+  <line x1="500" y1="182" x2="500" y2="222" stroke="var(--muted)" stroke-width="2.5" marker-end="url(#m)"/>
+  <text x="512" y="207" font-size="13" font-weight="600">el kit: una carpeta que se copia</text>
+  <!-- work lane -->
+  <rect x="10" y="226" width="980" height="364" rx="12" fill="none" stroke="var(--ag)" stroke-dasharray="6 5"/>
+  <text x="26" y="250" font-size="14" font-weight="700" style="fill:var(--ag)">EN EL TRABAJO · Claude Code construye lo que falta y lanza la pasada diaria</text>
+  <rect x="30" y="264" width="940" height="62" rx="10" fill="var(--ag-bg)" stroke="var(--ag)"/>
+  <text x="500" y="289" text-anchor="middle" font-size="15" font-weight="700">Claude Code como agente constructor</text>
+  <text x="500" y="311" text-anchor="middle" font-size="13">descubre el entorno → escribe los dos adaptadores → pasa las pruebas → reproduce tu recuento A–F → te lo enseña</text>
+  <!-- pipeline -->
+  <rect x="30" y="372" width="140" height="84" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="1.5"/>
+  <text x="100" y="408" text-anchor="middle" font-size="15" font-weight="700">Buzón</text>
+  <text x="100" y="430" text-anchor="middle" font-size="12.5" style="fill:var(--muted)">correos y adjuntos</text>
+  <rect x="206" y="372" width="180" height="84" rx="10" fill="var(--ai-bg)" stroke="var(--ai)"/>
+  <text x="296" y="400" text-anchor="middle" font-size="15" font-weight="700">La IA lee</text>
+  <text x="296" y="421" text-anchor="middle" font-size="12.5">una ficha por documento</text>
+  <text x="296" y="440" text-anchor="middle" font-size="12.5" style="fill:var(--muted)">adaptador de entrada</text>
+  <rect x="422" y="372" width="196" height="84" rx="10" fill="var(--code-bg)" stroke="var(--code)" stroke-width="2"/>
+  <text x="520" y="400" text-anchor="middle" font-size="15" font-weight="700">Estaciones 2 a 7</text>
+  <text x="520" y="421" text-anchor="middle" font-size="12.5">comparan hechos</text>
+  <text x="520" y="440" text-anchor="middle" font-size="12.5" style="fill:var(--muted)">el núcleo, sin tocar</text>
+  <rect x="654" y="372" width="150" height="84" rx="10" fill="var(--code-bg)" stroke="var(--code)"/>
+  <text x="729" y="400" text-anchor="middle" font-size="15" font-weight="700">Excel</text>
+  <text x="729" y="421" text-anchor="middle" font-size="12.5">10 hojas + Resumen</text>
+  <text x="729" y="440" text-anchor="middle" font-size="12.5" style="fill:var(--muted)">el núcleo, sin tocar</text>
+  <rect x="840" y="372" width="130" height="84" rx="10" fill="var(--ok-bg)" stroke="var(--ok)"/>
+  <text x="905" y="408" text-anchor="middle" font-size="15" font-weight="700">Equipo AP</text>
+  <text x="905" y="430" text-anchor="middle" font-size="12.5">y los demás dueños</text>
+  <line x1="170" y1="414" x2="203" y2="414" stroke="var(--muted)" stroke-width="2" marker-end="url(#m)"/>
+  <line x1="386" y1="414" x2="419" y2="414" stroke="var(--muted)" stroke-width="2" marker-end="url(#m)"/>
+  <line x1="618" y1="414" x2="651" y2="414" stroke="var(--muted)" stroke-width="2" marker-end="url(#m)"/>
+  <line x1="804" y1="414" x2="837" y2="414" stroke="var(--muted)" stroke-width="2" marker-end="url(#m)"/>
+  <rect x="422" y="500" width="196" height="70" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="1.5"/>
+  <text x="520" y="527" text-anchor="middle" font-size="15" font-weight="700">SAP · solo lectura</text>
+  <text x="520" y="549" text-anchor="middle" font-size="12.5" style="fill:var(--muted)">descarga en bloque</text>
+  <line x1="520" y1="500" x2="520" y2="459" stroke="var(--muted)" stroke-width="2" marker-end="url(#m)"/>
+  <text x="640" y="522" font-size="12.5">pedidos y posiciones</text>
+  <text x="640" y="540" font-size="12.5">historial: entradas y facturas</text>
+  <text x="640" y="558" font-size="12.5">facturas ya registradas</text>
+  <text x="30" y="522" font-size="12.5" style="fill:var(--ag)" font-weight="700">Cada día</text>
+  <text x="30" y="540" font-size="12.5">Claude Code lanza la pasada,</text>
+  <text x="30" y="558" font-size="12.5">vigila si algo falla y lo resume.</text>
+</svg>
+</div>
+<p class="lead">La pieza clave es la separación. El núcleo trabaja con cuatro tablas de forma fija y no sabe de dónde vienen. En casa vienen del SAP inventado. En el trabajo, de dos adaptadores que Claude Code escribe allí. Así lo que yo no conozco queda encerrado en dos piezas pequeñas.</p>
+
+<h2>3 · Por qué las estaciones no deben ser agentes</h2>
+<div class="g2">
+  <div class="card"><h3>Lo que enseñó el test</h3>
+    <ul class="tight">
+      <li>Los fallos fueron de redacción de reglas, no de lectura. Las mismas reglas rompían con los dos lectores porque las decidía el código, y por eso cada fallo se pudo atribuir a una regla concreta.</li>
+      <li>Lo único inestable fue el juicio del modelo: cambiar dos líneas de instrucciones movió 6 de 50 correos de un lado al otro del umbral del 95 %.</li>
+      <li>El lector barato leyó casi igual de bien que el caro y costó unas 18 veces menos.</li>
+    </ul></div>
+  <div class="card"><h3>Lo que pide este prototipo</h3>
+    <ul class="tight">
+      <li>Las preguntas 2 a 7 tienen respuesta exacta en SAP. No hay nada que interpretar.</li>
+      <li>AP tiene que poder comprobar cualquier fila en diez segundos. Una fila con «pedido 100, facturado 100, quedan 0» se comprueba; una opinión de un agente, no.</li>
+      <li>Pasar 1.711 facturas por seis preguntas son más de diez mil decisiones. En código es instantáneo y sale igual mañana.</li>
+    </ul></div>
+</div>
+<div class="card" style="margin-top:12px"><h3>Dónde sí cabría un agente más adelante</h3>En lo que el código deja sin resolver: buscar el pedido correcto cuando el impreso no existe, explicar una diferencia de importe, o revisar la hoja «Mirar a mano». Es investigación caso a caso, con herramientas de consulta. Lo dejaría fuera del primer prototipo y lo añadiría cuando sepamos cuántos casos caen ahí.</div>
+
+<h2>4 · De Langflow a Claude Code: el mismo concepto, otro reparto</h2>
+<p>Tu flujo «Po vs Non-Po» tiene 34 elementos en el lienzo, 9 de ellos cajas de modelo en cadena, y seis tablas de referencia pegadas como texto. Sirvió para enseñar la idea. Para trabajar con SAP real cambia quién hace cada cosa.</p>
+<div class="card">
+<table>
+  <thead><tr><th>En tus flujos de Langflow</th><th>En este prototipo</th><th>Por qué</th></tr></thead>
+  <tbody>
+    <tr><td>Caja «Extract Invoice» (modelo con visión)</td><td>Se mantiene: una llamada al modelo con ficha fija</td><td>Es lo único que de verdad necesita IA</td></tr>
+    <tr><td>Cajas de clasificar y resolver (modelo)</td><td>Funciones de código</td><td>Con datos reales de SAP la respuesta es exacta</td></tr>
+    <tr><td>Tablas T1–T6 pegadas como texto</td><td>Descargas reales de SAP convertidas a tablas</td><td>El modelo ya no tiene que «leer» una tabla</td></tr>
+    <tr><td>Cables del lienzo</td><td>Un guion que llama a los pasos en orden</td><td>Se puede probar, versionar y repetir</td></tr>
+    <tr><td>Cajas de salida para cada público</td><td>El libro de Excel, una hoja por responsable</td><td>Es lo que AP va a usar</td></tr>
+    <tr><td>Primero JSON, luego texto bonito (tu patrón C1/C2)</td><td>Igual: primero los datos, luego el Excel</td><td>Tu regla sigue valiendo</td></tr>
+    <tr><td>«No inferir: ir al campo con nombre» (LOCKED_FACTS)</td><td>Igual: las estaciones solo usan campos con nombre</td><td>Tu regla sigue valiendo</td></tr>
+    <tr><td>Contrato entre cajas, validado en las dos puntas</td><td>Igual: ficha validada al salir del lector y al entrar al núcleo</td><td>Tu regla sigue valiendo</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>5 · Qué viaja en el kit</h2>
+<div class="g2">
+  <div class="card">
+<pre>
+pp1-kit\
+  CLAUDE.md        el encargo en una página:
+                   objetivo, límites, cómo trabajar
+  ESPECIFICACION.md  estaciones, orden, hojas,
+                   columnas, casos raros
+  DUDAS.md         lo que hay que averiguar allí,
+                   cómo, y qué cambia según salga
+  nucleo\          estaciones + Excel (hecho y probado)
+  lector\          instrucciones y ficha del lector
+  contratos\       forma exacta de las 4 tablas
+  adaptadores\     dos huecos por rellenar allí
+  pruebas\         casos de ejemplo con su solución
+</pre></div>
+  <div class="card"><h3>Qué no lleva, a propósito</h3>
+    <ul class="tight">
+      <li>Ni agentes predefinidos, ni skills, ni un motor de flujos. Tu montaje nuevo es limpio y este kit lo respeta: un encargo claro, un contrato y unas pruebas.</li>
+      <li>Ningún dato real. Los ejemplos son los inventados del laboratorio.</li>
+      <li>Ninguna suposición sobre SAP escrita como si fuera cierta. Lo que no sé va en <code>DUDAS.md</code>.</li>
+    </ul>
+    <p style="margin:10px 0 0"><b>Lo que hace que funcione:</b> el agente de allí puede comprobarse solo. Si el adaptador produce tablas con la forma del contrato, las pruebas pasan. Si el resultado reproduce tu recuento A–F, está bien construido.</p></div>
+</div>
+
+<h2>6 · Cómo trabajaría Claude Code en el trabajo</h2>
+<div class="phases">
+  <div class="ph"><b>0 · Descubrir</b>Responde <code>DUDAS.md</code> mirando el equipo: qué hay instalado, cómo se llega a SAP, dónde están las facturas. No construye nada.<span class="gate">Puerta: te lo enseña y decides</span></div>
+  <div class="ph"><b>1 · Adaptadores</b>Escribe los dos huecos y los valida contra los contratos, con unas veinte facturas reales, solo lectura.<span class="gate">Puerta: pruebas del kit en verde</span></div>
+  <div class="ph"><b>2 · Reproducir</b>Pasa las 1.711 ya clasificadas y compara con tu recuento, clase a clase.<span class="gate">Puerta: diferencias explicadas</span></div>
+  <div class="ph"><b>3 · Pasada diaria</b>Un solo comando: lee, descarga, casa, escribe el Excel y el Resumen con lo que cambió.<span class="gate">Puerta: tres días seguidos sin tocar</span></div>
+  <div class="ph"><b>4 · Enseñar a AP</b>El equipo usa las hojas y dice qué sobra y qué falta.<span class="gate">Puerta: sus cambios, anotados</span></div>
+</div>
+<p class="lead">La fase 2 es la que más me importa. Tu recuento A–F es una solución ya hecha de 1.711 casos: si el prototipo la reproduce, está probado con datos reales antes de que nadie lo use.</p>
+
+<h2>7 · Lo que resuelve el ordenador del trabajo, no yo</h2>
+<div class="card">
+<table>
+  <thead><tr><th>Duda</th><th>Cómo la averigua allí</th><th>Qué cambia según salga</th></tr></thead>
+  <tbody>
+    <tr><td>Qué hay instalado</td><td>Comprueba Python, Excel y permisos para instalar</td><td>Python con librerías, o macros de Excel si no se puede instalar nada</td></tr>
+    <tr><td>Qué IA puede ver facturas reales</td><td>Lo dices tú; es una decisión de política, no técnica</td><td>Claude Code leyendo los ficheros, una llamada directa al modelo, u otro servicio aprobado</td></tr>
+    <tr><td>Qué entrega hoy el paso de lectura</td><td>Mira un ejemplo de su salida</td><td>Si ya da campos, el adaptador solo los reordena; si da texto, se añade el lector</td></tr>
+    <tr><td>Cómo se lee SAP</td><td>Prueba, por este orden: datos ya volcados en el almacén de datos, descarga desde transacciones, consulta de tablas</td><td>Una consulta, o un guion que descarga listados</td></tr>
+    <tr><td>Cómo aparecen las cosas en esos datos</td><td>Mira diez pedidos conocidos de cada clase</td><td>Qué columna dice recibido, facturado, borrado, preliminar o sin obligación de entrada</td></tr>
+    <tr><td>De dónde sale el recuento A–F</td><td>Localiza el fichero o el informe</td><td>Sirve de solución para la fase 2</td></tr>
+    <tr><td>Dónde se dejan las hojas</td><td>Lo dices tú</td><td>Carpeta compartida, correo o donde AP ya trabaje</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>8 · Límites que van escritos en el encargo</h2>
+<div class="never">
+  <ul class="tight" style="margin:0">
+    <li><b>Nunca contabilizar ni modificar nada en SAP.</b> El adaptador solo puede llamar a una lista cerrada de consultas y listados. Cualquier otra transacción se rechaza en el propio código.</li>
+    <li><b>No enviar nada a nadie.</b> El prototipo deja hojas; las personas deciden qué hacer con ellas.</li>
+    <li><b>Los datos reales no salen del ordenador del trabajo.</b> De vuelta a casa solo viajan recuentos y preguntas.</li>
+    <li><b>Parar y preguntarte</b> antes de cualquier cosa que no se pueda deshacer.</li>
+  </ul>
+</div>
+
+<h2>9 · Lo que haría ahora</h2>
+<div class="card">
+  <ol style="margin:0;padding-left:20px">
+    <li>Construir aquí el núcleo: estaciones 2 a 7 y el generador del Excel, sobre el SAP inventado del laboratorio.</li>
+    <li>Probarlo con los correos del test que tienen pedido, y dibujar el Excel resultante para que lo veas antes de llevarlo.</li>
+    <li>Escribir el encargo, la especificación, los contratos y la lista de dudas.</li>
+    <li>Dejarte la carpeta lista para copiar.</li>
+  </ol>
+</div>
+</main>
+</body>
+</html>

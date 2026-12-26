@@ -1,0 +1,43 @@
+{
+  "status": "TEMPLATE: column names to be confirmed on the work computer",
+  "_feeds": "po_history",
+  "_selection": [
+    "SE16N, display only: EKBE for the PO numbers of the run, all event types, no hit limit."
+  ],
+  "_columns_needed": [
+    "EBELN",
+    "EBELP",
+    "VGABE",
+    "BELNR",
+    "BUDAT",
+    "MENGE",
+    "WRBTR",
+    "SHKZG",
+    "XBLNR"
+  ],
+  "_assumptions": [
+    {"assume": "VGABE: 1 goods receipt, 2 invoice, 3 later debit or credit (counts as invoiced value, no quantity), 9 service entry sheet, P parked invoice, 4 / A / C down payment, 6 / 8 delivery and goods issue of a transfer. An unknown value stops the load.", "check": "Count the rows per value and compare one PO of each with the history tab in ME23N."},
+    {"assume": "Accepting a service entry sheet also writes a goods receipt row (VGABE 1, BEWTP E). The sheet's own row (VGABE 9, BEWTP D) is left out, or services would count twice. So accepted services arrive as GR, which the core treats like SES.", "check": "Open the history of a service PO with one accepted sheet and one entered but not accepted. The accepted one must count once and the other not at all."},
+    {"assume": "SHKZG signs a history row: S (debit) adds, H (credit) takes away, for receipts and for invoices. The amounts themselves are written without a sign.", "check": "Find a PO with a cancelled receipt (movement 102 or 122) and one with a credit note; both must come out negative. An H amount written with a minus stays negative; an S amount with a minus stops the load."},
+    {"assume": "WRBTR is in the document currency, which is taken to be the PO currency. The invoice may be in another currency; the history row then carries that one.", "check": "List history rows whose WAERS differs from the PO's currency. If there are any, they need a decision before the table is used."},
+    {"assume": "Freight planned in the PO has its own history (table EKBZ), which is not loaded.", "check": "Ask purchasing whether POs carry planned delivery costs."}
+  ],
+  "table": "po_history",
+  "row_key": ["po_number", "po_item"],
+  "number_format": "auto",
+  "date_format": "auto",
+  "skip_rows": [
+    {"why": "service entry sheet row; its acceptance is counted as GR", "when": {"from": ["VGABE", "Trans./Event Type", "Transaction/Event Type", "Clase de operación", "Vorgangsart"], "in": ["9"]}},
+    {"why": "parked, down payment or transfer row", "when": {"from": ["VGABE", "Trans./Event Type", "Transaction/Event Type", "Clase de operación", "Vorgangsart"], "in": ["P", "4", "A", "C", "6", "8"]}}
+  ],
+  "fields": {
+    "po_number": {"from": ["EBELN", "Purchasing Document", "Purch.Doc.", "Purchase Order", "PO Number", "Documento de compras", "Doc.compr.", "Pedido", "Einkaufsbeleg", "Bestellung"], "transform": "strip_zeros"},
+    "po_item": {"from": ["EBELP", "Item", "PO Item", "Posición", "Pos.", "Position"], "transform": "strip_zeros"},
+    "event": {"from": ["VGABE", "Trans./Event Type", "Transaction/Event Type", "Clase de operación", "Vorgangsart"], "lookup": {"1": "GR", "2": "IR", "3": "IR"}},
+    "doc_number": {"from": ["BELNR", "Document Number", "DocumentNo", "Invoice Document No.", "Nº documento", "Número de documento", "Belegnummer", "Belegnr", "Material Document", "Documento material", "Materialbeleg"], "transform": "strip_zeros"},
+    "posting_date": {"from": ["BUDAT", "Posting Date", "Pstng Date", "Fecha de contabilización", "Fe.contab.", "Buchungsdatum"]},
+    "quantity": {"from": ["MENGE", "Quantity", "Order Quantity", "PO Quantity", "Cantidad", "Cantidad de pedido", "Menge", "Bestellmenge", "Quantity in Order Unit"], "signed_by": {"from": ["SHKZG", "Debit/Credit Ind.", "Debit/Credit", "D/C", "Indicador Debe/Haber", "D/H", "Soll/Haben-Kennz.", "S/H"], "positive": ["S"], "negative": ["H"]}, "null_when": {"from": ["VGABE", "Trans./Event Type", "Transaction/Event Type", "Clase de operación", "Vorgangsart"], "in": ["3"]}},
+    "value": {"from": ["WRBTR", "Amount in Document Currency", "Amount in Doc. Curr.", "Amount in DC", "Importe en moneda del documento", "Importe en moneda doc.", "Betrag in Belegwährung"], "signed_by": {"from": ["SHKZG", "Debit/Credit Ind.", "Debit/Credit", "D/C", "Indicador Debe/Haber", "D/H", "Soll/Haben-Kennz.", "S/H"], "positive": ["S"], "negative": ["H"]}},
+    "reference": {"from": ["XBLNR", "Reference", "Reference Document", "Referencia", "Referenz"]}
+  }
+}

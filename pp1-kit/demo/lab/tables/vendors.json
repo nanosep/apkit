@@ -1,0 +1,662 @@
+[
+ {
+  "vendor_id": "V0618",
+  "name": "Vrachtroute Scaldis NV",
+  "other_names": [],
+  "vat": "BE0894087512",
+  "bank_accounts": [
+   "BE58938578380879"
+  ],
+  "company_codes": [
+   "NL01"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "V1012",
+  "name": "Brakveld Zetmeel B.V.",
+  "other_names": [
+   "Brakveld Starch"
+  ],
+  "vat": "NL385231091B01",
+  "bank_accounts": [
+   "NL98DLTB0307498983"
+  ],
+  "company_codes": [
+   "NL01",
+   "BE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1031",
+  "name": "Ostrander Pektin GmbH",
+  "other_names": [
+   "Ostrander Pectin"
+  ],
+  "vat": "DE143364893",
+  "bank_accounts": [
+   "DE75370602180532206186"
+  ],
+  "company_codes": [
+   "DE01",
+   "NL01",
+   "DK01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1047",
+  "name": "Aromas Calvenza S.L.",
+  "other_names": [],
+  "vat": "ESB66564676",
+  "bank_accounts": [
+   "ES9803625179561512432708"
+  ],
+  "company_codes": [
+   "BE01",
+   "DE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1058",
+  "name": "Lysholt Mejeriprodukter A/S",
+  "other_names": [
+   "Lysholt Dairy Ingredients"
+  ],
+  "vat": "DK47853165",
+  "bank_accounts": [
+   "DK4167340077392810"
+  ],
+  "company_codes": [
+   "DK01",
+   "DE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1059",
+  "name": "Lysholt Ingredients GmbH",
+  "other_names": [
+   "Lysholt Ingredients"
+  ],
+  "vat": "DE465790818",
+  "bank_accounts": [
+   "DE24700514320234046777"
+  ],
+  "company_codes": [
+   "DE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1063",
+  "name": "Sucrerie de Vaumarcel SAS",
+  "other_names": [
+   "Vaumarcel"
+  ],
+  "vat": "FR40294101435",
+  "bank_accounts": [
+   "FR7612839224990001696987419",
+   "FR7612839087300005100141067"
+  ],
+  "company_codes": [
+   "BE01",
+   "NL01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1077",
+  "name": "Kapstreek Citrus (Pty) Ltd",
+  "other_names": [],
+  "vat": "4258477668",
+  "bank_accounts": [
+   "1515166085"
+  ],
+  "company_codes": [
+   "ZA01",
+   "NL01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1082",
+  "name": "Molino Ferrandi S.r.l.",
+  "other_names": [],
+  "vat": "IT97980554033",
+  "bank_accounts": [
+   "IT79G0327699322000065124045"
+  ],
+  "company_codes": [
+   "DE01",
+   "CH01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1094",
+  "name": "Skrobiarnia Lubomierz Sp. z o.o.",
+  "other_names": [],
+  "vat": "PL1796111405",
+  "bank_accounts": [
+   "PL86194700120000804247645950"
+  ],
+  "company_codes": [
+   "NL01",
+   "DE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1103",
+  "name": "Haverleigh Botanicals Ltd",
+  "other_names": [],
+  "vat": "GB204935540",
+  "bank_accounts": [
+   "GB96CLDR16523839213697"
+  ],
+  "company_codes": [
+   "UK01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1118",
+  "name": "Haverley Botanicals B.V.",
+  "other_names": [],
+  "vat": "NL342281989B01",
+  "bank_accounts": [
+   "NL16ZWDB0222197997"
+  ],
+  "company_codes": [
+   "NL01",
+   "BE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1126",
+  "name": "Essences Montalbret SA",
+  "other_names": [
+   "Montalbret"
+  ],
+  "vat": "CHE926062602MWST",
+  "bank_accounts": [
+   "CH0883612006621945388"
+  ],
+  "company_codes": [
+   "CH01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1135",
+  "name": "Kartonnage Westerbroek B.V.",
+  "other_names": [],
+  "vat": "NL256647518B01",
+  "bank_accounts": [
+   "NL68DLTB0153963267"
+  ],
+  "company_codes": [
+   "NL01",
+   "BE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1142",
+  "name": "Folienwerk Hessling-Strate GmbH",
+  "other_names": [
+   "Hessling-Strate"
+  ],
+  "vat": "DE871042501",
+  "bank_accounts": [
+   "DE68700514320784652711"
+  ],
+  "company_codes": [
+   "DE01",
+   "DK01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1157",
+  "name": "Emballages Thirimont SA",
+  "other_names": [],
+  "vat": "BE0247676971",
+  "bank_accounts": [
+   "BE74938557111207"
+  ],
+  "company_codes": [
+   "BE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1163",
+  "name": "Corrugados Albarín S.A.",
+  "other_names": [],
+  "vat": "ESA41245768",
+  "bank_accounts": [
+   "ES7003629916109800124026"
+  ],
+  "company_codes": [
+   "BE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1171",
+  "name": "Emballage Kildeby A/S",
+  "other_names": [],
+  "vat": "DK93478781",
+  "bank_accounts": [
+   "DK5267340032483261"
+  ],
+  "company_codes": [
+   "DK01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1184",
+  "name": "Vrachtroute Scaldis NV",
+  "other_names": [
+   "Scaldis Vrachtroute"
+  ],
+  "vat": "BE0894087512",
+  "bank_accounts": [
+   "BE70938059066525"
+  ],
+  "company_codes": [
+   "BE01",
+   "NL01"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "V1196",
+  "name": "Kestrelmoor Haulage Ltd",
+  "other_names": [
+   "KMH Haulage"
+  ],
+  "vat": "GB912464989",
+  "bank_accounts": [
+   "GB67CLDR16523820752403"
+  ],
+  "company_codes": [
+   "UK01"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "V1205",
+  "name": "Spedition Wenzlau GmbH",
+  "other_names": [
+   "Wenzlau Logistik"
+  ],
+  "vat": "DE178130586",
+  "bank_accounts": [
+   "DE97370602180854492267"
+  ],
+  "company_codes": [
+   "DE01",
+   "CH01",
+   "DK01"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "V1213",
+  "name": "Skovlund & Brask Fragt ApS",
+  "other_names": [],
+  "vat": "DK93489819",
+  "bank_accounts": [
+   "DK3067340032521390"
+  ],
+  "company_codes": [
+   "DK01"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "V1226",
+  "name": "Rijnpoort Douane-expediteurs B.V.",
+  "other_names": [
+   "Rijnpoort Customs"
+  ],
+  "vat": "NL585698605B01",
+  "bank_accounts": [
+   "NL49DLTB0384404084"
+  ],
+  "company_codes": [
+   "NL01",
+   "BE01"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "V1238",
+  "name": "Thukela Freight Services (Pty) Ltd",
+  "other_names": [],
+  "vat": "4741525749",
+  "bank_accounts": [
+   "3780956624"
+  ],
+  "company_codes": [
+   "ZA01"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "V1241",
+  "name": "Transports Alpiroute Sàrl",
+  "other_names": [],
+  "vat": "CHE296773253MWST",
+  "bank_accounts": [
+   "CH4883612007387029258"
+  ],
+  "company_codes": [
+   "CH01"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "V1252",
+  "name": "Transports Kerbiriou & Fils SARL",
+  "other_names": [],
+  "vat": "FR93787699243",
+  "bank_accounts": [
+   "FR7612839523090001024322703"
+  ],
+  "company_codes": [
+   "BE01",
+   "DE01"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "V1267",
+  "name": "Analytica Merwede B.V.",
+  "other_names": [],
+  "vat": "NL230590316B01",
+  "bank_accounts": [
+   "NL92DLTB0710709467"
+  ],
+  "company_codes": [
+   "NL01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1270",
+  "name": "Labo Cerfontaine SRL",
+  "other_names": [],
+  "vat": "BE0510712762",
+  "bank_accounts": [
+   "BE06938266054522"
+  ],
+  "company_codes": [
+   "BE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1284",
+  "name": "Mooirivier Analytical (Pty) Ltd",
+  "other_names": [],
+  "vat": "4918870315",
+  "bank_accounts": [
+   "2025554007"
+  ],
+  "company_codes": [
+   "ZA01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1293",
+  "name": "Hydrotherm Anlagenservice Kreutzer GmbH",
+  "other_names": [
+   "Hydrotherm Kreutzer"
+  ],
+  "vat": "DE321555463",
+  "bank_accounts": [
+   "DE68370602180925029249"
+  ],
+  "company_codes": [
+   "DE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1305",
+  "name": "Pellbrook Plant Services Ltd",
+  "other_names": [],
+  "vat": "GB502870063",
+  "bank_accounts": [
+   "GB46CLDR16523844591695"
+  ],
+  "company_codes": [
+   "UK01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1312",
+  "name": "Kragelund Maskinservice ApS",
+  "other_names": [],
+  "vat": "DK34551875",
+  "bank_accounts": [
+   "DK5567340096243635"
+  ],
+  "company_codes": [
+   "DK01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1326",
+  "name": "Quillstone IT Services Ltd",
+  "other_names": [
+   "Quillstone IT"
+  ],
+  "vat": "GB564856396",
+  "bank_accounts": [
+   "GB03CLDR16523896621135"
+  ],
+  "company_codes": [
+   "UK01",
+   "NL01",
+   "BE01",
+   "DE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1331",
+  "name": "Softwarehaus Ellerbek GmbH",
+  "other_names": [],
+  "vat": "DE599803977",
+  "bank_accounts": [
+   "DE90370602180357196285"
+  ],
+  "company_codes": [
+   "DE01",
+   "CH01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1347",
+  "name": "Telcomaris NV",
+  "other_names": [
+   "Telcomaris Business"
+  ],
+  "vat": "BE0472839535",
+  "bank_accounts": [
+   "BE18938845090665"
+  ],
+  "company_codes": [
+   "BE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1352",
+  "name": "Fernlink Telecom Ltd",
+  "other_names": [
+   "Fernlink Business"
+  ],
+  "vat": "GB816599841",
+  "bank_accounts": [
+   "GB45CLDR16523836404234"
+  ],
+  "company_codes": [
+   "UK01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1368",
+  "name": "Energie Noordkade B.V.",
+  "other_names": [],
+  "vat": "NL793167264B02",
+  "bank_accounts": [
+   "NL90RVNB0516915791"
+  ],
+  "company_codes": [
+   "NL01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1374",
+  "name": "Hafenblick Grundbesitz GmbH & Co. KG",
+  "other_names": [
+   "Hafenblick Grundbesitz"
+  ],
+  "vat": "DE259265672",
+  "bank_accounts": [
+   "DE14700514320557698515"
+  ],
+  "company_codes": [
+   "DE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1389",
+  "name": "Flexwerk Meierij B.V.",
+  "other_names": [],
+  "vat": "NL853624552B01",
+  "bank_accounts": [
+   "NL24DLTB0235096896"
+  ],
+  "company_codes": [
+   "NL01",
+   "BE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1391",
+  "name": "Gemeente Hoogwaard",
+  "other_names": [],
+  "vat": null,
+  "bank_accounts": [
+   "NL56ZWDB0910952179"
+  ],
+  "company_codes": [
+   "NL01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1406",
+  "name": "Zweckverband Wasser Lindenau-Süd",
+  "other_names": [],
+  "vat": "DE418148516",
+  "bank_accounts": [
+   "DE27700514320860432759"
+  ],
+  "company_codes": [
+   "DE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1417",
+  "name": "Salonora Events SAS",
+  "other_names": [],
+  "vat": "FR06963449447",
+  "bank_accounts": [
+   "FR7612839130230006202783148"
+  ],
+  "company_codes": [
+   "BE01",
+   "NL01",
+   "DE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1425",
+  "name": "Ter Lede Facility Services NV",
+  "other_names": [],
+  "vat": "BE0756671073",
+  "bank_accounts": [
+   "BE34938426285990"
+  ],
+  "company_codes": [
+   "BE01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1901",
+  "name": "Northwind LLC",
+  "other_names": [],
+  "vat": null,
+  "bank_accounts": [
+   "723338192823"
+  ],
+  "company_codes": [
+   "BE01",
+   "DE01",
+   "NL01",
+   "UK01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1902",
+  "name": "Northwind Food Ingredients South Africa (Pty) Ltd",
+  "other_names": [],
+  "vat": "4452848322",
+  "bank_accounts": [
+   "5326779223"
+  ],
+  "company_codes": [
+   "ZA01"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "V1903",
+  "name": "Northwind Food Ingredients Deutschland GmbH",
+  "other_names": [],
+  "vat": "DE204993639",
+  "bank_accounts": [
+   "DE08370602180178499608"
+  ],
+  "company_codes": [
+   "NL01",
+   "BE01",
+   "DK01"
+  ],
+  "is_carrier": false
+ }
+]

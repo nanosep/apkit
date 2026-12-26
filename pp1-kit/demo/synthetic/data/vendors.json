@@ -1,0 +1,4207 @@
+[
+ {
+  "vendor_id": "100000",
+  "name": "Ulvelund Stärke KG",
+  "other_names": [
+   "Quinendal Stärke"
+  ],
+  "vat": "DE006091390",
+  "bank_accounts": [
+   "DE00030824628194821993",
+   "DE00518190937865797543"
+  ],
+  "company_codes": [
+   "2000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100008",
+  "name": "Torenfjord Sucres SARL",
+  "other_names": [],
+  "vat": null,
+  "bank_accounts": [
+   "FR00895559797114710497"
+  ],
+  "company_codes": [
+   "2000",
+   "4000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100017",
+  "name": "Moritona Aromas S.L.",
+  "other_names": [],
+  "vat": "ESB00276842",
+  "bank_accounts": [
+   "ES00846563212233079244",
+   "ES00026859952890786666"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100025",
+  "name": "Wesadal Stärke GmbH",
+  "other_names": [],
+  "vat": "DE009013962",
+  "bank_accounts": [
+   "DE00595711777741215472"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100032",
+  "name": "Ystetona Starches Limited",
+  "other_names": [],
+  "vat": "GB003888539",
+  "bank_accounts": [
+   "GB00363387500474395755"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "100041",
+  "name": "Ystanvark Suikers B.V.",
+  "other_names": [
+   "Pelonia Verpakkingen"
+  ],
+  "vat": "NL005167612B01",
+  "bank_accounts": [
+   "NL00202972997528820018"
+  ],
+  "company_codes": [
+   "3000",
+   "5000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100044",
+  "name": "Torovark Azúcares SL",
+  "other_names": [],
+  "vat": "ESB00057986",
+  "bank_accounts": [
+   "ES00828807290222791805"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100049",
+  "name": "Falornia Envases SL",
+  "other_names": [],
+  "vat": "ESB00898347",
+  "bank_accounts": [],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100060",
+  "name": "Bralenlund Pektin KG",
+  "other_names": [],
+  "vat": "DE003114402",
+  "bank_accounts": [
+   "DE00264628897514026140"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100064",
+  "name": "Ulvenholt Verpackung KG",
+  "other_names": [],
+  "vat": "DE001240234",
+  "bank_accounts": [
+   "DE00834782450400088387"
+  ],
+  "company_codes": [
+   "2000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100076",
+  "name": "Jorolund Suikers B.V.",
+  "other_names": [],
+  "vat": "NL005020146B01",
+  "bank_accounts": [
+   "NL00016849340722470455"
+  ],
+  "company_codes": [
+   "3000",
+   "6000",
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100082",
+  "name": "Dunarholt Almidones SL",
+  "other_names": [],
+  "vat": "ESB00141269",
+  "bank_accounts": [
+   "ES00604431982965724920"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100084",
+  "name": "Varazola Opakowania Sp. z o.o.",
+  "other_names": [
+   "Ystandal Skrobia"
+  ],
+  "vat": "PL0080083740",
+  "bank_accounts": [
+   "PL00188181741433377617",
+   "PL00409319254499207074"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100094",
+  "name": "Ulvoholt Verpackung GmbH",
+  "other_names": [],
+  "vat": "DE008746331",
+  "bank_accounts": [
+   "DE00284529841537760207"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100098",
+  "name": "Pelegast Azúcares SL",
+  "other_names": [],
+  "vat": "ESB00691564",
+  "bank_accounts": [
+   "ES00410423468535606883"
+  ],
+  "company_codes": [
+   "1000",
+   "2000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100107",
+  "name": "Hestarmar Zetmeel BV",
+  "other_names": [],
+  "vat": "NL004634786B01",
+  "bank_accounts": [
+   "NL00221387837576283312"
+  ],
+  "company_codes": [
+   "3000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100115",
+  "name": "Quinenmar Skrobia Sp. z o.o.",
+  "other_names": [],
+  "vat": "PL0049528831",
+  "bank_accounts": [
+   "PL00366764020679701687"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100119",
+  "name": "Ystardal Opakowania Sp. z o.o.",
+  "other_names": [],
+  "vat": "PL0042486111",
+  "bank_accounts": [
+   "PL00893643900847453783"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100131",
+  "name": "Quineholt Aromas S.L.",
+  "other_names": [],
+  "vat": "ESB00056563",
+  "bank_accounts": [
+   "ES00481373433734419792"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100133",
+  "name": "Bralilfjord Opakowania Sp. z o.o.",
+  "other_names": [],
+  "vat": "PL0051125328",
+  "bank_accounts": [
+   "PL00046557210141561836",
+   "PL00546107358735570636"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "100140",
+  "name": "Ostulund Azúcares SL",
+  "other_names": [],
+  "vat": "ESB00440910",
+  "bank_accounts": [
+   "ES00177646727204293557"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100149",
+  "name": "Corarquet Almidones SL",
+  "other_names": [],
+  "vat": "ESB00149131",
+  "bank_accounts": [
+   "ES00772326793814449454",
+   "ES00437323324935164388"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100154",
+  "name": "Ostaholt Verpackung GmbH",
+  "other_names": [],
+  "vat": null,
+  "bank_accounts": [
+   "DE00158279401995305520"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100163",
+  "name": "Zeranfjord Verpackung KG",
+  "other_names": [],
+  "vat": "DE008716168",
+  "bank_accounts": [
+   "DE00812646446049566053"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100169",
+  "name": "Varannia Verpackung GmbH",
+  "other_names": [
+   "Gorendal Pektin"
+  ],
+  "vat": "DE002254282",
+  "bank_accounts": [
+   "DE00167342075096192396"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100175",
+  "name": "Joraquet Azúcares SL",
+  "other_names": [
+   "Wesarquet Azúcares"
+  ],
+  "vat": "ESB00493665",
+  "bank_accounts": [
+   "ES00872009773797276112",
+   "ES00565178800215810862"
+  ],
+  "company_codes": [
+   "1000",
+   "2000",
+   "6000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "100186",
+  "name": "Hestodal Suikers SRL",
+  "other_names": [],
+  "vat": "BE0047248739",
+  "bank_accounts": [
+   "BE00983550326245624180"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100191",
+  "name": "Pelanholt Almidones S.A.",
+  "other_names": [],
+  "vat": "ESB00732904",
+  "bank_accounts": [
+   "ES00495003249668502739"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100197",
+  "name": "Quinilholt Zetmeel B.V.",
+  "other_names": [],
+  "vat": "NL002032711B01",
+  "bank_accounts": [
+   "NL00464008599798732000"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100207",
+  "name": "Jorimar Aromas S.L.",
+  "other_names": [],
+  "vat": "ESB00414078",
+  "bank_accounts": [
+   "ES00667172314301540486"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100211",
+  "name": "Hestugast Almidones SL",
+  "other_names": [],
+  "vat": "ESB00659368",
+  "bank_accounts": [
+   "ES00780063943699192200",
+   "ES00119252000201019538"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100222",
+  "name": "Ystezola Azúcares SL",
+  "other_names": [],
+  "vat": "ESB00345564",
+  "bank_accounts": [
+   "ES00544055987490606815"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100226",
+  "name": "Quinaquet Verpakkingen B.V.",
+  "other_names": [
+   "Solenia Suikers"
+  ],
+  "vat": "NL002795849B01",
+  "bank_accounts": [
+   "NL00433721178155166160"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100233",
+  "name": "Raviquet Farine S.r.l.",
+  "other_names": [],
+  "vat": "IT00785277493",
+  "bank_accounts": [
+   "IT00573834492235985235"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100238",
+  "name": "Morenholt Kartonnage NV",
+  "other_names": [],
+  "vat": "BE0070066384",
+  "bank_accounts": [
+   "BE00024960369963932176",
+   "BE00541636246770968250"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100249",
+  "name": "Torandal Imballaggi S.p.A.",
+  "other_names": [],
+  "vat": "IT00585673268",
+  "bank_accounts": [
+   "IT00950446600166594134"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100257",
+  "name": "Jorarsund Almidones SL",
+  "other_names": [],
+  "vat": "ESB00674827",
+  "bank_accounts": [
+   "ES00346462704534577691"
+  ],
+  "company_codes": [
+   "1000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100264",
+  "name": "Nexiquet Envases S.A.",
+  "other_names": [],
+  "vat": "ESB00144919",
+  "bank_accounts": [
+   "ES00327523682991843738"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "100267",
+  "name": "Ulvania Etiketten AG",
+  "other_names": [],
+  "vat": "DE009025797",
+  "bank_accounts": [
+   "DE00756612500905187720"
+  ],
+  "company_codes": [
+   "2000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100276",
+  "name": "Jorumar Pektin AG",
+  "other_names": [],
+  "vat": "DE004576584",
+  "bank_accounts": [
+   "DE00371535429106868906"
+  ],
+  "company_codes": [
+   "2000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100281",
+  "name": "Pelilfjord Verpakkingen B.V.",
+  "other_names": [],
+  "vat": "NL002120610B01",
+  "bank_accounts": [
+   "NL00248442605069907980"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100291",
+  "name": "Varinia Envases S.A.",
+  "other_names": [
+   "Solofjord Envases"
+  ],
+  "vat": "ESB00011312",
+  "bank_accounts": [
+   "ES00049372052148774000",
+   "ES00009164492790559772"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100294",
+  "name": "Varanholt Pektin AG",
+  "other_names": [],
+  "vat": "DE000294963",
+  "bank_accounts": [
+   "DE00669374054462904292",
+   "DE00487581887633490673"
+  ],
+  "company_codes": [
+   "2000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100307",
+  "name": "Dunomar Suikers BV",
+  "other_names": [],
+  "vat": "NL003333124B01",
+  "bank_accounts": [
+   "NL00995682307515712590"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100314",
+  "name": "Falarvark Almidones SL",
+  "other_names": [],
+  "vat": "ESB00326100",
+  "bank_accounts": [
+   "ES00857719611459318627"
+  ],
+  "company_codes": [
+   "1000",
+   "3000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100317",
+  "name": "Ulvazola Arômes SAS",
+  "other_names": [],
+  "vat": "FR00701250349",
+  "bank_accounts": [
+   "FR00175546157627320730",
+   "FR00231952716017553715"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100322",
+  "name": "Quinengast Pektin GmbH",
+  "other_names": [],
+  "vat": "DE002471577",
+  "bank_accounts": [
+   "DE00280387414356433164"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100332",
+  "name": "Toranquet Essences SA",
+  "other_names": [],
+  "vat": "CHE004256063",
+  "bank_accounts": [
+   "CH00922283239119742329"
+  ],
+  "company_codes": [
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100338",
+  "name": "Cororvark Starches Limited",
+  "other_names": [],
+  "vat": "GB007106724",
+  "bank_accounts": [
+   "GB00295025990587811535"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100343",
+  "name": "Toraquet Essences SA",
+  "other_names": [],
+  "vat": "CHE002214480",
+  "bank_accounts": [
+   "CH00134099783715120417"
+  ],
+  "company_codes": [
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100355",
+  "name": "Kolisund Zetmeel BV",
+  "other_names": [],
+  "vat": "NL006699806B01",
+  "bank_accounts": [
+   "NL00556356956805825360"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100363",
+  "name": "Pelarsund Envases S.L.",
+  "other_names": [
+   "Ystilholt Azúcares"
+  ],
+  "vat": "ESB00091418",
+  "bank_accounts": [
+   "ES00630414521098417982"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100368",
+  "name": "Morarrone Stärke KG",
+  "other_names": [],
+  "vat": "DE005784977",
+  "bank_accounts": [
+   "DE00035338869605235857"
+  ],
+  "company_codes": [
+   "2000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100377",
+  "name": "Zeraquet Zetmeel BV",
+  "other_names": [],
+  "vat": "NL008326552B01",
+  "bank_accounts": [
+   "NL00994817426106891769"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100383",
+  "name": "Tororrone Pektin AG",
+  "other_names": [
+   "Solennia Pektin"
+  ],
+  "vat": "DE004269693",
+  "bank_accounts": [
+   "DE00559353600049748489"
+  ],
+  "company_codes": [
+   "2000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100388",
+  "name": "Dunorgast Azúcares S.L.",
+  "other_names": [],
+  "vat": "ESB00923676",
+  "bank_accounts": [
+   "ES00995812555148214586",
+   "ES00284838362099159060"
+  ],
+  "company_codes": [
+   "2000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100398",
+  "name": "Bralofjord Azúcares S.A.",
+  "other_names": [],
+  "vat": "ESB00829369",
+  "bank_accounts": [
+   "ES00228810112877960095"
+  ],
+  "company_codes": [
+   "1000",
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100399",
+  "name": "Ostonia Emballages SARL",
+  "other_names": [],
+  "vat": "FR00070933302",
+  "bank_accounts": [
+   "FR00507469471369364670"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100410",
+  "name": "Ulvandal Etiketten AG",
+  "other_names": [],
+  "vat": "DE001658363",
+  "bank_accounts": [
+   "DE00453604052321348287",
+   "DE00732553669347833724"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100418",
+  "name": "Torequet Aromas S.A.",
+  "other_names": [
+   "Variholt Envases"
+  ],
+  "vat": "ESB00123531",
+  "bank_accounts": [
+   "ES00858431413426456724"
+  ],
+  "company_codes": [
+   "1000",
+   "3000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100420",
+  "name": "Ostefjord Pektin AG",
+  "other_names": [],
+  "vat": "DE000609263",
+  "bank_accounts": [
+   "DE00260842939784695014"
+  ],
+  "company_codes": [
+   "1000",
+   "2000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100432",
+  "name": "Ostemar Aromas SL",
+  "other_names": [],
+  "vat": "ESB00348156",
+  "bank_accounts": [
+   "ES00587803682730842823",
+   "ES00843025561342277330"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100438",
+  "name": "Kolansund Aromas S.L.",
+  "other_names": [],
+  "vat": "ESB00297631",
+  "bank_accounts": [
+   "ES00057300443147125779"
+  ],
+  "company_codes": [
+   "1000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100442",
+  "name": "Falarmar Azúcares S.A.",
+  "other_names": [
+   "Dunusund Azúcares"
+  ],
+  "vat": "ESB00120062",
+  "bank_accounts": [
+   "ES00528214956255352854"
+  ],
+  "company_codes": [
+   "1000",
+   "4000",
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100449",
+  "name": "Hesturone Suikers B.V.",
+  "other_names": [],
+  "vat": "NL006107733B01",
+  "bank_accounts": [
+   "NL00009862410865170226"
+  ],
+  "company_codes": [
+   "3000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100455",
+  "name": "Gorenrone Envases SL",
+  "other_names": [],
+  "vat": "ESB00499657",
+  "bank_accounts": [
+   "ES00458033712958965839"
+  ],
+  "company_codes": [
+   "1000",
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100467",
+  "name": "Lamegast Zetmeel BV",
+  "other_names": [],
+  "vat": "NL008918991B01",
+  "bank_accounts": [
+   "NL00172888181768239712",
+   "NL00590630500937412619"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100469",
+  "name": "Zerazola Almidones S.A.",
+  "other_names": [],
+  "vat": "ESB00570951",
+  "bank_accounts": [
+   "ES00859103453709710711"
+  ],
+  "company_codes": [
+   "1000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100477",
+  "name": "Ravabek Suikers SRL",
+  "other_names": [],
+  "vat": "BE0001299672",
+  "bank_accounts": [],
+  "company_codes": [
+   "1000",
+   "3000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100489",
+  "name": "Goraquet Stärke GmbH",
+  "other_names": [],
+  "vat": "DE001543214",
+  "bank_accounts": [
+   "DE00583586505578533522"
+  ],
+  "company_codes": [
+   "2000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100490",
+  "name": "Morutona Verpakkingen BV",
+  "other_names": [],
+  "vat": "NL002495756B01",
+  "bank_accounts": [
+   "NL00752448024303067394"
+  ],
+  "company_codes": [
+   "3000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100497",
+  "name": "Varantona Verpakkingen B.V.",
+  "other_names": [],
+  "vat": "NL000503550B01",
+  "bank_accounts": [
+   "NL00695206019579647005",
+   "NL00950695210232815565"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100509",
+  "name": "Corusund Etiketten KG",
+  "other_names": [],
+  "vat": "DE008424087",
+  "bank_accounts": [
+   "DE00523610921088382495"
+  ],
+  "company_codes": [
+   "1000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100517",
+  "name": "Pelargast Imballaggi S.p.A.",
+  "other_names": [
+   "Bralevark Farine"
+  ],
+  "vat": "IT00503966630",
+  "bank_accounts": [
+   "IT00046335356447392742"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100518",
+  "name": "Wesargast Almidones SL",
+  "other_names": [],
+  "vat": "ESB00072624",
+  "bank_accounts": [
+   "ES00120242851276165650"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100525",
+  "name": "Bralalund Verpakkingen B.V.",
+  "other_names": [],
+  "vat": null,
+  "bank_accounts": [
+   "NL00023828818571533142",
+   "NL00044103806854050784"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100535",
+  "name": "Gorenvark Stärke AG",
+  "other_names": [],
+  "vat": "DE003984963",
+  "bank_accounts": [
+   "DE00119006857857907785"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100545",
+  "name": "Zerandal Almidones SL",
+  "other_names": [],
+  "vat": "ESB00475897",
+  "bank_accounts": [
+   "ES00218583825322720565"
+  ],
+  "company_codes": [
+   "1000",
+   "2000",
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100548",
+  "name": "Raveholt Aromas S.A.",
+  "other_names": [],
+  "vat": "ESB00728202",
+  "bank_accounts": [
+   "ES00783958564083094092"
+  ],
+  "company_codes": [
+   "1000",
+   "2000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100559",
+  "name": "Dunofjord Azúcares S.A.",
+  "other_names": [],
+  "vat": "ESB00076504",
+  "bank_accounts": [
+   "ES00694536929395135117",
+   "ES00668670199776672176"
+  ],
+  "company_codes": [
+   "1000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100561",
+  "name": "Pelardal Verpackung GmbH",
+  "other_names": [],
+  "vat": "DE007139703",
+  "bank_accounts": [
+   "DE00708692602553802848"
+  ],
+  "company_codes": [
+   "2000",
+   "3000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100569",
+  "name": "Pelenzola Azúcares SL",
+  "other_names": [],
+  "vat": "ESB00857792",
+  "bank_accounts": [
+   "ES00537805081695043743"
+  ],
+  "company_codes": [
+   "1000",
+   "2000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100580",
+  "name": "Corizola Arômes SAS",
+  "other_names": [],
+  "vat": "FR00827343822",
+  "bank_accounts": [
+   "FR00817131063476202027"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100582",
+  "name": "Ulvofjord Etiketten KG",
+  "other_names": [],
+  "vat": "DE002438137",
+  "bank_accounts": [
+   "DE00265610513881475071"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100592",
+  "name": "Kolilholt Envases S.L.",
+  "other_names": [],
+  "vat": "ESB00240255",
+  "bank_accounts": [
+   "ES00735521418718129670",
+   "ES00008916269515252150"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100598",
+  "name": "Ulvordal Almidones S.A.",
+  "other_names": [],
+  "vat": "ESB00845346",
+  "bank_accounts": [
+   "ES00238831010793312240"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100607",
+  "name": "Kolorone Envases SL",
+  "other_names": [],
+  "vat": "ESB00510392",
+  "bank_accounts": [
+   "ES00517920566013282252"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100609",
+  "name": "Solorvark Emballage A/S",
+  "other_names": [],
+  "vat": "DK00561592",
+  "bank_accounts": [
+   "DK00724407926684981143",
+   "DK00339783790665661359"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100619",
+  "name": "Quinenrone Stärke AG",
+  "other_names": [],
+  "vat": "DE005679045",
+  "bank_accounts": [
+   "DE00427683130626452523"
+  ],
+  "company_codes": [
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100623",
+  "name": "Torabek Stärke GmbH",
+  "other_names": [],
+  "vat": "DE004518862",
+  "bank_accounts": [
+   "DE00618957445468077500"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100630",
+  "name": "Corannia Starches Ltd",
+  "other_names": [
+   "Varilquet Packaging"
+  ],
+  "vat": null,
+  "bank_accounts": [
+   "GB00943480686167545297"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100639",
+  "name": "Hestubek Aromas SL",
+  "other_names": [],
+  "vat": "ESB00244739",
+  "bank_accounts": [
+   "ES00761456567413978625"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "100650",
+  "name": "Moreholt Verpakkingen BV",
+  "other_names": [
+   "Varulund Suikers"
+  ],
+  "vat": "NL004318196B01",
+  "bank_accounts": [
+   "NL00422166566755228864"
+  ],
+  "company_codes": [
+   "2000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100655",
+  "name": "Varenmar Mejeri ApS",
+  "other_names": [],
+  "vat": "DK00223381",
+  "bank_accounts": [
+   "DK00064269419984933415"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100661",
+  "name": "Bralarsund Mejeri ApS",
+  "other_names": [],
+  "vat": null,
+  "bank_accounts": [
+   "DK00087173455893383498"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100669",
+  "name": "Falenmar Etiketten KG",
+  "other_names": [],
+  "vat": "DE000585417",
+  "bank_accounts": [
+   "DE00679735931624318073"
+  ],
+  "company_codes": [
+   "2000",
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100678",
+  "name": "Ostomar Azúcares S.L.",
+  "other_names": [],
+  "vat": "ESB00955410",
+  "bank_accounts": [
+   "ES00560715125771557218"
+  ],
+  "company_codes": [
+   "4000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100680",
+  "name": "Lamormar Skrobia Sp. z o.o.",
+  "other_names": [
+   "Bralegast Skrobia"
+  ],
+  "vat": "PL0017039815",
+  "bank_accounts": [
+   "PL00987730335611923779"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100691",
+  "name": "Solimar Suikers B.V.",
+  "other_names": [],
+  "vat": "NL009217961B01",
+  "bank_accounts": [
+   "NL00306930313007063308"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100694",
+  "name": "Hestivark Azúcares SL",
+  "other_names": [
+   "Peladal Envases"
+  ],
+  "vat": "ESB00188999",
+  "bank_accounts": [
+   "ES00089476083028731361"
+  ],
+  "company_codes": [
+   "1000",
+   "4000",
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100702",
+  "name": "Dunanholt Sucres SARL",
+  "other_names": [
+   "Wesillund Emballages"
+  ],
+  "vat": "FR00101938676",
+  "bank_accounts": [
+   "FR00100026029474244505"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100711",
+  "name": "Lamobek Packaging Limited",
+  "other_names": [],
+  "vat": "GB005503518",
+  "bank_accounts": [
+   "GB00105655181723808368"
+  ],
+  "company_codes": [
+   "4000",
+   "5000",
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100718",
+  "name": "Falirone Botanicals Limited",
+  "other_names": [],
+  "vat": "GB006354013",
+  "bank_accounts": [
+   "GB00992191641118015128"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100724",
+  "name": "Morenmar Kartonnage NV",
+  "other_names": [],
+  "vat": "BE0053063135",
+  "bank_accounts": [
+   "BE00490311294420271064"
+  ],
+  "company_codes": [
+   "2000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100729",
+  "name": "Ostortona Suikers NV",
+  "other_names": [],
+  "vat": "BE0052813246",
+  "bank_accounts": [
+   "BE00333653740016534077"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100735",
+  "name": "Ravadal Azúcares S.L.",
+  "other_names": [],
+  "vat": "ESB00580183",
+  "bank_accounts": [
+   "ES00399610680382853117",
+   "ES00477217513451177428"
+  ],
+  "company_codes": [
+   "1000",
+   "2000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "100743",
+  "name": "Solilfjord Zetmeel BV",
+  "other_names": [],
+  "vat": "NL000523097B01",
+  "bank_accounts": [
+   "NL00730472345931602057"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100751",
+  "name": "Soloholt Almidones S.A.",
+  "other_names": [],
+  "vat": "ESB00062560",
+  "bank_accounts": [
+   "ES00230294977886243814"
+  ],
+  "company_codes": [
+   "1000",
+   "4000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100762",
+  "name": "Hesterone Aromas S.A.",
+  "other_names": [],
+  "vat": "ESB00324610",
+  "bank_accounts": [
+   "ES00104142261864891737",
+   "ES00895883619496243658"
+  ],
+  "company_codes": [
+   "1000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100769",
+  "name": "Nexinia Almidones S.A.",
+  "other_names": [],
+  "vat": "ESB00386623",
+  "bank_accounts": [
+   "ES00567523341082696179"
+  ],
+  "company_codes": [
+   "1000",
+   "2000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100775",
+  "name": "Hestenlund Pektin GmbH",
+  "other_names": [],
+  "vat": "DE003935442",
+  "bank_accounts": [
+   "DE00979030986840102130"
+  ],
+  "company_codes": [
+   "2000",
+   "4000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100779",
+  "name": "Solandal Azúcares SL",
+  "other_names": [],
+  "vat": "ESB00450142",
+  "bank_accounts": [
+   "ES00119042558723980266"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100790",
+  "name": "Ravorone Aromas S.L.",
+  "other_names": [],
+  "vat": "ESB00393173",
+  "bank_accounts": [
+   "ES00868850030384379323"
+  ],
+  "company_codes": [
+   "1000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100791",
+  "name": "Pelanquet Suikers SRL",
+  "other_names": [
+   "Coranquet Kartonnage"
+  ],
+  "vat": "BE0037035188",
+  "bank_accounts": [
+   "BE00784111966714837576"
+  ],
+  "company_codes": [
+   "4000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100804",
+  "name": "Ystufjord Almidones S.L.",
+  "other_names": [
+   "Zerilbek Azúcares"
+  ],
+  "vat": "ESB00568126",
+  "bank_accounts": [
+   "ES00004281152896232665"
+  ],
+  "company_codes": [
+   "1000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100811",
+  "name": "Hestilvark Skrobia Sp. z o.o.",
+  "other_names": [],
+  "vat": "PL0023718530",
+  "bank_accounts": [
+   "PL00872955253600395049"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "100813",
+  "name": "Pelenholt Verpackung GmbH",
+  "other_names": [],
+  "vat": "DE009302244",
+  "bank_accounts": [
+   "DE00664238505252808757"
+  ],
+  "company_codes": [
+   "2000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100819",
+  "name": "Bralagast Envases S.A.",
+  "other_names": [],
+  "vat": "ESB00764764",
+  "bank_accounts": [
+   "ES00554591998177603335",
+   "ES00851907996026128485"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100831",
+  "name": "Nexulund Almidones SL",
+  "other_names": [],
+  "vat": "ESB00029682",
+  "bank_accounts": [
+   "ES00081950038083872832"
+  ],
+  "company_codes": [
+   "1000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100839",
+  "name": "Ystarbek Envases S.L.",
+  "other_names": [],
+  "vat": "ESB00238438",
+  "bank_accounts": [
+   "ES00392391793468070711"
+  ],
+  "company_codes": [
+   "1000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100841",
+  "name": "Quinogast Suikers NV",
+  "other_names": [],
+  "vat": "BE0042371239",
+  "bank_accounts": [
+   "BE00184267797747837982"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100852",
+  "name": "Quinanlund Etiketten KG",
+  "other_names": [],
+  "vat": "DE009800758",
+  "bank_accounts": [
+   "DE00694280256599352886",
+   "DE00241209577745805885"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100856",
+  "name": "Ystorbek Azúcares S.A.",
+  "other_names": [],
+  "vat": "ESB00601330",
+  "bank_accounts": [
+   "ES00243306411288126307"
+  ],
+  "company_codes": [
+   "1000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100861",
+  "name": "Dunafjord Emballages SAS",
+  "other_names": [],
+  "vat": "FR00217212395",
+  "bank_accounts": [
+   "FR00516566473702222507"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100872",
+  "name": "Ystansund Verpakkingen BV",
+  "other_names": [],
+  "vat": "NL008827262B01",
+  "bank_accounts": [
+   "NL00880563966579925634"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100881",
+  "name": "Wesanfjord Etiketten KG",
+  "other_names": [],
+  "vat": "DE001702619",
+  "bank_accounts": [
+   "DE00498601921641967417",
+   "DE00510743144538886947"
+  ],
+  "company_codes": [
+   "2000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100887",
+  "name": "Morarone Almidones SL",
+  "other_names": [],
+  "vat": "ESB00348077",
+  "bank_accounts": [
+   "ES00110379714592212845"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100893",
+  "name": "Moresund Suikers BV",
+  "other_names": [],
+  "vat": "NL001675063B01",
+  "bank_accounts": [
+   "NL00783428185622777495",
+   "NL00187952515612794569"
+  ],
+  "company_codes": [
+   "1000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100897",
+  "name": "Zerannia Stärke KG",
+  "other_names": [],
+  "vat": "DE004439160",
+  "bank_accounts": [
+   "DE00813881314139040614"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100908",
+  "name": "Joreholt Azúcares SL",
+  "other_names": [],
+  "vat": "ESB00019614",
+  "bank_accounts": [
+   "ES00650006986255825548"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100913",
+  "name": "Varequet Aromas S.A.",
+  "other_names": [],
+  "vat": "ESB00036230",
+  "bank_accounts": [
+   "ES00531796657030783092"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100918",
+  "name": "Torargast Stärke KG",
+  "other_names": [],
+  "vat": "DE001862907",
+  "bank_accounts": [],
+  "company_codes": [
+   "2000",
+   "3000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "100925",
+  "name": "Zerulund Azúcares S.A.",
+  "other_names": [],
+  "vat": "ESB00066612",
+  "bank_accounts": [
+   "ES00108341687431797419"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100937",
+  "name": "Hestiltona Suikers B.V.",
+  "other_names": [],
+  "vat": "NL005303945B01",
+  "bank_accounts": [
+   "NL00564277202186324116"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "100940",
+  "name": "Ulvilnia Kartonnage NV",
+  "other_names": [],
+  "vat": "BE0055889394",
+  "bank_accounts": [
+   "BE00806692084417587388"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100948",
+  "name": "Ravantona Zetmeel BV",
+  "other_names": [
+   "Ostozola Verpakkingen"
+  ],
+  "vat": null,
+  "bank_accounts": [
+   "NL00450480556069843557",
+   "NL00127153470256746252"
+  ],
+  "company_codes": [
+   "3000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100952",
+  "name": "Goranquet Sucres SAS",
+  "other_names": [],
+  "vat": "FR00940662605",
+  "bank_accounts": [
+   "FR00552093309993413337"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100961",
+  "name": "Jorarholt Verpakkingen BV",
+  "other_names": [],
+  "vat": "NL006363593B01",
+  "bank_accounts": [
+   "NL00088447770067399297",
+   "NL00862147147301112506"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100972",
+  "name": "Solelund Almidones S.A.",
+  "other_names": [],
+  "vat": "ESB00599894",
+  "bank_accounts": [
+   "ES00195158525152605360"
+  ],
+  "company_codes": [
+   "1000",
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100974",
+  "name": "Ostabek Azúcares S.A.",
+  "other_names": [],
+  "vat": "ESB00787382",
+  "bank_accounts": [
+   "ES00224829285488279124"
+  ],
+  "company_codes": [
+   "1000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100983",
+  "name": "Nexilfjord Labels Limited",
+  "other_names": [],
+  "vat": "GB000119909",
+  "bank_accounts": [
+   "GB00412800937178323559"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "100987",
+  "name": "Zeruholt Almidones SL",
+  "other_names": [],
+  "vat": "ESB00480043",
+  "bank_accounts": [
+   "ES00187992687673344832"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "100995",
+  "name": "Wesanmar Pektin GmbH",
+  "other_names": [],
+  "vat": "DE006282627",
+  "bank_accounts": [
+   "DE00335914451746993560"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101007",
+  "name": "Zerevark Labels Limited",
+  "other_names": [],
+  "vat": "GB006312628",
+  "bank_accounts": [
+   "GB00536642129327983787"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101013",
+  "name": "Morilgast Zetmeel B.V.",
+  "other_names": [],
+  "vat": "NL001242481B01",
+  "bank_accounts": [
+   "NL00903331441472404735"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101016",
+  "name": "Ravarvark Almidones S.L.",
+  "other_names": [],
+  "vat": "ESB00668634",
+  "bank_accounts": [
+   "ES00198769874266308379",
+   "ES00388115600472372463"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101024",
+  "name": "Gorasund Verpackung GmbH",
+  "other_names": [],
+  "vat": "DE008211140",
+  "bank_accounts": [
+   "DE00296861187477616363"
+  ],
+  "company_codes": [
+   "2000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101032",
+  "name": "Lamofjord Suikers BV",
+  "other_names": [],
+  "vat": "NL008262431B01",
+  "bank_accounts": [
+   "NL00610974971116480652"
+  ],
+  "company_codes": [
+   "3000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101038",
+  "name": "Wesordal Mejeri ApS",
+  "other_names": [],
+  "vat": "DK00509186",
+  "bank_accounts": [
+   "DK00901161939474296047"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101045",
+  "name": "Nexolund Azúcares S.L.",
+  "other_names": [],
+  "vat": "ESB00684993",
+  "bank_accounts": [
+   "ES00749328280142549367",
+   "ES00214127860366635846"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101051",
+  "name": "Ulvarbek Essences SA",
+  "other_names": [],
+  "vat": "CHE005477549",
+  "bank_accounts": [
+   "CH00282212983751822835"
+  ],
+  "company_codes": [
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101063",
+  "name": "Ravania Opakowania Sp. z o.o.",
+  "other_names": [
+   "Kolenholt Opakowania"
+  ],
+  "vat": "PL0017698137",
+  "bank_accounts": [
+   "PL00305901909782628745"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101068",
+  "name": "Zeranbek Verpakkingen BV",
+  "other_names": [
+   "Lamusund Zetmeel"
+  ],
+  "vat": "NL008777795B01",
+  "bank_accounts": [
+   "NL00921323237535770202"
+  ],
+  "company_codes": [
+   "3000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101073",
+  "name": "Corilmar Azúcares S.L.",
+  "other_names": [],
+  "vat": "ESB00080509",
+  "bank_accounts": [
+   "ES00335001067751969506",
+   "ES00469178861716176890"
+  ],
+  "company_codes": [
+   "1000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101079",
+  "name": "Lamazola Azúcares S.A.",
+  "other_names": [],
+  "vat": "ESB00499054",
+  "bank_accounts": [
+   "ES00969067892974804025"
+  ],
+  "company_codes": [
+   "1000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101089",
+  "name": "Pelotona Emballage A/S",
+  "other_names": [],
+  "vat": "DK00137865",
+  "bank_accounts": [
+   "DK00728450847012068155"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "101095",
+  "name": "Ravorvark Verpakkingen B.V.",
+  "other_names": [],
+  "vat": "NL004300412B01",
+  "bank_accounts": [
+   "NL00852256297449822952",
+   "NL00301340451478271156"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101105",
+  "name": "Goronia Skrobia Sp. z o.o.",
+  "other_names": [],
+  "vat": "PL0065339657",
+  "bank_accounts": [
+   "PL00261464413657437469"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101107",
+  "name": "Ystiquet Envases S.A.",
+  "other_names": [],
+  "vat": "ESB00561816",
+  "bank_accounts": [
+   "ES00468245774979922480"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101118",
+  "name": "Bralarmar Opakowania Sp. z o.o.",
+  "other_names": [
+   "Kolumar Opakowania"
+  ],
+  "vat": "PL0097656131",
+  "bank_accounts": [
+   "PL00819765962398865465"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101121",
+  "name": "Ostuvark Emballages SAS",
+  "other_names": [],
+  "vat": "FR00868101231",
+  "bank_accounts": [
+   "FR00284512856310175064",
+   "FR00573427227529681345"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101133",
+  "name": "Bralartona Pektin AG",
+  "other_names": [],
+  "vat": "DE003435879",
+  "bank_accounts": [
+   "DE00610909865736893707"
+  ],
+  "company_codes": [
+   "2000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101136",
+  "name": "Ravilsund Etiketten GmbH",
+  "other_names": [],
+  "vat": "DE003465014",
+  "bank_accounts": [
+   "DE00392264159214486474"
+  ],
+  "company_codes": [
+   "2000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101141",
+  "name": "Jorenholt Azúcares S.A.",
+  "other_names": [],
+  "vat": "ESB00423515",
+  "bank_accounts": [
+   "ES00182641977458805694"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101149",
+  "name": "Corotona Farine S.r.l.",
+  "other_names": [],
+  "vat": "IT00033687305",
+  "bank_accounts": [
+   "IT00145172882189262439"
+  ],
+  "company_codes": [
+   "1000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101159",
+  "name": "Sologast Envases SL",
+  "other_names": [],
+  "vat": "ESB00391521",
+  "bank_accounts": [
+   "ES00855161804677454803"
+  ],
+  "company_codes": [
+   "1000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101162",
+  "name": "Torarone Aromas S.L.",
+  "other_names": [],
+  "vat": "ESB00440694",
+  "bank_accounts": [
+   "ES00427333209427650660"
+  ],
+  "company_codes": [
+   "1000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101172",
+  "name": "Solifjord Stärke KG",
+  "other_names": [],
+  "vat": "DE004413175",
+  "bank_accounts": [
+   "DE00888283201535310620"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "101182",
+  "name": "Ystofjord Labels Limited",
+  "other_names": [],
+  "vat": "GB003513711",
+  "bank_accounts": [
+   "GB00889820490796902566"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "101185",
+  "name": "Wesenia Verpackung GmbH",
+  "other_names": [],
+  "vat": "DE009150390",
+  "bank_accounts": [
+   "DE00047503374776132515"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101191",
+  "name": "Ravilnia Verpackung KG",
+  "other_names": [],
+  "vat": "DE006381937",
+  "bank_accounts": [
+   "DE00395179285159014692"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101199",
+  "name": "Wesiquet Azúcares S.A.",
+  "other_names": [],
+  "vat": "ESB00447392",
+  "bank_accounts": [
+   "ES00723526467625064285"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101209",
+  "name": "Wesofjord Mejeri ApS",
+  "other_names": [],
+  "vat": "DK00406214",
+  "bank_accounts": [
+   "DK00314875934450919002"
+  ],
+  "company_codes": [
+   "5000",
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101214",
+  "name": "Coruholt Pektin GmbH",
+  "other_names": [],
+  "vat": "DE001395444",
+  "bank_accounts": [
+   "DE00301965926543288429"
+  ],
+  "company_codes": [
+   "1000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101218",
+  "name": "Hestalund Azúcares S.L.",
+  "other_names": [],
+  "vat": "ESB00022441",
+  "bank_accounts": [
+   "ES00628452272762246285"
+  ],
+  "company_codes": [
+   "1000",
+   "2000",
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101229",
+  "name": "Falorquet Verpackung KG",
+  "other_names": [],
+  "vat": "DE002556081",
+  "bank_accounts": [
+   "DE00264502415552770545"
+  ],
+  "company_codes": [
+   "2000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101238",
+  "name": "Ravufjord Pektin GmbH",
+  "other_names": [],
+  "vat": "DE006008488",
+  "bank_accounts": [
+   "DE00688123127903030326"
+  ],
+  "company_codes": [
+   "2000",
+   "3000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101245",
+  "name": "Zeranholt Imballaggi S.p.A.",
+  "other_names": [],
+  "vat": "IT00972998507",
+  "bank_accounts": [
+   "IT00057659070171196534"
+  ],
+  "company_codes": [
+   "1000",
+   "5000",
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101246",
+  "name": "Jorendal Suikers BV",
+  "other_names": [],
+  "vat": "NL006333335B01",
+  "bank_accounts": [
+   "NL00644008648694927774"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101258",
+  "name": "Hestoholt Verpackung AG",
+  "other_names": [],
+  "vat": "DE005691555",
+  "bank_accounts": [
+   "DE00220917853810536845"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101262",
+  "name": "Pelilholt Aromas S.L.",
+  "other_names": [
+   "Morubek Azúcares"
+  ],
+  "vat": "ESB00038871",
+  "bank_accounts": [
+   "ES00184512177328485746"
+  ],
+  "company_codes": [
+   "1000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101273",
+  "name": "Neximar Pektin AG",
+  "other_names": [],
+  "vat": "DE001822479",
+  "bank_accounts": [
+   "DE00009550064339173131"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101275",
+  "name": "Hestanmar Envases S.A.",
+  "other_names": [],
+  "vat": "ESB00871135",
+  "bank_accounts": [
+   "ES00196776296727481982"
+  ],
+  "company_codes": [
+   "1000",
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101286",
+  "name": "Torarmar Stärke KG",
+  "other_names": [],
+  "vat": "DE005114172",
+  "bank_accounts": [
+   "DE00706190863082356535",
+   "DE00938430358004091068"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101289",
+  "name": "Ravirone Skrobia Sp. z o.o.",
+  "other_names": [],
+  "vat": "PL0087045501",
+  "bank_accounts": [
+   "PL00708617114061883631"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101301",
+  "name": "Ystadal Essences SA",
+  "other_names": [],
+  "vat": "CHE005605628",
+  "bank_accounts": [
+   "CH00348035637340569369",
+   "CH00611114817019030298"
+  ],
+  "company_codes": [
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101306",
+  "name": "Ravinia Laboratorium BV",
+  "other_names": [
+   "Moroquet Onderhoud"
+  ],
+  "vat": "NL009998508B01",
+  "bank_accounts": [
+   "NL00113202720845637043"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101314",
+  "name": "Wesarsund Mantenimiento S.L.",
+  "other_names": [
+   "Solarsund Mantenimiento"
+  ],
+  "vat": "ESB00721878",
+  "bank_accounts": [
+   "ES00052983996810394112"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101319",
+  "name": "Quinoholt Mantenimiento S.A.",
+  "other_names": [],
+  "vat": "ESB00224228",
+  "bank_accounts": [
+   "ES00782332261755131980"
+  ],
+  "company_codes": [
+   "1000",
+   "2000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "101325",
+  "name": "Varenquet Limpiezas S.A.",
+  "other_names": [],
+  "vat": "ESB00828043",
+  "bank_accounts": [
+   "ES00296736731766446470"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101333",
+  "name": "Hestarnia Reinigung AG",
+  "other_names": [],
+  "vat": "DE009270815",
+  "bank_accounts": [
+   "DE00255567902235365629"
+  ],
+  "company_codes": [
+   "2000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101337",
+  "name": "Gororrone Reinigung KG",
+  "other_names": [],
+  "vat": "DE007468534",
+  "bank_accounts": [
+   "DE00374278137168411157"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101350",
+  "name": "Hestorone Maskinservice A/S",
+  "other_names": [],
+  "vat": "DK00016438",
+  "bank_accounts": [],
+  "company_codes": [
+   "5000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101357",
+  "name": "Goruvark Mantenimiento SL",
+  "other_names": [
+   "Torozola Laboratorio"
+  ],
+  "vat": "ESB00575862",
+  "bank_accounts": [
+   "ES00246097111623133051"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101364",
+  "name": "Torenia Laboratorium A/S",
+  "other_names": [
+   "Nexedal Laboratorium"
+  ],
+  "vat": "DK00034980",
+  "bank_accounts": [
+   "DK00517397133209290012"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101369",
+  "name": "Bralirone Laboratorium B.V.",
+  "other_names": [],
+  "vat": "NL001132011B01",
+  "bank_accounts": [
+   "NL00468657093197056796"
+  ],
+  "company_codes": [
+   "3000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101376",
+  "name": "Torulund Laboratorio SL",
+  "other_names": [],
+  "vat": "ESB00141428",
+  "bank_accounts": [
+   "ES00836735542453419900"
+  ],
+  "company_codes": [
+   "1000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101379",
+  "name": "Zerarrone Mantenimiento S.L.",
+  "other_names": [],
+  "vat": "ESB00497786",
+  "bank_accounts": [
+   "ES00085407076055319088",
+   "ES00753216056919800678"
+  ],
+  "company_codes": [
+   "1000",
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101392",
+  "name": "Ysteholt Laboratorium BV",
+  "other_names": [],
+  "vat": "NL009501189B01",
+  "bank_accounts": [
+   "NL00199525270321198657",
+   "NL00152827854437946483"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101396",
+  "name": "Moredal Mantenimiento S.L.",
+  "other_names": [],
+  "vat": "ESB00096738",
+  "bank_accounts": [
+   "ES00172441987726805604"
+  ],
+  "company_codes": [
+   "1000",
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101406",
+  "name": "Ystuholt Mantenimiento SL",
+  "other_names": [],
+  "vat": "ESB00581947",
+  "bank_accounts": [
+   "ES00887105128074305095",
+   "ES00498311541881735409"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101407",
+  "name": "Ostorlund Reinigung GmbH",
+  "other_names": [],
+  "vat": "DE001713587",
+  "bank_accounts": [
+   "DE00393058882252538782"
+  ],
+  "company_codes": [
+   "2000",
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101419",
+  "name": "Corania Maintenance SARL",
+  "other_names": [],
+  "vat": "FR00651837878",
+  "bank_accounts": [
+   "FR00872328816600620824"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101426",
+  "name": "Gororlund Laboratorio S.L.",
+  "other_names": [
+   "Morengast Laboratorio"
+  ],
+  "vat": "ESB00147654",
+  "bank_accounts": [
+   "ES00798596614172529253"
+  ],
+  "company_codes": [
+   "1000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101428",
+  "name": "Wesornia Laboratorio SL",
+  "other_names": [],
+  "vat": "ESB00111615",
+  "bank_accounts": [
+   "ES00584032183572602354"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101441",
+  "name": "Quinilrone Calibration Limited",
+  "other_names": [],
+  "vat": "GB001328501",
+  "bank_accounts": [
+   "GB00783628430332081875"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101444",
+  "name": "Corentona Anlagenservice KG",
+  "other_names": [],
+  "vat": "DE006908380",
+  "bank_accounts": [
+   "DE00298060239186820670"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101454",
+  "name": "Corarfjord Laboratorium BV",
+  "other_names": [],
+  "vat": "NL009470658B01",
+  "bank_accounts": [
+   "NL00470125807997646893"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "101462",
+  "name": "Dunilund Impianti S.p.A.",
+  "other_names": [],
+  "vat": "IT00818672621",
+  "bank_accounts": [
+   "IT00187551918892573727",
+   "IT00235983764760663767"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101464",
+  "name": "Dunegast Impianti S.p.A.",
+  "other_names": [],
+  "vat": "IT00485243783",
+  "bank_accounts": [
+   "IT00180918748929826212"
+  ],
+  "company_codes": [
+   "2000",
+   "3000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "101470",
+  "name": "Wesenholt Calibration Limited",
+  "other_names": [],
+  "vat": "GB007205580",
+  "bank_accounts": [
+   "GB00310023401355187257"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101479",
+  "name": "Torifjord Serwis Sp. z o.o.",
+  "other_names": [],
+  "vat": "PL0090515951",
+  "bank_accounts": [
+   "PL00485369942340284150"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101485",
+  "name": "Lamargast Laboratorio S.L.",
+  "other_names": [],
+  "vat": "ESB00044801",
+  "bank_accounts": [
+   "ES00748897127244160143",
+   "ES00083765928697888347"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101493",
+  "name": "Ravumar Analytical Ltd",
+  "other_names": [
+   "Morunia Plant Services"
+  ],
+  "vat": "GB009624865",
+  "bank_accounts": [
+   "GB00850110461138358101",
+   "GB00935325792213710801"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101500",
+  "name": "Ulvenquet Laboratorium BV",
+  "other_names": [],
+  "vat": "NL001298149B01",
+  "bank_accounts": [
+   "NL00511749965728974442"
+  ],
+  "company_codes": [
+   "3000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101505",
+  "name": "Nexuholt Mantenimiento S.A.",
+  "other_names": [],
+  "vat": null,
+  "bank_accounts": [
+   "ES00792185121190973941"
+  ],
+  "company_codes": [
+   "1000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101517",
+  "name": "Corildal Mantenimiento S.A.",
+  "other_names": [],
+  "vat": "ESB00736736",
+  "bank_accounts": [
+   "ES00059839978844383706"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101525",
+  "name": "Ravaquet Anlagenservice GmbH",
+  "other_names": [],
+  "vat": "DE004654537",
+  "bank_accounts": [
+   "DE00734588524681527967"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101531",
+  "name": "Joranlund Laboratorio S.L.",
+  "other_names": [],
+  "vat": "ESB00633505",
+  "bank_accounts": [
+   "ES00034436200830146299"
+  ],
+  "company_codes": [
+   "1000",
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101533",
+  "name": "Jorozola Maskinservice ApS",
+  "other_names": [],
+  "vat": null,
+  "bank_accounts": [
+   "DK00216941084500182836"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101541",
+  "name": "Hestortona Laboratorium B.V.",
+  "other_names": [
+   "Ystantona Laboratorium"
+  ],
+  "vat": "NL009582687B01",
+  "bank_accounts": [
+   "NL00038763560343738218",
+   "NL00316729715109264289"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101553",
+  "name": "Zerilholt Laboratorio S.A.",
+  "other_names": [],
+  "vat": "ESB00140058",
+  "bank_accounts": [
+   "ES00461189185832236258"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101558",
+  "name": "Goridal Reinigung AG",
+  "other_names": [],
+  "vat": "DE008133601",
+  "bank_accounts": [
+   "DE00509211988061388540",
+   "DE00974648860961621689"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101563",
+  "name": "Varofjord Limpiezas S.A.",
+  "other_names": [
+   "Dunelund Limpiezas"
+  ],
+  "vat": null,
+  "bank_accounts": [
+   "ES00970035520108698629"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101571",
+  "name": "Varuvark Laboratorium B.V.",
+  "other_names": [],
+  "vat": "NL007730943B01",
+  "bank_accounts": [
+   "NL00654682856828953756"
+  ],
+  "company_codes": [
+   "3000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101581",
+  "name": "Gorenlund Limpiezas S.L.",
+  "other_names": [],
+  "vat": "ESB00350891",
+  "bank_accounts": [
+   "ES00650568753523575716",
+   "ES00307179687115892906"
+  ],
+  "company_codes": [
+   "1000",
+   "4000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101584",
+  "name": "Nexagast Reinigung GmbH",
+  "other_names": [],
+  "vat": "DE009307632",
+  "bank_accounts": [
+   "DE00736992142170273434"
+  ],
+  "company_codes": [
+   "2000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101590",
+  "name": "Bralania Reinigung GmbH",
+  "other_names": [],
+  "vat": "DE000439975",
+  "bank_accounts": [
+   "DE00145180893095321947"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101598",
+  "name": "Ravengast Onderhoud BV",
+  "other_names": [],
+  "vat": "NL003302425B01",
+  "bank_accounts": [
+   "NL00152726468288410816",
+   "NL00702203848238707079"
+  ],
+  "company_codes": [
+   "3000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101606",
+  "name": "Gorelund Laboratorium A/S",
+  "other_names": [
+   "Kolalund Maskinservice"
+  ],
+  "vat": "DK00599564",
+  "bank_accounts": [
+   "DK00528764466972538126"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101613",
+  "name": "Nexifjord Onderhoud B.V.",
+  "other_names": [],
+  "vat": "NL005824916B01",
+  "bank_accounts": [
+   "NL00846503790727977513",
+   "NL00735044694741905926"
+  ],
+  "company_codes": [
+   "3000",
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101619",
+  "name": "Braladal Laboratorio S.A.",
+  "other_names": [
+   "Quinolund Laboratorio"
+  ],
+  "vat": "ESB00162792",
+  "bank_accounts": [
+   "ES00422201940145504194"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101630",
+  "name": "Vararnia Limpiezas S.A.",
+  "other_names": [],
+  "vat": "ESB00316465",
+  "bank_accounts": [
+   "ES00286205845020474050"
+  ],
+  "company_codes": [
+   "1000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101636",
+  "name": "Vararsund Laboratorio SL",
+  "other_names": [],
+  "vat": "ESB00660165",
+  "bank_accounts": [
+   "ES00990848193560769138",
+   "ES00239778577673230699"
+  ],
+  "company_codes": [
+   "1000",
+   "2000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101640",
+  "name": "Falugast Maskinservice ApS",
+  "other_names": [],
+  "vat": "DK00676673",
+  "bank_accounts": [
+   "DK00645526302188842673"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101649",
+  "name": "Varufjord Laboratoire SA",
+  "other_names": [],
+  "vat": "CHE005363091",
+  "bank_accounts": [
+   "CH00860869965369209269",
+   "CH00273434101445827415"
+  ],
+  "company_codes": [
+   "7000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "101654",
+  "name": "Goralund Mantenimiento SL",
+  "other_names": [],
+  "vat": "ESB00126601",
+  "bank_accounts": [
+   "ES00079588764698555663"
+  ],
+  "company_codes": [
+   "1000",
+   "3000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "101660",
+  "name": "Falilnia Uitzendwerk B.V.",
+  "other_names": [],
+  "vat": "NL007384546B01",
+  "bank_accounts": [
+   "NL00377168348790386747",
+   "NL00449037518119177619"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101667",
+  "name": "Zerilzola Maskinservice ApS",
+  "other_names": [],
+  "vat": "DK00189139",
+  "bank_accounts": [
+   "DK00152630122857578084"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101673",
+  "name": "Toranrone Maintenance SAS",
+  "other_names": [],
+  "vat": "FR00729815608",
+  "bank_accounts": [
+   "FR00260410438224353168",
+   "FR00154426849041290456"
+  ],
+  "company_codes": [
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101683",
+  "name": "Peligast Mantenimiento S.L.",
+  "other_names": [],
+  "vat": "ESB00566360",
+  "bank_accounts": [
+   "ES00698595004024281521"
+  ],
+  "company_codes": [
+   "1000",
+   "2000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101691",
+  "name": "Varugast Reinigung KG",
+  "other_names": [],
+  "vat": "DE000612526",
+  "bank_accounts": [
+   "DE00617881919015371224"
+  ],
+  "company_codes": [
+   "2000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101697",
+  "name": "Zerarfjord Limpiezas SL",
+  "other_names": [
+   "Coromar Limpiezas"
+  ],
+  "vat": "ESB00833886",
+  "bank_accounts": [
+   "ES00976935609788601974"
+  ],
+  "company_codes": [
+   "1000",
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101705",
+  "name": "Nexanquet Mantenimiento SL",
+  "other_names": [],
+  "vat": null,
+  "bank_accounts": [
+   "ES00927260904628894105"
+  ],
+  "company_codes": [
+   "1000",
+   "2000",
+   "4000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "101712",
+  "name": "Lamifjord Serwis Sp. z o.o.",
+  "other_names": [],
+  "vat": "PL0018196569",
+  "bank_accounts": [
+   "PL00629290324591547594",
+   "PL00622368222400997681"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101719",
+  "name": "Zerarzola Onderhoud B.V.",
+  "other_names": [],
+  "vat": null,
+  "bank_accounts": [
+   "NL00458841491906696771",
+   "NL00910543216130363902"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "101725",
+  "name": "Hestusund Limpiezas S.A.",
+  "other_names": [],
+  "vat": "ESB00482025",
+  "bank_accounts": [
+   "ES00367805122143188363"
+  ],
+  "company_codes": [
+   "1000",
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101732",
+  "name": "Varoholt Prüflabor GmbH",
+  "other_names": [],
+  "vat": "DE007871571",
+  "bank_accounts": [
+   "DE00726486766152477770"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101741",
+  "name": "Varuquet Prüflabor AG",
+  "other_names": [],
+  "vat": "DE007106130",
+  "bank_accounts": [
+   "DE00057511919485176174"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "101749",
+  "name": "Falomar Laboratorio SL",
+  "other_names": [],
+  "vat": "ESB00586655",
+  "bank_accounts": [
+   "ES00975278585268745829"
+  ],
+  "company_codes": [
+   "1000",
+   "4000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101756",
+  "name": "Wesifjord Maskinservice ApS",
+  "other_names": [],
+  "vat": "DK00855810",
+  "bank_accounts": [
+   "DK00506698405359762076",
+   "DK00469954966012077774"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "101762",
+  "name": "Corilquet Uitzendwerk B.V.",
+  "other_names": [],
+  "vat": "NL006141643B01",
+  "bank_accounts": [
+   "NL00044720907986118155"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101770",
+  "name": "Gorornia Limpiezas SL",
+  "other_names": [],
+  "vat": "ESB00229084",
+  "bank_accounts": [
+   "ES00805286213671712553"
+  ],
+  "company_codes": [
+   "1000",
+   "2000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101771",
+  "name": "Zerefjord Mantenimiento S.L.",
+  "other_names": [],
+  "vat": "ESB00486068",
+  "bank_accounts": [
+   "ES00490781756024868272"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101780",
+  "name": "Ystoholt Limpiezas SL",
+  "other_names": [],
+  "vat": "ESB00355427",
+  "bank_accounts": [
+   "ES00788834863166552871"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101790",
+  "name": "Mororquet Analyses SAS",
+  "other_names": [
+   "Ostenlund Analyses"
+  ],
+  "vat": "FR00996325575",
+  "bank_accounts": [
+   "FR00778730182980786536"
+  ],
+  "company_codes": [
+   "1000",
+   "4000",
+   "7000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101795",
+  "name": "Ulvarrone Analytical Ltd",
+  "other_names": [],
+  "vat": null,
+  "bank_accounts": [
+   "GB00933444980038934482"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101802",
+  "name": "Ostilfjord Reinigung GmbH",
+  "other_names": [],
+  "vat": "DE003208828",
+  "bank_accounts": [
+   "DE00333961835613857383",
+   "DE00277243006936646773"
+  ],
+  "company_codes": [
+   "2000",
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101806",
+  "name": "Lamengast Mantenimiento S.L.",
+  "other_names": [
+   "Ystorquet Laboratorio"
+  ],
+  "vat": "ESB00038976",
+  "bank_accounts": [],
+  "company_codes": [
+   "1000",
+   "2000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101819",
+  "name": "Kolofjord Techniek SRL",
+  "other_names": [
+   "Ulvenmar Onderhoud"
+  ],
+  "vat": "BE0024344026",
+  "bank_accounts": [
+   "BE00443808881364420756"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101824",
+  "name": "Ystendal Calibration Limited",
+  "other_names": [],
+  "vat": null,
+  "bank_accounts": [
+   "GB00491801662879459611"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101829",
+  "name": "Quinilquet Limpiezas S.A.",
+  "other_names": [
+   "Quinoquet Mantenimiento"
+  ],
+  "vat": "ESB00932952",
+  "bank_accounts": [
+   "ES00883606239692305856"
+  ],
+  "company_codes": [
+   "1000",
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101839",
+  "name": "Moragast Reinigung AG",
+  "other_names": [
+   "Ystedal Reinigung"
+  ],
+  "vat": "DE008001054",
+  "bank_accounts": [
+   "DE00367147100978553914"
+  ],
+  "company_codes": [
+   "2000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101847",
+  "name": "Hestanholt Prüflabor KG",
+  "other_names": [],
+  "vat": "DE001964508",
+  "bank_accounts": [
+   "DE00974049785444152143"
+  ],
+  "company_codes": [
+   "2000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101848",
+  "name": "Braliquet Onderhoud BV",
+  "other_names": [],
+  "vat": "NL008737720B01",
+  "bank_accounts": [
+   "NL00518361235783550618",
+   "NL00394589629655563616"
+  ],
+  "company_codes": [
+   "3000",
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101861",
+  "name": "Dunanquet Prüflabor AG",
+  "other_names": [],
+  "vat": "DE006087889",
+  "bank_accounts": [
+   "DE00123211400861913874"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101867",
+  "name": "Corardal Onderhoud SRL",
+  "other_names": [
+   "Quinumar Onderhoud"
+  ],
+  "vat": "BE0037513350",
+  "bank_accounts": [
+   "BE00992213459668120399"
+  ],
+  "company_codes": [
+   "1000",
+   "2000"
+  ],
+  "is_carrier": null
+ },
+ {
+  "vendor_id": "101871",
+  "name": "Zerarmar Mantenimiento S.L.",
+  "other_names": [],
+  "vat": "ESB00881975",
+  "bank_accounts": [
+   "ES00793457384426626247",
+   "ES00891133002708609190"
+  ],
+  "company_codes": [
+   "1000",
+   "3000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "101878",
+  "name": "Wesenlund Spedition GmbH",
+  "other_names": [],
+  "vat": "DE000634620",
+  "bank_accounts": [
+   "DE00368316467500286420"
+  ],
+  "company_codes": [
+   "2000",
+   "3000",
+   "4000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101883",
+  "name": "Quinilgast Transportes S.A.",
+  "other_names": [],
+  "vat": "ESB00447201",
+  "bank_accounts": [
+   "ES00146835656887886144"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101894",
+  "name": "Faluquet Transportes S.A.",
+  "other_names": [],
+  "vat": "ESB00778825",
+  "bank_accounts": [
+   "ES00525432369128337113"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101897",
+  "name": "Torangast Spedition GmbH",
+  "other_names": [],
+  "vat": "DE002753037",
+  "bank_accounts": [
+   "DE00915536645462891494"
+  ],
+  "company_codes": [
+   "2000",
+   "4000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101910",
+  "name": "Torormar Transportes S.A.",
+  "other_names": [],
+  "vat": "ESB00640560",
+  "bank_accounts": [
+   "ES00208704156923298875",
+   "ES00319151621373736966"
+  ],
+  "company_codes": [
+   "1000",
+   "4000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101914",
+  "name": "Pelarholt Spedition AG",
+  "other_names": [],
+  "vat": "DE005763327",
+  "bank_accounts": [
+   "DE00381712898541965691",
+   "DE00739529675688557796"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101922",
+  "name": "Torarnia Transportes SL",
+  "other_names": [],
+  "vat": null,
+  "bank_accounts": [
+   "ES00098656753315046967"
+  ],
+  "company_codes": [
+   "1000",
+   "2000",
+   "3000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101925",
+  "name": "Ostelund Transport NV",
+  "other_names": [],
+  "vat": "BE0081148379",
+  "bank_accounts": [
+   "BE00216178535454344680"
+  ],
+  "company_codes": [
+   "6000",
+   "7000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101938",
+  "name": "Peliquet Spedition KG",
+  "other_names": [],
+  "vat": null,
+  "bank_accounts": [
+   "DE00590211771763039860"
+  ],
+  "company_codes": [
+   "2000",
+   "3000",
+   "5000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101939",
+  "name": "Mororbek Spedition KG",
+  "other_names": [],
+  "vat": "DE000824021",
+  "bank_accounts": [
+   "DE00149944485539619036"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101949",
+  "name": "Varenia Transportes SL",
+  "other_names": [],
+  "vat": "ESB00608652",
+  "bank_accounts": [
+   "ES00417437011316009356",
+   "ES00996921859226380011"
+  ],
+  "company_codes": [
+   "1000",
+   "6000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101953",
+  "name": "Wesilholt Transport BV",
+  "other_names": [
+   "Pelilquet Transport"
+  ],
+  "vat": "NL003429650B01",
+  "bank_accounts": [
+   "NL00733451125022544269"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101961",
+  "name": "Wesogast Transportes S.A.",
+  "other_names": [],
+  "vat": "ESB00831944",
+  "bank_accounts": [
+   "ES00201023929792055114",
+   "ES00288247887847237915"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101970",
+  "name": "Quinargast Transport BV",
+  "other_names": [
+   "Kolensund Transport"
+  ],
+  "vat": "NL004059252B01",
+  "bank_accounts": [
+   "NL00497153672818257841",
+   "NL00559831086692971120"
+  ],
+  "company_codes": [
+   "3000",
+   "5000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101975",
+  "name": "Jorivark Transport Sp. z o.o.",
+  "other_names": [],
+  "vat": "PL0011275278",
+  "bank_accounts": [
+   "PL00100748962317234985"
+  ],
+  "company_codes": [
+   "6000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101986",
+  "name": "Wesibek Trasporti S.r.l.",
+  "other_names": [],
+  "vat": "IT00010018603",
+  "bank_accounts": [
+   "IT00354213377416539662",
+   "IT00690861670394603829"
+  ],
+  "company_codes": [
+   "3000",
+   "4000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "101991",
+  "name": "Ravozola Haulage Limited",
+  "other_names": [],
+  "vat": "GB003268242",
+  "bank_accounts": [
+   "GB00108385450540327635"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "102001",
+  "name": "Ulvagast Haulage Limited",
+  "other_names": [],
+  "vat": "GB003005216",
+  "bank_accounts": [
+   "GB00340228424452795289"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "102008",
+  "name": "Toratona Transportes SL",
+  "other_names": [],
+  "vat": "ESB00663710",
+  "bank_accounts": [
+   "ES00825900367031292870"
+  ],
+  "company_codes": [
+   "1000",
+   "4000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "102014",
+  "name": "Ystiholt Transport NV",
+  "other_names": [],
+  "vat": "BE0012239991",
+  "bank_accounts": [
+   "BE00705994537740399601"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "102018",
+  "name": "Varilzola Haulage Ltd",
+  "other_names": [],
+  "vat": "GB008694964",
+  "bank_accounts": [
+   "GB00439037143307095100"
+  ],
+  "company_codes": [
+   "4000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "102023",
+  "name": "Gorudal Transport B.V.",
+  "other_names": [],
+  "vat": "NL004075874B01",
+  "bank_accounts": [
+   "NL00622888950484478785"
+  ],
+  "company_codes": [
+   "3000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "102036",
+  "name": "Falenquet Transportes S.A.",
+  "other_names": [],
+  "vat": "ESB00316862",
+  "bank_accounts": [
+   "ES00769863470443953411"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "102038",
+  "name": "Nexiltona Transportes SL",
+  "other_names": [
+   "Braluholt Transportes"
+  ],
+  "vat": "ESB00430453",
+  "bank_accounts": [
+   "ES00651109272054333442"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "102045",
+  "name": "Torennia Transportes S.A.",
+  "other_names": [],
+  "vat": "ESB00881318",
+  "bank_accounts": [
+   "ES00642686701904037406",
+   "ES00661206864298163054"
+  ],
+  "company_codes": [
+   "1000",
+   "4000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "102054",
+  "name": "Koliholt Transportes S.A.",
+  "other_names": [],
+  "vat": "ESB00055810",
+  "bank_accounts": [
+   "ES00777790095542784729",
+   "ES00829081756547717122"
+  ],
+  "company_codes": [
+   "1000",
+   "4000",
+   "5000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "102058",
+  "name": "Nexenvark Transport NV",
+  "other_names": [],
+  "vat": "BE0043265338",
+  "bank_accounts": [
+   "BE00328338233360372374"
+  ],
+  "company_codes": [
+   "5000",
+   "6000"
+  ],
+  "is_carrier": true
+ },
+ {
+  "vendor_id": "102066",
+  "name": "Nexenia Pektin GmbH",
+  "other_names": [
+   "Solovark Pektin"
+  ],
+  "vat": "DE006091390",
+  "bank_accounts": [
+   "DE00228365619231877947"
+  ],
+  "company_codes": [
+   "2000",
+   "6000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "102073",
+  "name": "Morudal Azúcares S.L.",
+  "other_names": [],
+  "vat": "ESB00276842",
+  "bank_accounts": [
+   "ES00974616430603889236"
+  ],
+  "company_codes": [
+   "1000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "102085",
+  "name": "Ostarnia Etiketten GmbH",
+  "other_names": [],
+  "vat": "DE009013962",
+  "bank_accounts": [
+   "DE00395547677889645836"
+  ],
+  "company_codes": [
+   "2000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "102092",
+  "name": "Braludal Emballage A/S",
+  "other_names": [],
+  "vat": "DK00531696",
+  "bank_accounts": [
+   "DK00674543668834407924"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ },
+ {
+  "vendor_id": "102094",
+  "name": "Solilrone Mejeri A/S",
+  "other_names": [],
+  "vat": "DK00098249",
+  "bank_accounts": [
+   "DK00541504430002694467",
+   "DK00698829431318534404"
+  ],
+  "company_codes": [
+   "5000"
+  ],
+  "is_carrier": false
+ }
+]

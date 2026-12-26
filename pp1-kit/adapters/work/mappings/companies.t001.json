@@ -1,0 +1,28 @@
+{
+  "status": "TEMPLATE: column names to be confirmed on the work computer",
+  "_feeds": "companies",
+  "_selection": [
+    "SE16N, display only: T001. Only the company codes this mailbox serves."
+  ],
+  "_columns_needed": [
+    "BUKRS",
+    "BUTXT",
+    "STCEG",
+    "WAERS"
+  ],
+  "_assumptions": [
+    {"assume": "T001-STCEG is the VAT number suppliers print for us. A company may have more, for registrations abroad.", "check": "Compare with ten invoices."},
+    {"assume": "Company codes keep their leading zeros. Excel removes them when it turns the column into numbers.", "check": "Codes must look the same here and in po_items."}
+  ],
+  "table": "companies",
+  "row_key": ["company_code"],
+  "number_format": "auto",
+  "date_format": "auto",
+  "fields": {
+    "company_code": {"from": ["BUKRS", "Company Code", "CoCd", "Co. Code", "Sociedad", "Soc.", "Buchungskreis", "BuKr."]},
+    "name": {"from": ["BUTXT", "Company Name", "Name of Company", "Nombre de la empresa", "Denominación", "Name der Firma", "Firmenname"]},
+    "other_names": {"constant": []},
+    "vat": {"from": ["STCEG", "VAT Registration No.", "VAT Reg. No.", "N.I.F. comunitario", "NIF comunitario", "Nº ident.fis.IVA", "USt-IdNr.", "Umsatzsteuer-Id.Nr"], "optional": true},
+    "currency": {"from": ["WAERS", "Currency", "Crcy", "Document Currency", "Moneda", "Mon.", "Währung", "Währg"], "optional": true}
+  }
+}

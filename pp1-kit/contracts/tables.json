@@ -1,0 +1,164 @@
+{
+  "_about": "Shape of every table the core reads or writes. A table is a JSON file holding a list of row objects. Types: str, bool, int, number (0..1 float), decimal (a string like \"1284.50\": dot decimal, optional leading minus, no thousands separator), date (YYYY-MM-DD), datetime (ISO 8601), enum, list[str], list[obj]. 'null': true means the value may be null; every listed field must be present as a key.",
+  "invoices": {
+    "about": "One row per invoice or other document found in an email. A file that holds several invoices gives several rows. The same invoice shown by several files of one email (a data file and its PDF picture) gives ONE row: file_name is the file the fields were taken from, reader_notes names the others, conflicting_fields says where they disagree. Written by the reader / input adapter.",
+    "key": ["doc_id"],
+    "fields": [
+      {"name": "doc_id", "type": "str", "about": "Unique and stable id of this row: the same file read again tomorrow gets the same id."},
+      {"name": "email_id", "type": "str", "null": true, "about": "Id of the source email (Message-ID, or any stable id the mailbox gives)."},
+      {"name": "received_at", "type": "datetime", "null": true, "about": "When the email arrived."},
+      {"name": "sender", "type": "str", "null": true},
+      {"name": "subject", "type": "str", "null": true},
+      {"name": "file_name", "type": "str", "null": true, "about": "Attachment name, or __body__ when the email text is the document."},
+      {"name": "doc_type", "type": "enum", "values": ["invoice", "credit_note", "reminder", "statement", "payment_question", "bank_change", "advertising", "suspicious", "other", "unreadable"], "about": "What the document is."},
+      {"name": "doc_type_confidence", "type": "number", "about": "0..1, how sure the reader is of doc_type."},
+      {"name": "vendor_name", "type": "str", "null": true, "about": "Supplier name as printed."},
+      {"name": "vendor_vat", "type": "str", "null": true, "about": "Supplier VAT number as printed."},
+      {"name": "vendor_iban", "type": "str", "null": true, "about": "Supplier bank account as printed (IBAN where there is one)."},
+      {"name": "buyer_name", "type": "str", "null": true},
+      {"name": "buyer_vat", "type": "str", "null": true},
+      {"name": "invoice_number", "type": "str", "null": true, "about": "Exactly as printed."},
+      {"name": "invoice_date", "type": "date", "null": true},
+      {"name": "currency", "type": "str", "null": true, "about": "ISO code as printed; null when none is printed (never guessed)."},
+      {"name": "net_amount", "type": "decimal", "null": true},
+      {"name": "tax_amount", "type": "decimal", "null": true},
+      {"name": "gross_amount", "type": "decimal", "null": true},
+      {"name": "po_numbers", "type": "list[str]", "about": "Every purchase-order number printed anywhere on the document, including inside a line text. Empty list when none."},
+      {"name": "freight", "type": "enum", "values": ["none", "carrier_invoice", "freight_lines"], "about": "carrier_invoice: the supplier bills transport as its business. freight_lines: a goods or service invoice that also carries freight / carriage lines."},
+      {"name": "freight_evidence", "type": "str", "null": true, "about": "The words that led to the freight value."},
+      {"name": "lines", "type": "list[obj]", "about": "Invoice lines as printed; empty list when none could be read.", "fields": [
+        {"name": "text", "type": "str", "null": true},
+        {"name": "quantity", "type": "decimal", "null": true},
+        {"name": "unit", "type": "str", "null": true},
+        {"name": "unit_price", "type": "decimal", "null": true},
+        {"name": "amount", "type": "decimal", "null": true, "about": "Net line amount."},
+        {"name": "po_number", "type": "str", "null": true, "about": "PO printed on this line, if any."},
+        {"name": "po_item", "type": "str", "null": true, "about": "PO item / position printed on this line, if any (digits only, no leading zeros)."},
+        {"name": "kind", "type": "enum", "values": ["goods", "service", "freight", "surcharge", "other"]}
+      ]},
+      {"name": "unsure_fields", "type": "list[str]", "about": "Names of the fields above the reader is not sure of."},
+      {"name": "conflicting_fields", "type": "list[str]", "about": "Names of the fields on which two sources that show this same invoice disagree: two files of the same email (a data file and its PDF picture), or the data embedded in a PDF and that PDF's own page. Empty list when there is one source or they agree."},
+      {"name": "read_source", "type": "enum", "null": true, "values": ["xml", "pdf_text", "image", "email_body", "other"]},
+      {"name": "reader_notes", "type": "str", "null": true}
+    ]
+  },
+  "po_items": {
+    "about": "One row per purchase-order item. Written by the SAP adapter.",
+    "key": ["po_number", "po_item"],
+    "fields": [
+      {"name": "po_number", "type": "str"},
+      {"name": "po_item", "type": "str", "about": "Item number, digits only, no leading zeros (\"10\")."},
+      {"name": "company_code", "type": "str"},
+      {"name": "vendor_id", "type": "str"},
+      {"name": "vendor_name", "type": "str", "null": true},
+      {"name": "invoicing_party_id", "type": "str", "null": true, "about": "Vendor allowed to invoice when it differs from the ordering vendor; null otherwise."},
+      {"name": "currency", "type": "str"},
+      {"name": "item_text", "type": "str", "null": true},
+      {"name": "item_category", "type": "enum", "values": ["standard", "service", "limit"], "about": "limit: the item carries only a value limit (framework / blanket order), no quantity."},
+      {"name": "quantity", "type": "decimal", "null": true, "about": "Ordered quantity; null for limit items."},
+      {"name": "unit", "type": "str", "null": true},
+      {"name": "net_price", "type": "decimal", "null": true, "about": "Net price per unit; null for limit items."},
+      {"name": "net_value", "type": "decimal", "about": "Ordered net value of the item; for a limit item, the value limit."},
+      {"name": "gr_required", "type": "bool", "about": "True when a goods receipt or an accepted service entry must exist before the invoice can be posted."},
+      {"name": "deleted", "type": "bool"},
+      {"name": "blocked", "type": "bool"},
+      {"name": "delivery_completed", "type": "bool", "null": true},
+      {"name": "final_invoice", "type": "bool", "null": true},
+      {"name": "requisitioner", "type": "str", "null": true},
+      {"name": "purchasing_group", "type": "str", "null": true, "about": "Buyer or purchasing group."},
+      {"name": "plant", "type": "str", "null": true},
+      {"name": "delivery_date", "type": "date", "null": true},
+      {"name": "created_on", "type": "date", "null": true}
+    ]
+  },
+  "po_history": {
+    "about": "One row per purchase-order history event. Written by the SAP adapter. GR = goods receipt, SES = accepted service entry sheet, IR = invoice receipt that is POSTED. Reversals are rows with negative quantity and value. Parked invoices are NOT here: they are in sap_invoices.",
+    "key": [],
+    "fields": [
+      {"name": "po_number", "type": "str"},
+      {"name": "po_item", "type": "str"},
+      {"name": "event", "type": "enum", "values": ["GR", "SES", "IR"]},
+      {"name": "doc_number", "type": "str", "null": true},
+      {"name": "posting_date", "type": "date", "null": true},
+      {"name": "quantity", "type": "decimal", "null": true, "about": "Signed; null when the event carries only a value."},
+      {"name": "value", "type": "decimal", "about": "Signed net value in the PO currency."},
+      {"name": "reference", "type": "str", "null": true, "about": "For IR: the vendor's invoice number as booked."}
+    ]
+  },
+  "sap_invoices": {
+    "about": "One row per vendor invoice SAP already holds, in any status. Written by the SAP adapter. Used to tell whether an incoming invoice is new.",
+    "key": [],
+    "fields": [
+      {"name": "vendor_id", "type": "str"},
+      {"name": "reference", "type": "str", "about": "The vendor's invoice number as stored in SAP."},
+      {"name": "doc_number", "type": "str", "null": true},
+      {"name": "fiscal_year", "type": "str", "null": true},
+      {"name": "company_code", "type": "str", "null": true},
+      {"name": "invoice_date", "type": "date", "null": true},
+      {"name": "posting_date", "type": "date", "null": true},
+      {"name": "gross_amount", "type": "decimal", "null": true},
+      {"name": "currency", "type": "str", "null": true},
+      {"name": "status", "type": "enum", "values": ["posted", "paid", "parked", "blocked", "reversed", "returned"], "about": "reversed and returned do not count as 'already in SAP'."},
+      {"name": "payment_date", "type": "date", "null": true},
+      {"name": "po_number", "type": "str", "null": true},
+      {"name": "net_amount", "type": "decimal", "null": true},
+      {"name": "is_credit_note", "type": "bool", "null": true}
+    ]
+  },
+  "vendors": {
+    "about": "Vendor master, as far as it is needed to recognise the supplier printed on an invoice. Written by the SAP adapter.",
+    "key": ["vendor_id"],
+    "fields": [
+      {"name": "vendor_id", "type": "str"},
+      {"name": "name", "type": "str"},
+      {"name": "other_names", "type": "list[str]"},
+      {"name": "vat", "type": "str", "null": true},
+      {"name": "bank_accounts", "type": "list[str]", "about": "IBANs or local account numbers on record."},
+      {"name": "company_codes", "type": "list[str]", "about": "Company codes the vendor is set up for; empty list when unknown."},
+      {"name": "is_carrier", "type": "bool", "null": true, "about": "True when the vendor is known as a transport supplier; null when unknown."}
+    ]
+  },
+  "companies": {
+    "about": "Our own companies (the buyers). Optional table: without it the check 'PO belongs to another company' is skipped.",
+    "key": ["company_code"],
+    "fields": [
+      {"name": "company_code", "type": "str"},
+      {"name": "name", "type": "str"},
+      {"name": "other_names", "type": "list[str]"},
+      {"name": "vat", "type": "str", "null": true},
+      {"name": "currency", "type": "str", "null": true}
+    ]
+  },
+  "results": {
+    "about": "One row per row of invoices: where the document ended and why. Written by the core, read by the workbook writer. Exactly one row per doc_id.",
+    "key": ["doc_id"],
+    "fields": [
+      {"name": "doc_id", "type": "str"},
+      {"name": "sheet", "type": "enum", "values": ["A", "B", "C", "D", "E", "F", "0", "1", "2", "3"], "about": "A ready to post; B amount gap; C partly received; D nothing received; E PO not found; F PO used up; 0 look at by hand; 1 not an invoice; 2 already in SAP; 3 no PO."},
+      {"name": "station", "type": "int", "about": "1..7: the station whose question failed; 8 when every question passed (sheet A)."},
+      {"name": "reason_code", "type": "enum", "values": ["unreadable", "unsure_type", "missing_fields", "files_disagree", "bank_account_differs", "vendor_unknown", "lines_not_matched", "possible_duplicate", "unsure_reading", "parked_on_order", "not_invoice", "credit_note", "currency_differs", "already_in_sap", "repeated_in_batch", "no_po", "po_not_found", "po_other_vendor", "po_other_company", "po_deleted_or_blocked", "po_used_up", "nothing_received", "partly_received", "amount_gap", "ready"]},
+      {"name": "reason_text", "type": "str", "about": "One plain sentence for the person who opens the sheet, in the workbook language."},
+      {"name": "who_acts", "type": "enum", "values": ["ap", "receiving", "requester_or_buyer", "supplier_or_requester", "purchasing"]},
+      {"name": "who_name", "type": "str", "null": true, "about": "A person or group from the PO when known (requisitioner, purchasing group)."},
+      {"name": "is_credit_note", "type": "bool"},
+      {"name": "freight", "type": "enum", "values": ["none", "carrier_invoice", "freight_lines"]},
+      {"name": "vendor_id", "type": "str", "null": true},
+      {"name": "vendor_found_by", "type": "enum", "null": true, "values": ["vat", "bank_account", "name", "po"]},
+      {"name": "vendor_name", "type": "str", "null": true},
+      {"name": "invoice_number", "type": "str", "null": true},
+      {"name": "invoice_date", "type": "date", "null": true},
+      {"name": "currency", "type": "str", "null": true},
+      {"name": "net_amount", "type": "decimal", "null": true},
+      {"name": "gross_amount", "type": "decimal", "null": true},
+      {"name": "po_numbers", "type": "list[str]"},
+      {"name": "email_id", "type": "str", "null": true},
+      {"name": "received_at", "type": "datetime", "null": true},
+      {"name": "sender", "type": "str", "null": true},
+      {"name": "subject", "type": "str", "null": true},
+      {"name": "file_name", "type": "str", "null": true},
+      {"name": "doc_type", "type": "str"},
+      {"name": "unsure_fields", "type": "list[str]"},
+      {"name": "evidence", "type": "obj", "about": "Sheet-specific facts from SAP that prove the reason. Keys are fixed per reason_code; see SPEC.md section 6."}
+    ]
+  }
+}

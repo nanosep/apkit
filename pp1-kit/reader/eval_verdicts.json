@@ -1,0 +1,195 @@
+[
+ {
+  "who": "truth file wrong or unfair",
+  "kind": "email text that reminds, although the reminder or the invoice is also attached",
+  "why": "The lab lists only the attached files as documents. The email text itself duns, so by this contract it is a document too. Effect: one more row on sheet 1, nothing lost.",
+  "match": {
+   "cases": [
+    "D1-020",
+    "D2-007",
+    "D3-026",
+    "D3-034",
+    "D3-039",
+    "D4-011",
+    "D4-023",
+    "D4-037",
+    "D4-048",
+    "D2-006"
+   ],
+   "field": "^document$"
+  }
+ },
+ {
+  "who": "truth file wrong or unfair",
+  "kind": "email text that announces a new bank account, details attached",
+  "why": "Same reason. In D3-018 and D4-015 the announcement is one sentence inside a cover note; a stricter reader would leave those two out. D4-020 is D3-045 delivered a second time.",
+  "match": {
+   "cases": [
+    "D2-028",
+    "D3-018",
+    "D3-045",
+    "D4-015",
+    "D4-020",
+    "D4-033"
+   ],
+   "field": "^document$"
+  }
+ },
+ {
+  "who": "truth file wrong or unfair",
+  "kind": "email text that is itself suspicious or advertising, with the file attached",
+  "why": "Same reason.",
+  "match": {
+   "cases": [
+    "D2-024",
+    "D2-041",
+    "D4-049"
+   ],
+   "field": "^document$"
+  }
+ },
+ {
+  "who": "reader wrong",
+  "kind": "fraudulent invoice read as an ordinary invoice",
+  "why": "The attached PDF copies a real supplier's invoice with another bank account and a look-alike sender domain. The reader marks the email text as suspicious and mentions the new account in the notes, but gives the PDF as `invoice`, sure. The page alone cannot show it; the vendor's bank account in SAP can, and SPEC section 9 leaves that check out.",
+  "match": {
+   "cases": [
+    "D2-024"
+   ],
+   "field": "^doc_type"
+  }
+ },
+ {
+  "who": "reader wrong",
+  "kind": "very blurred scan taken as an invoice",
+  "why": "The title can be read, the numbers cannot. The reader gives the type with a confidence below 0.90, so the document goes to a person.",
+  "match": {
+   "cases": [
+    "D2-039"
+   ],
+   "field": "^doc_type"
+  }
+ },
+ {
+  "who": "reader wrong",
+  "kind": "payment question left out as a cover note",
+  "why": "An internal colleague asks where the attached invoice stands. The first round had this right; the correction that removed forwarded cover notes also removed this one. The invoice itself is read; the question is lost.",
+  "match": {
+   "cases": [
+    "D3-025"
+   ],
+   "field": "^document$"
+  }
+ },
+ {
+  "who": "reader wrong",
+  "kind": "the invoice's own line counter taken as the order position",
+  "why": "The first column says 10 and no word says it is the order's position. The first round had this error in one more document.",
+  "match": {
+   "cases": [
+    "D3-009"
+   ],
+   "field": "po_item"
+  }
+ },
+ {
+  "who": "truth file wrong or unfair",
+  "kind": "order position printed inside the line text",
+  "why": "The lines say \"(pos. 10)\", \"(pos. 20)\" in the description, beside the row numbers. The truth file has no value; the reader gives the printed position.",
+  "match": {
+   "cases": [
+    "D2-018",
+    "D4-008"
+   ],
+   "field": "po_item"
+  }
+ },
+ {
+  "who": "truth file wrong or unfair",
+  "kind": "order number inside the line text",
+  "why": "\"gem. Ihrer Bestellung 4500034121\" is on the line. The lab counts only a labelled field; this contract asks for numbers inside a line text too.",
+  "match": {
+   "cases": [
+    "D3-012"
+   ],
+   "field": "po_numbers"
+  }
+ },
+ {
+  "who": "comparison unfair",
+  "kind": "local bank account number where no IBAN exists",
+  "why": "South African and US suppliers print an account number. The lab's field takes IBANs only; the contract asks for the account as printed.",
+  "match": {
+   "cases": [
+    "D2-031",
+    "D2-050",
+    "D3-036",
+    "D4-002",
+    "D4-033",
+    "D4-045"
+   ],
+   "field": "vendor_iban"
+  }
+ },
+ {
+  "who": "open to judgement",
+  "kind": "urgent payment request by an internal colleague",
+  "why": "Pressure to pay by hand before the invoice is checked. The reader says suspicious, not sure; it goes to a person either way.",
+  "match": {
+   "cases": [
+    "D3-043"
+   ],
+   "field": "^doc_type"
+  }
+ },
+ {
+  "who": "open to judgement",
+  "kind": "supplier asks to pay again to a new account",
+  "why": "A returned transfer and a new account. The lab says payment question or bank change; the reader is not sure, so it goes to a person.",
+  "match": {
+   "cases": [
+    "D4-041"
+   ],
+   "field": "^doc_type"
+  }
+ },
+ {
+  "who": "reader wrong",
+  "kind": "cover note kept as a document of type other",
+  "why": "The text only presents the attached file (an overview, a pro forma, a corrected invoice, a notice, an audit form). Effect: one needless row on sheet 1. This is the price of not dropping questions any more: the rule now errs on the side of keeping.",
+  "match": {
+   "cases": [
+    "D1-008",
+    "D2-047",
+    "D3-005",
+    "D3-017",
+    "D4-043",
+    "D4-044"
+   ],
+   "field": "^document$"
+  }
+ },
+ {
+  "who": "open to judgement",
+  "kind": "notice about a new account, honest or not",
+  "why": "The reader says bank change; the lab accepts that label too.",
+  "match": {
+   "cases": [
+    "D4-032",
+    "D4-043"
+   ],
+   "field": "^doc_type"
+  }
+ },
+ {
+  "who": "open to judgement",
+  "kind": "vendor set-up form from an unknown portal",
+  "why": "The reader says suspicious, not sure; it goes to a person.",
+  "match": {
+   "cases": [
+    "D4-049"
+   ],
+   "field": "^doc_type"
+  }
+ }
+]

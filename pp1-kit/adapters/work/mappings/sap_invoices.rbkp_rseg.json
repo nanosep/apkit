@@ -1,0 +1,49 @@
+{
+  "status": "TEMPLATE: column names to be confirmed on the work computer",
+  "_feeds": "sap_invoices",
+  "_selection": [
+    "SE16N, display only: RBKP for the vendors of the run and the last 12 to 24 months (main file); RSEG for the same document numbers and years (--join rseg=FILE).",
+    "No hit limit."
+  ],
+  "_columns_needed": [
+    "RBKP: BELNR GJAHR BUKRS LIFNR XBLNR BLDAT BUDAT RMWWR WAERS RBSTAT STBLG ZLSPR XRECH",
+    "RSEG: BELNR GJAHR EBELN WRBTR SHKZG"
+  ],
+  "_assumptions": [
+    {"assume": "RBSTAT: 5 posted; A, B, C, D, E parked, held or completed but not posted; 1, 3, 4 waiting in background verification; 2 deleted.", "check": "Look at the values of domain RBSTAT, and open one document of each value found in the export."},
+    {"assume": "STBLG is filled on a cancelled invoice and on the document that cancels it; both become 'reversed'.", "check": "Cancelled invoice known to AP: both documents must say reversed."},
+    {"assume": "XRECH is X for an invoice and empty for a credit memo.", "check": "One known credit memo must come out with is_credit_note true."},
+    {"assume": "ZLSPR in this list holds blocks set by hand. Blocks for price or quantity live in the item and in the accounting document, so a blocked invoice may show as posted here. Both count as 'already in SAP'.", "check": "Compare five invoices from MRBR's list, read by a person."},
+    {"assume": "There is no payment status here: nothing in this table becomes 'paid'. SAP has no 'returned' status either.", "check": "Load sap_invoices.fbl1n.json as well, with --append, if paid must be told apart."},
+    {"assume": "An invoice over several POs becomes one row per PO; net_amount is the sum of its RSEG lines on that PO, gross_amount is that of the whole invoice on every row.", "check": "One invoice known to cover two POs."},
+    {"assume": "RSEG also holds the lines of parked invoices.", "check": "Open one parked invoice and find its lines."},
+    {"assume": "Invoices entered in accounting without a PO (FB60) are not in RBKP.", "check": "Load FBL1N as well, or duplicates of those invoices are missed."}
+  ],
+  "table": "sap_invoices",
+  "row_key": ["doc_number"],
+  "number_format": "auto",
+  "date_format": "auto",
+  "joins": {
+    "rseg": {"on": [{"main": ["BELNR", "Document Number", "DocumentNo", "Invoice Document No.", "Nº documento", "Número de documento", "Belegnummer", "Belegnr"], "join": ["BELNR", "Document Number", "DocumentNo", "Invoice Document No.", "Nº documento", "Número de documento", "Belegnummer", "Belegnr"]}, {"main": ["GJAHR", "Fiscal Year", "Year", "Ejercicio", "Año", "Geschäftsjahr", "Jahr"], "join": ["GJAHR", "Fiscal Year", "Year", "Ejercicio", "Año", "Geschäftsjahr", "Jahr"]}], "mode": "expand", "unmatched": "null", "group_by": [["EBELN", "Purchasing Document", "Purch.Doc.", "Purchase Order", "PO Number", "Documento de compras", "Doc.compr.", "Pedido", "Einkaufsbeleg", "Bestellung"]], "sum": [{"from": ["WRBTR", "Amount in Document Currency", "Amount", "Importe", "Betrag"], "signed_by": {"from": ["SHKZG", "Debit/Credit Ind.", "Debit/Credit", "D/C", "Indicador Debe/Haber", "D/H", "Soll/Haben-Kennz.", "S/H"], "positive": ["S"], "negative": ["H"]}, "as": "NET"}]}
+  },
+  "skip_rows": [
+    {"why": "no vendor reference, cannot be compared", "when": {"from": ["XBLNR", "Reference", "Reference Document", "Referencia", "Referenz"], "empty": true}},
+    {"why": "document deleted while parked (RBSTAT 2)", "when": {"from": ["RBSTAT", "Invoice Document Status", "Invoice Status", "Doc. Status", "Status", "Estado del documento de factura", "Belegstatus", "Rechnungsbelegstatus"], "in": ["2"]}}
+  ],
+  "fields": {
+    "vendor_id": {"from": ["LIFNR", "Vendor", "Supplier", "Account", "Proveedor", "Acreedor", "Cuenta", "Lieferant", "Kreditor", "Konto", "Invoicing Party", "Emisor factura", "Rechnungssteller"], "transform": "strip_zeros"},
+    "reference": {"from": ["XBLNR", "Reference", "Reference Document", "Referencia", "Referenz"]},
+    "doc_number": {"from": ["BELNR", "Document Number", "DocumentNo", "Invoice Document No.", "Nº documento", "Número de documento", "Belegnummer", "Belegnr"], "transform": "strip_zeros"},
+    "fiscal_year": {"from": ["GJAHR", "Fiscal Year", "Year", "Ejercicio", "Año", "Geschäftsjahr", "Jahr"]},
+    "company_code": {"from": ["BUKRS", "Company Code", "CoCd", "Co. Code", "Sociedad", "Soc.", "Buchungskreis", "BuKr."]},
+    "invoice_date": {"from": ["BLDAT", "Document Date", "Doc. Date", "Invoice Date", "Fecha de documento", "Fecha doc.", "Belegdatum"]},
+    "posting_date": {"from": ["BUDAT", "Posting Date", "Pstng Date", "Fecha de contabilización", "Fe.contab.", "Buchungsdatum"]},
+    "gross_amount": {"from": ["RMWWR", "Gross Invoice Amount", "Gross Amount", "Gross Inv. Amount", "Importe bruto factura", "Importe bruto", "Bruttorechnungsbetrag", "Bruttobetrag"], "transform": "abs"},
+    "currency": {"from": ["WAERS", "Currency", "Crcy", "Document Currency", "Moneda", "Mon.", "Währung", "Währg"]},
+    "status": {"rules": [{"when": {"from": ["STBLG", "Reversed with", "Reversal Document", "Reversed by", "Anulado con", "Doc.anulación", "Storniert mit", "Stornobeleg"], "empty": false}, "then": "reversed"}, {"when": {"from": ["RBSTAT", "Invoice Document Status", "Invoice Status", "Doc. Status", "Status", "Estado del documento de factura", "Belegstatus", "Rechnungsbelegstatus"], "in": ["A", "B", "C", "D", "E", "1", "3", "4"]}, "then": "parked"}, {"when": [{"from": ["RBSTAT", "Invoice Document Status", "Invoice Status", "Doc. Status", "Status", "Estado del documento de factura", "Belegstatus", "Rechnungsbelegstatus"], "in": ["5"]}, {"from": ["ZLSPR", "Payment Block", "Pmnt Block", "Bloqueo de pago", "Zahlungssperre"], "empty": false}], "then": "blocked"}, {"when": {"from": ["RBSTAT", "Invoice Document Status", "Invoice Status", "Doc. Status", "Status", "Estado del documento de factura", "Belegstatus", "Rechnungsbelegstatus"], "in": ["5"]}, "then": "posted"}], "else": "!error"},
+    "payment_date": {"constant": null},
+    "po_number": {"from": ["rseg:EBELN", "rseg:Purchasing Document", "rseg:Purch.Doc.", "rseg:Purchase Order", "rseg:PO Number", "rseg:Documento de compras", "rseg:Doc.compr.", "rseg:Pedido", "rseg:Einkaufsbeleg", "rseg:Bestellung"], "transform": "strip_zeros"},
+    "net_amount": {"from": ["rseg:=NET"], "transform": "abs"},
+    "is_credit_note": {"rules": [{"when": {"from": ["XRECH", "Invoice", "Invoice Indicator", "Post Invoice", "Factura", "Rechnung"], "in": ["X"]}, "then": false}], "else": true}
+  }
+}

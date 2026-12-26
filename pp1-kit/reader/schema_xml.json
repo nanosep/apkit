@@ -1,0 +1,80 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "line_kinds",
+  "freight",
+  "freight_evidence",
+  "po_numbers_in_text",
+  "page_net_amount",
+  "page_gross_amount",
+  "unsure_fields",
+  "notes"
+ ],
+ "properties": {
+  "line_kinds": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "goods",
+     "service",
+     "freight",
+     "surcharge",
+     "other"
+    ]
+   }
+  },
+  "freight": {
+   "type": "string",
+   "enum": [
+    "none",
+    "carrier_invoice",
+    "freight_lines"
+   ]
+  },
+  "freight_evidence": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "po_numbers_in_text": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "page_net_amount": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^-?\\d+(\\.\\d+)?$"
+  },
+  "page_gross_amount": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^-?\\d+(\\.\\d+)?$"
+  },
+  "unsure_fields": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "freight",
+     "lines",
+     "po_numbers"
+    ]
+   }
+  },
+  "notes": {
+   "type": [
+    "string",
+    "null"
+   ]
+  }
+ }
+}

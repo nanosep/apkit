@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PP1 · Estaciones del prototipo</title>
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --ink:#1b1f24; --muted:#5b6672; --line:#d3d9e0;
+  --st:#0b5cad; --st-bg:#e6f0fb; --ap:#1d6b3a; --ap-bg:#e5f4ea; --other:#8a4b08; --other-bg:#fdf1e0;
+  --bad:#b3261e; --bad-bg:#fbe9e7; --po:#9aa7b4; --gr:#4f8fd0; --inv:#6b7785; --ok:#2e9a57;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#14171a; --card:#1d2126; --ink:#e7eaee; --muted:#9aa5b1; --line:#353c45;
+    --st:#7db7f5; --st-bg:#142a42; --ap:#7fd09b; --ap-bg:#15301f; --other:#f0b872; --other-bg:#3a2a14;
+    --bad:#ff8a80; --bad-bg:#3b1a17; --po:#5d6975; --gr:#5fa3e6; --inv:#8793a0; --ok:#57c082; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,Arial,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:28px 16px 60px}
+h1{font-size:1.9rem;margin:0 0 6px}
+h2{font-size:1.25rem;margin:42px 0 6px}
+h3{font-size:1rem;margin:0 0 4px}
+p{margin:6px 0 12px}
+.lead{color:var(--muted);max-width:72ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.scroll{overflow-x:auto}
+svg text{font-family:"Segoe UI",system-ui,Arial,sans-serif;fill:var(--ink)}
+.flow svg{display:block;width:100%;height:auto;min-width:760px}
+.chip{display:inline-block;border-radius:999px;padding:1px 10px;font-size:.8rem;font-weight:600;white-space:nowrap}
+.c-ap{background:var(--ap-bg);color:var(--ap)} .c-other{background:var(--other-bg);color:var(--other)} .c-st{background:var(--st-bg);color:var(--st)}
+.pictos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.picto{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.picto svg{width:100%;height:auto;display:block}
+.picto h3 span{font-weight:400;color:var(--muted)}
+.picto p{font-size:.9rem;margin:4px 0 0}
+.vol{display:flex;height:44px;border-radius:8px;overflow:hidden;border:1px solid var(--line);margin:8px 0}
+.vol div{display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem;color:#fff;border-right:2px solid var(--card);min-width:6px}
+.vol div:last-child{border-right:0}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stn{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--st);border-radius:10px;padding:12px 14px;font-size:.93rem}
+.stn dl{margin:6px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px}
+.stn dt{color:var(--muted);font-weight:600}
+.stn dd{margin:0}
+ol.rec{padding-left:22px;margin:8px 0}
+ol.rec li{margin:0 0 10px}
+ol.rec b{font-size:1.02rem}
+.hyp{border-left:4px solid var(--other);background:var(--other-bg);border-radius:6px;padding:8px 12px;font-size:.92rem;margin-top:6px}
+code{font:13px Consolas,"Cascadia Mono",monospace}
+@media (max-width:820px){ .g3,.g2,.pictos{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+<main>
+<h1>PP1 · Las estaciones del prototipo</h1>
+<p style="border-left:5px solid #b8700f;background:rgba(184,112,15,.12);border-radius:6px;padding:8px 12px;max-width:78ch">Esta página es el planteamiento inicial. El prototipo ya está construido y algunas reglas cambiaron al probarlo: el estado final está en <a href="resultado.html">resultado.html</a> y en <code>pp1-kit\SPEC.md</code>.</p>
+<p class="lead">Cada factura que entra acaba en una sola hoja de Excel, con el motivo y el nombre de quien tiene que mover ficha. El prototipo consulta SAP, no contabiliza nada y no aplica todavía ninguna tolerancia ni excepción.</p>
+
+<h2>1 · Lo que entiendo que quieres</h2>
+<div class="g3">
+  <div class="card"><h3>El objetivo</h3>Un programa en el ordenador del trabajo que coge cada factura ya leída del buzón y la hace pasar por unas pocas preguntas de sí o no. Cada pregunta es una estación. Cuando la respuesta es «no», la factura se queda ahí, apuntada en una hoja. El equipo de contabilización recibe las hojas con el trabajo de detective ya hecho.</div>
+  <div class="card"><h3>El problema</h3>Hoy alguien de AP abre cada factura y averigua a mano en SAP en qué estado está: si hay pedido, si existe, si llegó la mercancía, si queda saldo. Ese trabajo se repite factura a factura, y al final la mayoría no se puede contabilizar por algo que AP no controla. Nadie tiene una lista limpia de qué falta y quién lo debe.</div>
+  <div class="card"><h3>Lo que queda fuera, por ahora</h3>Contabilizar. Enviar mensajes. Reglas del tipo «por debajo de X se contabiliza igual». Tolerancias de precio o cantidad. Excepciones. El prototipo solo compara hechos: lo que dice la factura contra lo que dice SAP.</div>
+</div>
+
+<h2>2 · La idea de fondo: tres cosas tienen que cuadrar</h2>
+<p>Una factura con pedido solo se puede contabilizar cuando coinciden lo <b>pedido</b>, lo <b>recibido</b> y lo <b>facturado</b>. Tus seis casuísticas son las seis maneras en que eso sale bien o mal. En cada dibujo, la barra de abajo es la factura que acaba de llegar: empieza donde terminó lo ya facturado.</p>
+<div class="pictos" id="pictos"></div>
+
+<h2>3 · El flujo: siete preguntas, diez hojas</h2>
+<p>Las preguntas van en un orden fijo y la primera que falla decide la hoja. Así cada factura cae en un único sitio. Tu pregunta «¿el pedido cuadra del todo?» la he partido en tres (5, 6 y 7) porque cada una tiene un responsable distinto.</p>
+<p><span class="chip c-ap">verde: AP puede actuar ya</span> <span class="chip c-other">ámbar: otra persona tiene que hacer algo antes</span></p>
+<div class="card scroll flow">
+<svg viewBox="0 0 1000 836" role="img" aria-label="Flujo de siete estaciones con sus hojas de salida">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="var(--muted)"/></marker>
+  </defs>
+  <g id="flow"></g>
+</svg>
+</div>
+<p class="lead">Los números son los de tu recuento: 1.711 facturas con pedido. Las hojas 0 a 3 no tienen número porque tu lista solo cuenta facturas que ya traían pedido.</p>
+
+<h2>4 · Dónde está el volumen</h2>
+<div class="card">
+  <div class="vol" id="vol" role="img" aria-label="Reparto de las 1.711 facturas por clase"></div>
+  <table>
+    <thead><tr><th>Hoja</th><th>Qué pasa</th><th class="n">Facturas</th><th class="n">%</th><th>Quién tiene que actuar</th></tr></thead>
+    <tbody id="voltab"></tbody>
+  </table>
+  <p style="margin:10px 0 0"><b>Lectura:</b> AP solo puede contabilizar hoy 166 de 1.711, el 9,7 %. Las otras 1.545 esperan a otra persona. Dos hojas, D y F, suman 1.305: el 76,3 %.</p>
+</div>
+
+<h2>5 · Cada estación, una por una</h2>
+<div class="g2" id="stations"></div>
+<div class="card" style="margin-top:12px"><h3>Columnas que llevan todas las hojas</h3>Correo y fichero de origen · proveedor (nombre y número SAP) · número y fecha de factura · importe neto y bruto · moneda · número de pedido · ¿flete? · ¿abono? · <b>motivo en una frase</b> · <b>quién actúa</b> · el dato de SAP que lo demuestra. Además, una hoja «Resumen» con el recuento por hoja y lo que ha cambiado desde la pasada anterior.</div>
+
+<h2>6 · Recomendaciones</h2>
+<ol class="rec">
+  <li><b>Ordena las hojas por quién actúa, no por estación.</b> Nueve de cada diez facturas del recuento no las puede resolver AP. El producto real del prototipo son cinco listas de tareas para cinco personas distintas: AP (A), quien recibe la mercancía o el servicio (C y D), quien pidió o compró (F), el proveedor (E) y compras (B). Cada fila debería poder leerse como una pregunta ya redactada a una persona con nombre.</li>
+  <li><b>Empieza por las estaciones 4 a 7.</b> Ahí viven tus seis clases y ahí está todo el valor medible. La hoja A es la victoria inmediata: 166 facturas que ya se podrían contabilizar. D y F son la victoria grande.</li>
+  <li><b>Pon la estación 2, «¿es nueva en SAP?», antes de casar el pedido.</b> Un pedido aparece agotado cuando esta misma factura ya se contabilizó y el proveedor la ha reenviado. Sin esa estación, los duplicados acaban en la hoja F pidiendo una ampliación de pedido que no hace falta.
+    <div class="hyp"><b>Hipótesis a comprobar en el trabajo:</b> qué parte de las 562 de F son facturas ya contabilizadas. En el test del buzón, los reenvíos y las copias fueron frecuentes.</div></li>
+  <li><b>Casa primero por totales del pedido, no línea a línea.</b> Emparejar cada línea de la factura con su posición del pedido fue lo que no se supo hacer en el test. Comparar totales basta para separar las seis clases cuando la factura va contra una sola posición o contra el pedido entero, y deja el detalle por posición para la hoja B. Es una propuesta: no está probada con datos reales.</li>
+  <li><b>Descarga SAP en bloque y casa fuera.</b> Tres descargas por pasada: pedidos con sus posiciones, historial de pedido (entradas, hojas de servicio y facturas) y facturas del proveedor. La comparación se hace después en Excel o Python. Una transacción por factura sería lenta y frágil.</li>
+  <li><b>Pásalo todos los días.</b> Las hojas cambian solas: una factura sale de D y entra en A el día que alguien registra la entrada. Lo más útil de la hoja Resumen será «qué ha pasado a A desde ayer».
+    <div class="hyp"><b>Hipótesis:</b> las 166 de A pueden ser justo eso, facturas cuya entrada llegó después de bloquearse y nadie lo vio.</div></li>
+  <li><b>El flete es una marca, no una estación al final.</b> Se decide al principio y viaja como columna. Cambia el camino en dos sitios: una factura de transportista sin pedido va a su propia vista dentro de la hoja «Sin pedido», y en la hoja B se mira si la diferencia es justo una línea de flete o un recargo.
+    <div class="hyp"><b>Hipótesis:</b> si en Europa el flete va contra pedidos marco con límite de valor, esos pedidos son los que se agotan. Conviene contar cuántas de las 562 de F son de transportistas antes de diseñar esa hoja.</div></li>
+  <li><b>Ensáyalo en casa antes de llevarlo.</b> El laboratorio del test ya tiene un SAP inventado, con pedidos, entradas y facturas, y 179 correos con su solución. Se puede construir aquí el generador de hojas, probarlo con esos correos y luego cambiar el SAP inventado por las descargas reales.</li>
+</ol>
+
+<h2>7 · Casos que no encajan a la primera</h2>
+<div class="card">
+<table>
+  <thead><tr><th>Caso</th><th>Dónde va en el prototipo</th></tr></thead>
+  <tbody>
+    <tr><td>Varias facturas en un mismo PDF</td><td>Se separan en la estación 1: una fila por factura.</td></tr>
+    <tr><td>Una factura con varios pedidos</td><td>Una fila por pedido; la factura entera va a la hoja de su peor fila.</td></tr>
+    <tr><td>Abono</td><td>Sigue el flujo con su marca. Si llega a la estación 5, va a «Mirar a mano»: casar abonos necesita reglas que aún no hay.</td></tr>
+    <tr><td>Pedido de servicios</td><td>La estación 6 mira la hoja de entrada de servicios en lugar de la entrada de mercancía.</td></tr>
+    <tr><td>Pedido sin obligación de entrada</td><td>La estación 6 se salta: de la 5 pasa a la 7.</td></tr>
+    <tr><td>Pedido marco con límite de valor</td><td>Las estaciones 5 y 7 comparan importes, no cantidades.</td></tr>
+    <tr><td>El pedido existe, pero es de otro proveedor o de otra sociedad</td><td>Hoja E, con ese motivo y los pedidos abiertos del proveedor correcto como candidatos.</td></tr>
+    <tr><td>Posición del pedido borrada o bloqueada</td><td>Hoja E, con ese motivo.</td></tr>
+    <tr><td>La factura cobra menos de lo recibido</td><td>Hoja A: es una facturación parcial normal.</td></tr>
+    <tr><td>Moneda distinta a la del pedido</td><td>«Mirar a mano», con las dos monedas a la vista.</td></tr>
+    <tr><td>Facturas preliminares sobre el mismo pedido</td><td>La hoja F las muestra aparte de las contabilizadas. Si cuentan o no como «ya facturado» lo tiene que decidir AP.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>8 · Lo que necesito saber de ti</h2>
+<div class="card">
+<ol style="margin:0;padding-left:20px">
+  <li><b>¿Qué son las 1.711?</b> Si son las facturas atascadas a una fecha, sobrerrepresentan lo que se atasca: las que entran y se contabilizan en el día nunca salen en esa foto. Si son todas las recibidas en un periodo, el reparto sirve tal cual para dimensionar.</li>
+  <li><b>¿Qué significa «flete» para ti?</b> ¿Facturas de transportistas, líneas de porte dentro de una factura de mercancía, o las dos? ¿Y se contabiliza en Europa contra pedidos marco?</li>
+  <li><b>¿Qué entrega hoy el paso de lectura?</b> Necesito saber si ya da proveedor, número, importes y pedido por documento, o solo texto.</li>
+  <li><b>¿Cómo puede leer SAP el prototipo?</b> Descargas a Excel desde transacciones, o consulta directa de tablas.</li>
+</ol>
+</div>
+</main>
+
+<script>
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs, text){ const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; }
+
+/* ---------- pictograms ---------- */
+const PICTOS = [
+ {id:'A', t:'Todo cuadra', o:100, r:100, b:40, n:60, txt:'Hay pedido, queda sitio, está recibido y el importe encaja. Se puede contabilizar.'},
+ {id:'B', t:'Recibido, pero el importe no encaja', o:100, r:100, b:40, n:60, price:true, txt:'La cantidad está recibida. La factura cobra más de lo que vale lo recibido.'},
+ {id:'C', t:'Recibido solo en parte', o:100, r:70, b:40, n:60, txt:'Factura 60 y solo hay 30 recibidos sin facturar. Falta una entrada.'},
+ {id:'D', t:'Nada recibido', o:100, r:40, b:40, n:60, txt:'Queda sitio en el pedido, pero no hay ninguna entrada para esta factura.'},
+ {id:'F', t:'Pedido agotado', o:100, r:100, b:100, n:25, txt:'Todo lo pedido ya está facturado. O hay que ampliar el pedido, o esta factura es una repetida.'},
+ {id:'E', t:'El pedido no aparece', none:true, n:60, txt:'El número que trae la factura no está en SAP, o es de otro proveedor.'}
+];
+const P = document.getElementById('pictos');
+PICTOS.forEach(d=>{
+  const box = document.createElement('div'); box.className = 'picto';
+  const h = document.createElement('h3'); h.innerHTML = d.id + ' · <span>' + d.t + '</span>'; box.appendChild(h);
+  const s = el('svg', {viewBox:'0 0 280 100', role:'img', 'aria-label':'Esquema de la clase ' + d.id});
+  const x0 = 92, k = 1.45, rows = [10, 32, 54, 76], bh = 14;
+  ['Pedido','Recibido','Ya facturado','Esta factura'].forEach((lab,i)=>{ s.appendChild(el('text',{x:86,y:rows[i]+11,'text-anchor':'end','font-size':11,style:'fill:var(--muted)'},lab)); });
+  if (d.none){
+    s.appendChild(el('rect',{x:x0,y:rows[0]-2,width:145,height:62,rx:4,fill:'none',stroke:'var(--bad)','stroke-dasharray':'5 4','stroke-width':1.5}));
+    s.appendChild(el('text',{x:x0+72,y:rows[1]+12,'text-anchor':'middle','font-size':12,style:'fill:var(--bad)'},'no hay pedido que mirar'));
+    s.appendChild(el('rect',{x:x0,y:rows[3],width:d.n*k,height:bh,rx:2,fill:'var(--inv)'}));
+  } else {
+    s.appendChild(el('rect',{x:x0,y:rows[0],width:d.o*k,height:bh,rx:2,fill:'var(--po)'}));
+    s.appendChild(el('rect',{x:x0,y:rows[1],width:Math.max(d.r*k,1),height:bh,rx:2,fill:'var(--gr)'}));
+    s.appendChild(el('rect',{x:x0,y:rows[2],width:Math.max(d.b*k,1),height:bh,rx:2,fill:'var(--inv)'}));
+    const limit = Math.min(d.r, d.o), ok = Math.max(0, Math.min(d.n, limit - d.b)), bad = d.n - ok;
+    if (ok > 0) s.appendChild(el('rect',{x:x0+d.b*k,y:rows[3],width:ok*k,height:bh,rx:2,fill:'var(--ok)'}));
+    if (bad > 0) s.appendChild(el('rect',{x:x0+(d.b+ok)*k,y:rows[3],width:bad*k,height:bh,rx:2,fill:'var(--bad)'}));
+    if (d.price){ s.appendChild(el('rect',{x:x0+(d.b+d.n)*k+3,y:rows[3],width:14,height:bh,rx:2,fill:'var(--bad)'}));
+                  s.appendChild(el('text',{x:x0+(d.b+d.n)*k+22,y:rows[3]+11,'font-size':11,style:'fill:var(--bad)'},'+ €')); }
+    s.appendChild(el('line',{x1:x0+d.o*k,y1:4,x2:x0+d.o*k,y2:96,stroke:'var(--muted)','stroke-dasharray':'3 3','stroke-width':1}));
+    if (d.r < d.o) s.appendChild(el('line',{x1:x0+d.r*k,y1:26,x2:x0+d.r*k,y2:96,stroke:'var(--gr)','stroke-dasharray':'3 3','stroke-width':1}));
+  }
+  box.appendChild(s);
+  const p = document.createElement('p'); p.textContent = d.txt; box.appendChild(p);
+  P.appendChild(box);
+});
+
+/* ---------- flow ---------- */
+const F = document.getElementById('flow');
+const SX = 30, SW = 320, SH = 60, EX = 440, GAP = 92;
+const ST = [
+ {t:'0 · Entrada (ya existe)', s:'correo abierto; factura y texto leídos', given:true},
+ {t:'1 · ¿Es una factura?', s:'aquí se marca también: ¿flete?, ¿abono?', no:'no',
+  ex:[{h:'Hoja 0 · Mirar a mano', w:'no se sabe: ilegible o dudoso · actúa AP', c:'ap'},{h:'Hoja 1 · No es factura', w:'recordatorio, extracto, consulta… · actúa AP', c:'ap'}]},
+ {t:'2 · ¿Es nueva en SAP?', s:'no existe ya ese proveedor + ese nº de factura', no:'no',
+  ex:[{h:'Hoja 2 · Ya está en SAP', w:'repetida: se enseña el documento y su estado · actúa AP', c:'ap'}]},
+ {t:'3 · ¿Trae número de pedido?', s:'', no:'no',
+  ex:[{h:'Hoja 3 · Sin pedido', w:'ruta sin pedido; vista aparte para fletes · actúa AP', c:'ap'}]},
+ {t:'4 · ¿Existe el pedido y es suyo?', s:'ME2N / ME23N: mismo proveedor y sociedad', no:'no',
+  ex:[{h:'Hoja E · Pedido no encontrado', w:'actúa: proveedor o solicitante dan el pedido correcto', c:'other', n:158}]},
+ {t:'5 · ¿Queda sitio en el pedido?', s:'pedido − ya facturado > 0', no:'no',
+  ex:[{h:'Hoja F · Pedido agotado', w:'actúa: solicitante o comprador amplían el pedido', c:'other', n:562}]},
+ {t:'6 · ¿Está recibido?', s:'entrada de mercancía o de servicio sin facturar', no:'no',
+  ex:[{h:'Hoja D · Sin entrada', w:'nada recibido · actúa: quien recibe', c:'other', n:743},{h:'Hoja C · Entrada parcial', w:'solo parte · actúa: quien recibe', c:'other', n:47}]},
+ {t:'7 · ¿Encaja el importe?', s:'factura ≤ valor de lo recibido, sin tolerancias', no:'no',
+  ex:[{h:'Hoja B · Diferencia de importe', w:'¿es flete o recargo? · actúa: compras', c:'other', n:35}]}
+];
+ST.forEach((st,i)=>{
+  const y = 14 + i*GAP;
+  F.appendChild(el('rect',{x:SX,y:y,width:SW,height:SH,rx:10,fill:st.given?'var(--card)':'var(--st-bg)',stroke:st.given?'var(--line)':'var(--st)','stroke-width':1.5,'stroke-dasharray':st.given?'5 4':''}));
+  F.appendChild(el('text',{x:SX+SW/2,y:y+(st.s?25:36),'text-anchor':'middle','font-size':16,'font-weight':700},st.t));
+  if (st.s) F.appendChild(el('text',{x:SX+SW/2,y:y+45,'text-anchor':'middle','font-size':12.5,style:'fill:var(--muted)'},st.s));
+  F.appendChild(el('line',{x1:SX+SW/2,y1:y+SH,x2:SX+SW/2,y2:y+GAP-3,stroke:'var(--muted)','stroke-width':2,'marker-end':'url(#a)'}));
+  if (!st.given) F.appendChild(el('text',{x:SX+SW/2+10,y:y+SH+21,'font-size':13,'font-weight':600},'sí'));
+  if (st.ex){
+    F.appendChild(el('line',{x1:SX+SW,y1:y+SH/2,x2:EX-5,y2:y+SH/2,stroke:'var(--muted)','stroke-width':2,'marker-end':'url(#a)'}));
+    F.appendChild(el('text',{x:(SX+SW+EX)/2-2,y:y+SH/2-7,'text-anchor':'middle','font-size':12,'font-weight':600},st.no));
+    const w = st.ex.length === 2 ? 266 : 540;
+    st.ex.forEach((e,j)=>{
+      const x = EX + j*(w+8);
+      F.appendChild(el('rect',{x:x,y:y,width:w,height:SH,rx:8,fill:'var(--'+e.c+'-bg)',stroke:'var(--'+e.c+')','stroke-width':1.2}));
+      F.appendChild(el('text',{x:x+12,y:y+25,'font-size':15,'font-weight':700,style:'fill:var(--'+e.c+')'},e.h));
+      F.appendChild(el('text',{x:x+12,y:y+45,'font-size':12},e.w));
+      if (e.n) F.appendChild(el('text',{x:x+w-12,y:y+27,'text-anchor':'end','font-size':20,'font-weight':700},String(e.n)));
+    });
+  }
+});
+(function(){
+  const y = 14 + ST.length*GAP;
+  F.appendChild(el('rect',{x:SX,y:y,width:950,height:70,rx:10,fill:'var(--ap-bg)',stroke:'var(--ap)','stroke-width':2}));
+  F.appendChild(el('text',{x:SX+16,y:y+30,'font-size':17,'font-weight':700,style:'fill:var(--ap)'},'Hoja A · Lista para contabilizar'));
+  F.appendChild(el('text',{x:SX+16,y:y+53,'font-size':13},'pedido, posiciones, entradas e importes ya emparejados · actúa AP: contabiliza'));
+  F.appendChild(el('text',{x:SX+950-16,y:y+44,'text-anchor':'end','font-size':26,'font-weight':700},'166'));
+})();
+
+/* ---------- volume ---------- */
+const VOL = [
+ {id:'A', what:'Todo cuadra: se puede contabilizar', n:166, who:'AP', col:'var(--ok)'},
+ {id:'B', what:'Recibido; el importe no encaja', n:35, who:'Compras', col:'#7a5cc0'},
+ {id:'C', what:'Recibido solo en parte', n:47, who:'Quien recibe la mercancía o el servicio', col:'#c98a1b'},
+ {id:'D', what:'Nada recibido', n:743, who:'Quien recibe la mercancía o el servicio', col:'#b8700f'},
+ {id:'E', what:'El pedido no aparece en SAP', n:158, who:'Proveedor o solicitante, a través de AP', col:'#4f7fae'},
+ {id:'F', what:'Pedido agotado', n:562, who:'Solicitante o comprador', col:'#a8433b'}
+];
+const tot = VOL.reduce((a,v)=>a+v.n,0);
+const vb = document.getElementById('vol'), vt = document.getElementById('voltab');
+VOL.forEach(v=>{
+  const d = document.createElement('div'); d.style.flex = v.n + ' 0 0'; d.style.background = v.col;
+  d.textContent = v.n/tot > 0.06 ? v.id + ' · ' + v.n : ''; d.title = v.id + ': ' + v.n; vb.appendChild(d);
+  const tr = document.createElement('tr');
+  tr.innerHTML = '<td><span style="display:inline-block;width:12px;height:12px;border-radius:3px;background:'+v.col+';margin-right:6px;vertical-align:-1px"></span><b>'+v.id+'</b></td><td>'+v.what+'</td><td class="n">'+v.n.toLocaleString('es-ES')+'</td><td class="n">'+(100*v.n/tot).toFixed(1).replace('.',',')+' %</td><td>'+v.who+'</td>';
+  vt.appendChild(tr);
+});
+(function(){ const tr = document.createElement('tr'); tr.innerHTML = '<td><b>Total</b></td><td></td><td class="n"><b>'+String(tot).replace(/\B(?=(\d{3})+$)/g,'.')+'</b></td><td class="n">100 %</td><td></td>'; vt.appendChild(tr); })();
+
+/* ---------- station cards ---------- */
+const CARDS = [
+ ['1 · ¿Es una factura?', 'El documento leído: título, palabras clave, si trae número, importe e IVA.', 'Factura o abono → sigue. Otra cosa → Hoja 1. Ilegible o dudoso → Hoja 0.', 'Tipo de documento · a qué factura se refiere, si la nombra · por qué es dudoso.'],
+ ['2 · ¿Es nueva en SAP?', 'Facturas del proveedor ya registradas (contabilizadas, preliminares, bloqueadas), por número de referencia.', 'No existe → sigue. Ya existe → Hoja 2.', 'Documento SAP · estado · fecha de pago si está pagada.'],
+ ['3 · ¿Trae número de pedido?', 'El campo de pedido y también el texto de las líneas, donde a veces va escondido.', 'Sí → sigue. No → Hoja 3.', 'Persona de contacto impresa · ¿es de transportista? · referencia de envío o albarán.'],
+ ['4 · ¿Existe el pedido y es suyo?', 'ME2N / ME23N: que el número exista, sea de esta sociedad y de este proveedor, y no esté borrado.', 'Sí → sigue. No → Hoja E.', 'Pedido impreso · motivo exacto · pedidos abiertos del mismo proveedor como candidatos.'],
+ ['5 · ¿Queda sitio en el pedido?', 'Posiciones del pedido e historial: lo pedido menos lo ya facturado.', 'Queda → sigue. No queda → Hoja F.', 'Valor pedido · facturas ya contabilizadas contra él, una a una · exceso · solicitante y comprador.'],
+ ['6 · ¿Está recibido?', 'Historial del pedido: entradas de mercancía u hojas de servicio aún sin facturar.', 'Cubre la factura → sigue. Nada → Hoja D. Solo parte → Hoja C.', 'Facturado frente a recibido · lo que falta · solicitante · centro · días esperando.'],
+ ['7 · ¿Encaja el importe?', 'Valor de lo recibido al precio del pedido contra el neto de la factura. Sin tolerancias.', 'Encaja → Hoja A. No encaja → Hoja B.', 'Diferencia · por posición: precio del pedido y precio facturado · si la diferencia coincide con una línea de flete o recargo.']
+];
+const SC = document.getElementById('stations');
+CARDS.forEach(c=>{
+  const d = document.createElement('div'); d.className = 'stn';
+  d.innerHTML = '<h3>'+c[0]+'</h3><dl><dt>Mira</dt><dd>'+c[1]+'</dd><dt>Salidas</dt><dd>'+c[2]+'</dd><dt>Su hoja añade</dt><dd>'+c[3]+'</dd></dl>';
+  SC.appendChild(d);
+});
+</script>
+</body>
+</html>

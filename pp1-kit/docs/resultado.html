@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PP1 · Prototipo construido</title>
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --ink:#1b1f24; --muted:#5b6672; --line:#d3d9e0;
+  --st:#0b5cad; --st-bg:#e6f0fb; --ap:#1d6b3a; --ap-bg:#e5f4ea; --other:#8a4b08; --other-bg:#fdf1e0;
+  --zero:#5b3a9b; --zero-bg:#efe9fa; --bad:#b3261e; --bad-bg:#fbe9e7; --bar1:#b3261e; --bar2:#1d6b3a;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#14171a; --card:#1d2126; --ink:#e7eaee; --muted:#9aa5b1; --line:#353c45;
+    --st:#7db7f5; --st-bg:#142a42; --ap:#7fd09b; --ap-bg:#15301f; --other:#f0b872; --other-bg:#3a2a14;
+    --zero:#c0a6f2; --zero-bg:#2a2140; --bad:#ff8a80; --bad-bg:#3b1a17; --bar1:#e57373; --bar2:#57c082; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,Arial,sans-serif}
+main{max-width:1080px;margin:0 auto;padding:28px 16px 60px}
+h1{font-size:1.9rem;margin:0 0 6px}
+h2{font-size:1.25rem;margin:42px 0 6px}
+h3{font-size:1rem;margin:0 0 4px}
+p{margin:6px 0 12px}
+.lead{color:var(--muted);max-width:74ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.stat b{display:block;font-size:1.7rem;line-height:1.15}
+.stat span{font-size:.9rem;color:var(--muted)}
+.scroll{overflow-x:auto}
+svg{display:block;width:100%;height:auto;min-width:780px}
+svg text{font-family:"Segoe UI",system-ui,Arial,sans-serif;fill:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+ul.tight{margin:6px 0 0;padding-left:18px} ul.tight li{margin:4px 0}
+.bars{display:grid;grid-template-columns:90px 1fr 1fr;gap:6px 14px;align-items:center;font-size:.92rem}
+.bars .h{color:var(--muted);font-weight:600}
+.bar{height:22px;border-radius:5px;display:flex;align-items:center;padding-left:8px;color:#fff;font-weight:700;font-size:.85rem;min-width:44px}
+.track{background:var(--bg);border-radius:5px}
+.warn{border-left:5px solid var(--bad);background:var(--bad-bg);border-radius:8px;padding:10px 14px}
+.chip{display:inline-block;border-radius:999px;padding:1px 10px;font-size:.8rem;font-weight:600;white-space:nowrap}
+.c-ap{background:var(--ap-bg);color:var(--ap)} .c-other{background:var(--other-bg);color:var(--other)} .c-zero{background:var(--zero-bg);color:var(--zero)}
+pre{margin:0;font:13px/1.55 Consolas,"Cascadia Mono",monospace;white-space:pre;overflow-x:auto}
+code{font:13px Consolas,"Cascadia Mono",monospace}
+a{color:var(--st)}
+@media (max-width:820px){ .g4,.g3,.g2{grid-template-columns:1fr} .bars{grid-template-columns:70px 1fr 1fr} }
+</style>
+</head>
+<body>
+<main>
+<h1>PP1 · El prototipo está construido</h1>
+<p class="lead">Funciona de punta a punta con datos inventados: lee el correo, consulta un SAP de mentira y deja el libro de Excel. No ha tocado ningún dato real, y eso es lo que queda por hacer en el ordenador del trabajo.</p>
+
+<div class="g4">
+  <div class="card stat"><b>2.305 de 2.305</b><span>documentos sintéticos en la hoja y con el motivo que exigía una solución escrita por separado</span></div>
+  <div class="card stat"><b>18 % → 4 %</b><span>facturas que llegaban a «lista para contabilizar» sin deber, tras cuatro rondas de un revisor independiente</span></div>
+  <div class="card stat"><b>151 de 153</b><span>documentos de correo realista donde coincide con lo que haría un especialista, dentro de lo que cubren las preguntas</span></div>
+  <div class="card stat"><b>0,33 USD</b><span>coste de leer con IA los 179 correos del laboratorio; 99,7 % de los campos iguales a lo impreso</span></div>
+</div>
+
+<h2>1 · Cómo quedó el flujo</h2>
+<p>Siguen siendo siete preguntas en orden. Lo que cambió al construirlo es la regla que manda sobre todas: <b>la hoja A significa «se puede contabilizar sin mirar»</b>. Si los hechos no lo prueban, la factura va a otra hoja.</p>
+<p><span class="chip c-ap">verde: AP actúa</span> <span class="chip c-other">ámbar: otra persona actúa antes</span> <span class="chip c-zero">morado: no se puede decidir sin mirar</span></p>
+<div class="card scroll">
+<svg viewBox="0 0 1000 700" role="img" aria-label="Flujo final: siete preguntas, seis comprobaciones antes de la hoja A">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="var(--muted)"/></marker></defs>
+  <g id="flow"></g>
+</svg>
+</div>
+
+<h2>2 · Cómo se probó: tres comprobaciones independientes</h2>
+<div class="g3">
+  <div class="card"><h3>Una solución escrita aparte</h3>Un agente fabricó un atasco de 2.305 documentos con tu recuento exacto (166, 35, 47, 743, 158, 562) y apuntó la respuesta correcta de cada uno, en 106 situaciones distintas, sin ver el código. Otro agente escribió el clasificador sin ver los datos. Tienen que coincidir, y coinciden en todo: hoja, motivo, responsable y forma de casar.</div>
+  <div class="card"><h3>Un revisor que ataca</h3>Un tercer agente, que no escribió nada, buscó cómo colar en la hoja A facturas que no se deben contabilizar. Encontró fallos en cada ronda, casi todos de mi especificación, y por eso las dos lecturas anteriores coincidían: compartían mis errores. Reescribí las reglas tres veces.</div>
+  <div class="card"><h3>Correo realista con respuesta conocida</h3>Los 179 correos del test anterior, leídos por la IA y cruzados con el SAP inventado y con la clave de entonces. De las 26 facturas que llegan a la hoja A, la clave no contabilizaría 6, todas por reglas que dejamos fuera a propósito. Errores del prototipo: ninguno.</div>
+</div>
+<div class="card" style="margin-top:12px">
+  <h3>Lo que midió el revisor en cada ronda</h3>
+  <p style="font-size:.9rem;color:var(--muted);margin:2px 0 10px">Los mismos 12.000 documentos inventados cada vez, con la verdad conocida. No es tu buzón.</p>
+  <div class="bars">
+    <div class="h">Ronda</div><div class="h">En la hoja A sin deber</div><div class="h">De las contabilizables, llegan a A</div>
+    <div>2</div><div class="track"><div class="bar" style="width:18%;background:var(--bar1)">18 %</div></div><div class="track"><div class="bar" style="width:89%;background:var(--bar2)">89 %</div></div>
+    <div>3</div><div class="track"><div class="bar" style="width:5%;background:var(--bar1)">5 %</div></div><div class="track"><div class="bar" style="width:72%;background:var(--bar2)">72 %</div></div>
+    <div>4</div><div class="track"><div class="bar" style="width:4%;background:var(--bar1)">4 %</div></div><div class="track"><div class="bar" style="width:67%;background:var(--bar2)">67 %</div></div>
+    <div>final</div><div class="track"><div class="bar" style="width:3.6%;background:var(--bar1)">3,6 %</div></div><div class="track"><div class="bar" style="width:67%;background:var(--bar2)">67 %</div></div>
+  </div>
+  <p style="margin:12px 0 0">En cifras: de 585 de 3.285 en la ronda 2 a 70 de 1.956 con el código final. De esas 70, 35 facturan una posición borrada del pedido, 31 llevan un precio por encima del pedido que la factura no deja ver (19 sin precio ni cantidad, 12 en otra unidad) y 4 son límite de los datos.</p>
+  <p style="margin:8px 0 0"><b>Lectura:</b> la hoja A es mucho más segura y, a cambio, retiene más facturas buenas. Cuando la factura imprime la posición del pedido en cada línea, casi todas las contabilizables llegan a A (97 % en la ronda 3); cuando no trae líneas, menos de la mitad. Cuántas de las vuestras imprimen la posición decide lo útil que será, y solo se sabrá con datos reales.</p>
+</div>
+
+<h2>3 · Lo que decidí por el camino</h2>
+<div class="g2">
+  <div class="card"><h3>Para que la hoja A sea de fiar</h3>
+    <ul class="tight">
+      <li>Todo se calcula posición a posición. Una posición con entrada de sobra no tapa otra sin recibir, ni un precio bajo tapa otro alto.</li>
+      <li>Las líneas de la factura se atan a posiciones del pedido por posición impresa, luego por precio único, luego por texto único. Si no se puede, la factura solo llega a A cuando factura exactamente todo lo disponible.</li>
+      <li>Seis comprobaciones finales antes de A, cada una con interruptor: moneda impresa, lectura segura, proveedor bien reconocido, posible duplicado, factura preliminar en el pedido y cuenta bancaria.</li>
+      <li>Si dos facturas necesitan la misma entrada, la más antigua se la queda.</li>
+      <li>El propio programa comprueba las condiciones de A antes de escribirla y se para si no se cumplen.</li>
+    </ul></div>
+  <div class="card"><h3>Lo que añadí a tu idea</h3>
+    <ul class="tight">
+      <li>«¿Es nueva en SAP?» antes de casar el pedido, también contra copias del mismo lote y contra los prefijos que pone AP al corregir.</li>
+      <li>Una factura que llega en PDF y XML es una sola fila; si los dos no coinciden, va a revisar a mano. Fue el hallazgo número uno del test anterior.</li>
+      <li>El flete es una marca en cada fila. Las líneas de porte y los recargos de combustible salen como diferencia explicada, no se pierden.</li>
+      <li>La hoja «Revisar a mano» tiene doce motivos y sale ordenada con lo que toca dinero arriba.</li>
+      <li>El resumen dice qué ha cambiado desde la pasada anterior, empezando por lo que ha pasado a A.</li>
+    </ul></div>
+</div>
+
+<h2>4 · Lo que no está probado</h2>
+<div class="warn">
+  <ul class="tight" style="margin:0">
+    <li><b>Nada con datos reales.</b> Ni SAP, ni vuestro correo, ni vuestros volúmenes. Los nombres de columna de las descargas de SAP son suposiciones hasta que alguien mire una descarga de verdad; las plantillas se niegan a escribir mientras no se confirmen.</li>
+    <li><b>El lector solo se midió con correo inventado y limpio</b>, escrito por la misma familia de modelo que lo lee. Con escaneos reales irá peor.</li>
+    <li><b>Reglas que quedan fuera a propósito</b> y que explican las 6 facturas de A que un especialista no contabilizaría en el laboratorio: límite del casado a dos vías, razón social del comprador, proveedor bloqueado, intercompañía y fecha futura. Tampoco hay tolerancias, impuestos ni rutas de aprobación.</li>
+    <li><b>Dos límites conocidos:</b> una factura a precio de tarifa con una línea de descuento sale como diferencia aunque sea correcta; y con unidades realmente distintas entre factura y pedido el precio no se puede comprobar.</li>
+    <li><b>Una falsa alarma vista:</b> la comprobación de factura preliminar mira el pedido entero, no la posición, y retuvo una factura buena en el laboratorio.</li>
+  </ul>
+</div>
+
+<h2>5 · Lo que viaja al trabajo</h2>
+<div class="g2">
+  <div class="card">
+<pre>
+nano\pp1\pp1-kit\
+  CLAUDE.md          el encargo para el Claude del trabajo
+  OPEN_QUESTIONS.md  19 dudas que solo se resuelven allí
+  SPEC.md            las reglas, fuente de verdad
+  README.md          qué hay y tres comandos
+  contracts\         forma de las tablas + validador
+  core\              estaciones, Excel, vista previa
+  reader\            lectura con IA + su evaluación
+  adapters\work\     cargador de descargas SAP,
+                     10 plantillas, guarda de solo lectura
+  tools\discover.py  sonda del equipo
+  demo\              datos inventados y resultados
+  tests\             323 pruebas
+</pre></div>
+  <div class="card"><h3>Cómo trabajará allí</h3>
+    <ul class="tight">
+      <li><b>0 · Descubrir</b> sin construir nada, y enseñarte las respuestas.</li>
+      <li><b>1 · Adaptadores</b> con unas veinte facturas reales, solo lectura.</li>
+      <li><b>2 · Reproducir</b> tus 1.711 ya clasificadas y explicar cada diferencia.</li>
+      <li><b>3 · Pasada diaria</b> con un solo comando.</li>
+      <li><b>4 · Enseñar a AP</b> y apuntar lo que pidan.</li>
+    </ul>
+    <p style="margin:10px 0 0">Límites escritos en el encargo: nunca contabilizar ni modificar SAP, no enviar nada a nadie, los datos reales no salen de allí, y qué IA puede leer facturas reales lo decides tú.</p></div>
+</div>
+
+<h2>6 · Lo que te toca decidir</h2>
+<div class="card">
+<table>
+  <thead><tr><th>Decisión</th><th>Cómo está ahora</th></tr></thead>
+  <tbody>
+    <tr><td>¿Una cuenta bancaria que el registro no confirma saca la factura de la hoja A?</td><td>Sí. Si en el trabajo el maestro de proveedores no trae cuentas, esto mandaría casi todo a revisar y habría que apagarlo a sabiendas.</td></tr>
+    <tr><td>¿Las facturas preliminares cuentan como ya facturado?</td><td>Se muestran, y retienen la factura nueva cuando el pedido no da para las dos. Es una pregunta para AP.</td></tr>
+    <tr><td>¿Qué IA puede leer facturas reales en el trabajo?</td><td>Sin decidir. El lector tiene una sola función que cambiar.</td></tr>
+    <tr><td>¿Existe un usuario de SAP de solo consulta para esto?</td><td>Sin saber. Es la protección real; la guarda del kit solo ve lo que pasa por ella.</td></tr>
+    <tr><td>¿En qué idioma quiere el equipo el libro?</td><td>Español; inglés disponible.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>7 · Para verlo</h2>
+<div class="card">
+  <ul class="tight" style="margin:0">
+    <li><a href="../demo/synthetic/out/PP1_demo_sintetico.html">Vista previa del libro con el atasco sintético</a> (2.305 documentos) · el Excel está al lado, <code>PP1_demo_sintetico.xlsx</code></li>
+    <li><a href="../demo/lab/out/PP1_demo_laboratorio.html">Vista previa del libro con el correo del laboratorio</a> (233 documentos) · <code>PP1_demo_laboratorio.xlsx</code></li>
+    <li><a href="../demo/lab/CROSSCHECK.md">Cruce con la clave del test anterior</a> · <a href="../reader/EVAL.md">evaluación del lector</a> · <a href="estaciones.html">la idea</a> · <a href="arquitectura.html">el diseño</a></li>
+  </ul>
+</div>
+</main>
+
+<script>
+const NS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs, text){ const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; }
+const F = document.getElementById('flow');
+const SX = 20, SW = 330, SH = 54, EX = 430, GAP = 74;
+const ST = [
+ {t:'1 · ¿Es una factura utilizable?', ex:[{h:'0 · Revisar a mano', w:'ilegible, tipo dudoso, faltan datos', c:'zero'},{h:'1 · No es factura', w:'recordatorio, extracto, consulta…', c:'ap'}]},
+ {t:'2 · ¿Es nueva en SAP?', ex:[{h:'2 · Ya en SAP o repetida en el lote', w:'se enseña el documento y dónde está la primera copia', c:'ap'}]},
+ {t:'3 · ¿Trae número de pedido?', ex:[{h:'3 · Sin pedido', w:'con la marca de flete', c:'ap'}]},
+ {t:'4 · ¿Proveedor y pedidos válidos?', ex:[{h:'0 · Proveedor no reconocido', w:'o abono, o moneda distinta', c:'zero'},{h:'E · Pedido no válido', w:'no existe, de otro, borrado', c:'other'}]},
+ {t:'5 · ¿Queda sitio en el pedido?', ex:[{h:'F · Pedido agotado', w:'actúa: solicitante o comprador', c:'other'}]},
+ {t:'6 · ¿Está recibido?', ex:[{h:'D · Sin entrada', w:'actúa: quien recibe', c:'other'},{h:'C · Entrada parcial', w:'actúa: quien recibe', c:'other'}]},
+ {t:'7 · ¿Encaja el importe, por posición?', ex:[{h:'B · Diferencia de importe', w:'explicada por flete o recargo si lo es', c:'other'},{h:'0 · Líneas sin casar', w:'no se sabe qué posiciones factura', c:'zero'}]},
+ {t:'Seis comprobaciones antes de A', last:true, ex:[{h:'0 · Lista, pero apartada', w:'moneda · lectura dudosa · proveedor · posible duplicado · preliminar · cuenta bancaria', c:'zero'}]}
+];
+ST.forEach((st,i)=>{
+  const y = 12 + i*GAP;
+  F.appendChild(el('rect',{x:SX,y:y,width:SW,height:SH,rx:10,fill:st.last?'var(--zero-bg)':'var(--st-bg)',stroke:st.last?'var(--zero)':'var(--st)','stroke-width':1.5}));
+  F.appendChild(el('text',{x:SX+SW/2,y:y+33,'text-anchor':'middle','font-size':15,'font-weight':700},st.t));
+  F.appendChild(el('line',{x1:SX+SW/2,y1:y+SH,x2:SX+SW/2,y2:y+GAP-3,stroke:'var(--muted)','stroke-width':2,'marker-end':'url(#a)'}));
+  F.appendChild(el('text',{x:SX+SW/2+10,y:y+SH+15,'font-size':12,'font-weight':600},st.last?'pasa':'sí'));
+  F.appendChild(el('line',{x1:SX+SW,y1:y+SH/2,x2:EX-5,y2:y+SH/2,stroke:'var(--muted)','stroke-width':2,'marker-end':'url(#a)'}));
+  F.appendChild(el('text',{x:(SX+SW+EX)/2-2,y:y+SH/2-6,'text-anchor':'middle','font-size':12,'font-weight':600},st.last?'falla':'no'));
+  const w = st.ex.length === 2 ? 266 : 540;
+  st.ex.forEach((e,j)=>{
+    const x = EX + j*(w+8);
+    F.appendChild(el('rect',{x:x,y:y,width:w,height:SH,rx:8,fill:'var(--'+e.c+'-bg)',stroke:'var(--'+e.c+')','stroke-width':1.2}));
+    F.appendChild(el('text',{x:x+10,y:y+22,'font-size':14,'font-weight':700,style:'fill:var(--'+e.c+')'},e.h));
+    F.appendChild(el('text',{x:x+10,y:y+41,'font-size':11.5},e.w));
+  });
+});
+(function(){
+  const y = 12 + ST.length*GAP;
+  F.appendChild(el('rect',{x:SX,y:y,width:950,height:60,rx:10,fill:'var(--ap-bg)',stroke:'var(--ap)','stroke-width':2}));
+  F.appendChild(el('text',{x:SX+16,y:y+27,'font-size':17,'font-weight':700,style:'fill:var(--ap)'},'A · Lista para contabilizar'));
+  F.appendChild(el('text',{x:SX+16,y:y+47,'font-size':13},'se puede contabilizar sin mirar: cada línea atada a su posición, con sitio, entrada y precio probados'));
+})();
+</script>
+</body>
+</html>
